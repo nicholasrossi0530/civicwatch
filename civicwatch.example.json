@@ -1,0 +1,27 @@
+{
+  "db_path": "data/civicwatch.db",
+  "source": {
+    "kind": "municode",
+    "cid": "MANORTX",
+    "ppid": "e12611c2-0cb3-4b57-8637-b359e513146c"
+  },
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "zoning change",
+    "public hearing",
+    "rate increase",
+    "charter amendment"
+  ],
+  "ntfy": {
+    "server": "https://ntfy.sh",
+    "topic": "civicwatch-CHANGE-ME"
+  },
+  "smtp": {
+    "host": "",
+    "port": 587,
+    "from": "",
+    "to": "you@example.com"
+  }
+}
