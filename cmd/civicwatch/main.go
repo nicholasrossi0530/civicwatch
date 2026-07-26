@@ -35,6 +35,10 @@ func main() {
 		err = cmdDigest(args)
 	case "leadtime":
 		err = cmdLeadtime(args)
+	case "extract":
+		err = cmdExtract(args)
+	case "threads":
+		err = cmdThreads(args)
 	case "search":
 		err = cmdSearch(args)
 	case "serve":
@@ -59,6 +63,8 @@ commands:
   backfill     load every listed meeting: rows, agenda text, minutes text, packet text
   digest       write the archive digest report (reports/manor-archive-digest.md)
   leadtime     measure agenda-posting lead time (reports/agenda-leadtime.md)
+  extract      rebuild the entities table (reports/entities.md)
+  threads      rebuild recurring-item threads (reports/recurring-threads.md)
   search       full-text search stored agendas and minutes
   serve        run the local search UI (http://127.0.0.1:8787)
   notify-test  send a test notification to the configured channel
