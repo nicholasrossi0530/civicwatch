@@ -135,16 +135,7 @@ func (a *app) extractPDFTexts(ctx context.Context, kind, where string,
 	}
 	fetched, failed := 0, 0
 	for _, sm := range pending {
-		pdf, err := a.src.FetchPDF(ctx, url(sm))
-		if err != nil {
-			failed++
-			fmt.Fprintf(os.Stderr, "  %s %s (%s): %v\n", kind, sm.Title, sm.Start.Format("2006-01-02"), err)
-			continue
-		}
-		text, err := pdftext.Extract(pdf)
-		if err == nil && strings.TrimSpace(text) == "" {
-			err = fmt.Errorf("empty text layer (scanned?)")
-		}
+		text, err := a.fetchPDFText(ctx, url(sm))
 		if err != nil {
 			failed++
 			fmt.Fprintf(os.Stderr, "  %s %s (%s): %v\n", kind, sm.Title, sm.Start.Format("2006-01-02"), err)
@@ -160,4 +151,25 @@ func (a *app) extractPDFTexts(ctx context.Context, kind, where string,
 	}
 	fmt.Printf("%s: %d extracted, %d failed or empty\n", kind, fetched, failed)
 	return nil
+}
+
+// fetchPDFText streams a PDF to a temp file and extracts its text layer.
+func (a *app) fetchPDFText(ctx context.Context, url string) (string, error) {
+	tmp, err := os.CreateTemp("", "civicwatch-*.pdf")
+	if err != nil {
+		return "", err
+	}
+	tmp.Close()
+	defer os.Remove(tmp.Name())
+	if err := a.src.FetchPDFToFile(ctx, url, tmp.Name()); err != nil {
+		return "", err
+	}
+	text, err := pdftext.ExtractFile(tmp.Name())
+	if err != nil {
+		return "", err
+	}
+	if strings.TrimSpace(text) == "" {
+		return "", fmt.Errorf("empty text layer (scanned?)")
+	}
+	return text, nil
 }

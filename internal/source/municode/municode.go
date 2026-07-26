@@ -13,6 +13,7 @@ import (
 	"fmt"
 	"io"
 	"net/http"
+	"os"
 	"regexp"
 	"strconv"
 	"strings"
@@ -75,10 +76,10 @@ func (c *Client) get(ctx context.Context, url string) ([]byte, error) {
 	if resp.StatusCode != http.StatusOK {
 		return nil, fmt.Errorf("GET %s: %s", url, resp.Status)
 	}
-	// Packet PDFs run past 100 MB. A silently truncated PDF loses its
-	// trailing xref table and parses as corrupt, so exceeding the cap is an
-	// error, never a truncation.
-	const maxBody = 512 << 20
+	// Only HTML pages flow through here (PDFs stream to disk via
+	// FetchPDFToFile), so the cap is generous. Exceeding it is an error,
+	// never a silent truncation.
+	const maxBody = 20 << 20
 	body, err := io.ReadAll(io.LimitReader(resp.Body, maxBody+1))
 	if err != nil {
 		return nil, err
@@ -367,9 +368,39 @@ func (c *Client) AgendaPDFLastModified(ctx context.Context, m *source.Meeting) (
 	return http.ParseTime(lm)
 }
 
-// FetchPDF downloads a document PDF (minutes, agenda, packet).
-func (c *Client) FetchPDF(ctx context.Context, url string) ([]byte, error) {
-	return c.get(ctx, unwrapDoc(url))
+// FetchPDFToFile streams a document PDF (minutes, agenda, packet) to path.
+// Packets run past 500 MB, so bodies never go through memory.
+func (c *Client) FetchPDFToFile(ctx context.Context, url, path string) error {
+	if c.Delay > 0 {
+		select {
+		case <-time.After(c.Delay):
+		case <-ctx.Done():
+			return ctx.Err()
+		}
+	}
+	req, err := http.NewRequestWithContext(ctx, http.MethodGet, unwrapDoc(url), nil)
+	if err != nil {
+		return err
+	}
+	req.Header.Set("User-Agent", userAgent)
+	resp, err := c.HTTP.Do(req)
+	if err != nil {
+		return err
+	}
+	defer resp.Body.Close()
+	if resp.StatusCode != http.StatusOK {
+		return fmt.Errorf("GET %s: %s", url, resp.Status)
+	}
+	f, err := os.Create(path)
+	if err != nil {
+		return err
+	}
+	if _, err := io.Copy(f, resp.Body); err != nil {
+		f.Close()
+		os.Remove(path)
+		return err
+	}
+	return f.Close()
 }
 
 // unwrapDoc extracts the blob URL from the portal's /d/f?u=<blob>&n=<name>

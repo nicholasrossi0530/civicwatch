@@ -38,13 +38,19 @@ What is verified and what is not, stated up front:
   publishing gap, not an ingestion gap; CivicWatch ingests minutes text
   whenever the city posts it. Outcomes of past votes mostly live inside the
   next meeting's agenda ("approve the minutes of ...") and in packet PDFs.
-- **Packet attachments (staff reports, ordinance drafts) are not indexed.**
-  Many are scanned PDFs needing OCR. TODO(v0.2): OCR attachments (the
+- **Packets are indexed: 370 of 371 packet PDFs** (374 MB of staff reports,
+  ordinance drafts, and exhibits) are full-text searchable, no OCR needed
+  since the packets have real text layers back to 2021. The one failure is
+  a scanned cancellation notice for a meeting that never took place. Caveat:
+  scanned pages inside otherwise-text packets (some exhibits and maps)
+  contribute nothing to the index. OCR of those pages is a v0.2 item (the
   ZodiacCorpus pipeline transfers directly).
 - **Alert matching is plain keyword substring matching** against agenda item
-  text. No geographic awareness yet: "a development near my street" only
-  alerts if your configured street name literally appears. TODO(v0.2):
-  geographic alerting is the highest-value feature and the hard one.
+  text and, for upcoming meetings, full packet text, so a keyword buried in
+  a staff report triggers even when the agenda line says nothing. No
+  geographic awareness yet: "a development near my street" only alerts if
+  your configured street name literally appears. TODO(v0.2): geographic
+  alerting is the highest-value feature and the hard one.
 - **Lead-time caveat:** posting dates come from each agenda's own posting
   certification (406 of 420 samples); the rest use the agenda PDF's
   Last-Modified header, which is an upper bound (re-uploads move it later).

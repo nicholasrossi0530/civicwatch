@@ -7,7 +7,6 @@ package pdftext
 import (
 	"bytes"
 	"fmt"
-	"os"
 	"os/exec"
 )
 
@@ -17,20 +16,10 @@ func Available() bool {
 	return err == nil
 }
 
-// Extract returns the text layer of a PDF.
-func Extract(pdf []byte) (string, error) {
-	f, err := os.CreateTemp("", "civicwatch-*.pdf")
-	if err != nil {
-		return "", err
-	}
-	defer os.Remove(f.Name())
-	if _, err := f.Write(pdf); err != nil {
-		f.Close()
-		return "", err
-	}
-	f.Close()
+// ExtractFile returns the text layer of the PDF at path.
+func ExtractFile(path string) (string, error) {
 	var out, stderr bytes.Buffer
-	cmd := exec.Command("pdftotext", "-layout", f.Name(), "-")
+	cmd := exec.Command("pdftotext", "-layout", path, "-")
 	cmd.Stdout = &out
 	cmd.Stderr = &stderr
 	if err := cmd.Run(); err != nil {

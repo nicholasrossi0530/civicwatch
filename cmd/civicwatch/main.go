@@ -170,16 +170,9 @@ func cmdWatch(args []string) error {
 }
 
 func (a *app) ingestPacket(ctx context.Context, m *source.Meeting) error {
-	pdf, err := a.src.FetchPDF(ctx, m.PacketPDF)
+	text, err := a.fetchPDFText(ctx, m.PacketPDF)
 	if err != nil {
 		return err
-	}
-	text, err := pdftext.Extract(pdf)
-	if err != nil {
-		return err
-	}
-	if strings.TrimSpace(text) == "" {
-		return fmt.Errorf("empty text layer")
 	}
 	if err := a.st.SetPacketText(m.ID, text); err != nil {
 		return err
