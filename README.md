@@ -65,6 +65,8 @@ civicwatch search <q>   full-text search (FTS5) over agendas and minutes
 civicwatch serve        local search UI at http://127.0.0.1:8787
 civicwatch digest       write reports/manor-archive-digest.md
 civicwatch leadtime     write reports/agenda-leadtime.md
+civicwatch extract      rebuild the entities table (reports/entities.md)
+civicwatch threads      rebuild recurring-item threads (reports/recurring-threads.md)
 civicwatch notify-test  send a test notification
 ```
 
