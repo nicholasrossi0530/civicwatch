@@ -44,6 +44,31 @@ CREATE VIRTUAL TABLE IF NOT EXISTS minutes_fts USING fts5(
 CREATE VIRTUAL TABLE IF NOT EXISTS packets_fts USING fts5(
 	meeting_id UNINDEXED, text
 );
+CREATE TABLE IF NOT EXISTS entities (
+	id         INTEGER PRIMARY KEY,
+	meeting_id TEXT NOT NULL,
+	source     TEXT NOT NULL,
+	kind       TEXT NOT NULL,
+	value      TEXT NOT NULL,
+	norm       TEXT NOT NULL,
+	amount     REAL,
+	UNIQUE(meeting_id, source, kind, norm)
+);
+CREATE INDEX IF NOT EXISTS entities_kind_norm ON entities(kind, norm);
+CREATE TABLE IF NOT EXISTS threads (
+	id          INTEGER PRIMARY KEY,
+	key         TEXT NOT NULL UNIQUE,
+	sample      TEXT NOT NULL,
+	meetings    INTEGER NOT NULL,
+	first_start TEXT NOT NULL,
+	last_start  TEXT NOT NULL,
+	span_days   INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS thread_meetings (
+	thread_id  INTEGER NOT NULL,
+	meeting_id TEXT NOT NULL,
+	UNIQUE(thread_id, meeting_id)
+);
 CREATE TABLE IF NOT EXISTS agenda_posted_blob (
 	meeting_id    TEXT PRIMARY KEY,
 	last_modified TEXT NOT NULL
@@ -330,6 +355,102 @@ func (s *Store) Search(query string, limit int) ([]SearchHit, error) {
 		out = append(out, h)
 	}
 	return out, rows.Err()
+}
+
+// EntityRow is one extracted entity to persist.
+type EntityRow struct {
+	Kind   string
+	Value  string
+	Norm   string
+	Amount float64
+}
+
+// ReplaceEntities swaps a meeting's entities for one source (agenda or
+// packet). Idempotent, so extraction reruns cleanly.
+func (s *Store) ReplaceEntities(meetingID, source string, rows []EntityRow) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	if _, err := tx.Exec(`DELETE FROM entities WHERE meeting_id = ? AND source = ?`, meetingID, source); err != nil {
+		return err
+	}
+	for _, r := range rows {
+		if _, err := tx.Exec(`INSERT OR IGNORE INTO entities (meeting_id, source, kind, value, norm, amount)
+			VALUES (?, ?, ?, ?, ?, ?)`, meetingID, source, r.Kind, r.Value, r.Norm, r.Amount); err != nil {
+			return err
+		}
+	}
+	return tx.Commit()
+}
+
+// MeetingItemText is one agenda item with its meeting id.
+type MeetingItemText struct {
+	MeetingID string
+	Text      string
+}
+
+// AllItemTexts returns every stored agenda item (kind 'item') across all
+// meetings.
+func (s *Store) AllItemTexts() ([]MeetingItemText, error) {
+	rows, err := s.DB.Query(`SELECT meeting_id, text FROM items_fts WHERE kind = 'item'`)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []MeetingItemText
+	for rows.Next() {
+		var it MeetingItemText
+		if err := rows.Scan(&it.MeetingID, &it.Text); err != nil {
+			return nil, err
+		}
+		out = append(out, it)
+	}
+	return out, rows.Err()
+}
+
+// ThreadRow is one recurring-item thread to persist.
+type ThreadRow struct {
+	Key        string
+	Sample     string
+	MeetingIDs []string
+	FirstStart time.Time
+	LastStart  time.Time
+}
+
+// ReplaceThreads rebuilds the threads tables from scratch.
+func (s *Store) ReplaceThreads(threads []ThreadRow) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	if _, err := tx.Exec(`DELETE FROM threads`); err != nil {
+		return err
+	}
+	if _, err := tx.Exec(`DELETE FROM thread_meetings`); err != nil {
+		return err
+	}
+	for _, t := range threads {
+		span := int(t.LastStart.Sub(t.FirstStart).Hours() / 24)
+		res, err := tx.Exec(`INSERT INTO threads (key, sample, meetings, first_start, last_start, span_days)
+			VALUES (?, ?, ?, ?, ?, ?)`, t.Key, t.Sample, len(t.MeetingIDs),
+			t.FirstStart.Format(time.RFC3339), t.LastStart.Format(time.RFC3339), span)
+		if err != nil {
+			return err
+		}
+		id, err := res.LastInsertId()
+		if err != nil {
+			return err
+		}
+		for _, mid := range t.MeetingIDs {
+			if _, err := tx.Exec(`INSERT OR IGNORE INTO thread_meetings (thread_id, meeting_id) VALUES (?, ?)`, id, mid); err != nil {
+				return err
+			}
+		}
+	}
+	return tx.Commit()
 }
 
 // AlertedKeywords returns the lowercased keywords already alerted on for a
