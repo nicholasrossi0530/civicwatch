@@ -77,13 +77,9 @@ func cmdDigest(args []string) error {
 	rows.Close()
 	w("\n")
 
-	// Per year.
+	// Per year. The hearings query runs first: the store holds a single
+	// SQLite connection, so two result sets cannot be open at once.
 	w("## Meetings per year\n\n")
-	rows, err = db.Query(`SELECT substr(start, 1, 4) y, count(*) FROM meetings GROUP BY y ORDER BY y`)
-	if err != nil {
-		return err
-	}
-	w("| Year | Meetings | Public hearing items |\n|---|---|---|\n")
 	hearingsByYear := map[string]int{}
 	hr, err := db.Query(`SELECT substr(m.start, 1, 4) y, count(*) FROM items_fts i
 		JOIN meetings m ON m.id = i.meeting_id
@@ -98,6 +94,11 @@ func cmdDigest(args []string) error {
 		hearingsByYear[y] = n
 	}
 	hr.Close()
+	rows, err = db.Query(`SELECT substr(start, 1, 4) y, count(*) FROM meetings GROUP BY y ORDER BY y`)
+	if err != nil {
+		return err
+	}
+	w("| Year | Meetings | Public hearing items |\n|---|---|---|\n")
 	for rows.Next() {
 		var y string
 		var n int
@@ -287,4 +288,8 @@ var stopwords = map[string]bool{
 	"citizens": true, "date": true, "time": true, "location": true,
 	"discuss": true, "receive": true, "recommendation": true,
 	"consider": true, "acting": true, "behalf": true, "state": true,
+	"submitted": true, "director": true, "being": true, "more": true,
+	"less": true, "providing": true, "conduct": true, "manager": true,
+	"applicant": true, "owner": true, "located": true, "generally": true,
+	"known": true, "also": true, "interim": true,
 }
