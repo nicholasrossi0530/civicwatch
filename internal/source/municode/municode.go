@@ -335,14 +335,7 @@ func (c *Client) parseAgenda(body string, m *source.Meeting) ([]source.Item, err
 // its Last-Modified time. Used as the lead-time fallback when an agenda has
 // no parseable posting certification.
 func (c *Client) AgendaPDFLastModified(ctx context.Context, m *source.Meeting) (time.Time, error) {
-	u := m.AgendaPDF
-	// Listing links wrap the blob URL in a /d/f?u=<blob>&n=<name> redirector.
-	if i := strings.Index(u, "?u="); i >= 0 {
-		u = u[i+3:]
-		if j := strings.Index(u, "&n="); j >= 0 {
-			u = u[:j]
-		}
-	}
+	u := unwrapDoc(m.AgendaPDF)
 	if u == "" {
 		return time.Time{}, fmt.Errorf("no agenda PDF")
 	}
@@ -363,10 +356,22 @@ func (c *Client) AgendaPDFLastModified(ctx context.Context, m *source.Meeting) (
 	return http.ParseTime(lm)
 }
 
-// FetchPDF downloads a document PDF (minutes, agenda, packet) via the
-// portal's redirector or directly from blob storage.
+// FetchPDF downloads a document PDF (minutes, agenda, packet).
 func (c *Client) FetchPDF(ctx context.Context, url string) ([]byte, error) {
-	return c.get(ctx, url)
+	return c.get(ctx, unwrapDoc(url))
+}
+
+// unwrapDoc extracts the blob URL from the portal's /d/f?u=<blob>&n=<name>
+// download redirector. The n= display name contains literal spaces that make
+// the redirector URL invalid for direct requests; the blob URL is clean.
+func unwrapDoc(u string) string {
+	if i := strings.Index(u, "?u="); i >= 0 {
+		u = u[i+3:]
+		if j := strings.Index(u, "&n="); j >= 0 {
+			u = u[:j]
+		}
+	}
+	return u
 }
 
 // HTML helpers.
