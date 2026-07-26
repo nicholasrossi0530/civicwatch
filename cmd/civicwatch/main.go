@@ -1,0 +1,278 @@
+// civicwatch makes a city's public meeting records searchable and alerts a
+// resident when something they care about hits an upcoming agenda, before
+// the vote instead of after. Built first for Manor, TX.
+package main
+
+import (
+	"context"
+	"flag"
+	"fmt"
+	"os"
+	"strings"
+	"time"
+
+	"github.com/nicholasrossi0530/civicwatch/internal/alert"
+	"github.com/nicholasrossi0530/civicwatch/internal/config"
+	"github.com/nicholasrossi0530/civicwatch/internal/source"
+	"github.com/nicholasrossi0530/civicwatch/internal/source/municode"
+	"github.com/nicholasrossi0530/civicwatch/internal/store"
+)
+
+func main() {
+	if len(os.Args) < 2 {
+		usage()
+		os.Exit(2)
+	}
+	cmd, args := os.Args[1], os.Args[2:]
+	var err error
+	switch cmd {
+	case "watch":
+		err = cmdWatch(args)
+	case "search":
+		err = cmdSearch(args)
+	case "notify-test":
+		err = cmdNotifyTest(args)
+	default:
+		usage()
+		os.Exit(2)
+	}
+	if err != nil {
+		fmt.Fprintln(os.Stderr, "civicwatch:", err)
+		os.Exit(1)
+	}
+}
+
+func usage() {
+	fmt.Fprint(os.Stderr, `usage: civicwatch <command> [flags]
+
+commands:
+  watch        poll the portal once: ingest new agendas, alert on keyword matches
+  search       full-text search stored agendas and minutes
+  notify-test  send a test notification to the configured channel
+`)
+}
+
+type app struct {
+	cfg *config.Config
+	st  *store.Store
+	src *municode.Client
+}
+
+func newApp(configPath string) (*app, error) {
+	cfg, err := config.Load(configPath)
+	if err != nil {
+		return nil, err
+	}
+	if cfg.Source.Kind != "municode" {
+		return nil, fmt.Errorf("unknown source kind %q", cfg.Source.Kind)
+	}
+	if err := os.MkdirAll(dirOf(cfg.DBPath), 0o755); err != nil {
+		return nil, err
+	}
+	st, err := store.Open(cfg.DBPath)
+	if err != nil {
+		return nil, err
+	}
+	return &app{cfg: cfg, st: st, src: municode.New(cfg.Source.CID, cfg.Source.PPID)}, nil
+}
+
+func dirOf(p string) string {
+	i := strings.LastIndex(p, "/")
+	if i <= 0 {
+		return "."
+	}
+	return p[:i]
+}
+
+func (a *app) notifier() alert.Notifier {
+	return &alert.Ntfy{Server: a.cfg.Ntfy.Server, Topic: a.cfg.Ntfy.Topic}
+}
+
+// cmdWatch runs one poll pass. The scheduler (launchd) invokes this
+// repeatedly; the command itself does not loop.
+func cmdWatch(args []string) error {
+	fs := flag.NewFlagSet("watch", flag.ExitOnError)
+	configPath := fs.String("config", "civicwatch.json", "config file")
+	dryRun := fs.Bool("dry-run", false, "match and print but send no notifications")
+	fs.Parse(args)
+
+	a, err := newApp(*configPath)
+	if err != nil {
+		return err
+	}
+	defer a.st.Close()
+	ctx := context.Background()
+
+	board := source.Board{Ref: a.cfg.Source.PPID}
+	meetings, _, err := a.src.Meetings(ctx, board, 1)
+	if err != nil {
+		return fmt.Errorf("fetch meeting list: %w", err)
+	}
+	now := time.Now()
+	fmt.Printf("listing page 1: %d meetings\n", len(meetings))
+
+	for i := range meetings {
+		m := &meetings[i]
+		upcoming := !m.Start.Before(now.Truncate(24 * time.Hour))
+		var items []source.Item
+		if m.AgendaHTML != "" {
+			have, err := a.st.HasAgendaItems(m.ID)
+			if err != nil {
+				return err
+			}
+			if !have && upcoming {
+				items, err = a.src.Agenda(ctx, m)
+				if err != nil {
+					fmt.Fprintf(os.Stderr, "  agenda fetch failed for %s: %v\n", m.Title, err)
+				} else {
+					fmt.Printf("  ingested agenda: %s (%s, %d items)\n",
+						m.Title, m.Start.Format("2006-01-02"), len(items))
+				}
+			}
+		}
+		if err := a.st.UpsertMeeting(*m, items); err != nil {
+			return err
+		}
+		if !upcoming {
+			continue
+		}
+		if err := a.alertOnMatches(ctx, *m, *dryRun); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+// alertOnMatches sends one notification per meeting covering all newly
+// matched keywords. Already-alerted keywords (per channel) are skipped, so a
+// re-poll is quiet unless the agenda gained a new match.
+func (a *app) alertOnMatches(ctx context.Context, m source.Meeting, dryRun bool) error {
+	items, err := a.st.Items(m.ID)
+	if err != nil {
+		return err
+	}
+	if len(items) == 0 {
+		return nil
+	}
+	n := a.notifier()
+	sent, err := a.st.AlertedKeywords(m.ID, n.Name())
+	if err != nil {
+		return err
+	}
+	var matched []string
+	snippet := ""
+	for _, kw := range a.cfg.Keywords {
+		if sent[strings.ToLower(kw)] {
+			continue
+		}
+		for _, it := range items {
+			if containsFold(it.Text, kw) {
+				matched = append(matched, kw)
+				if snippet == "" && it.Kind == "item" {
+					snippet = truncate(it.Text, 300)
+				}
+				break
+			}
+		}
+	}
+	if len(matched) == 0 {
+		return nil
+	}
+	al := alert.Alert{
+		MeetingTitle:  m.Title,
+		Board:         m.Board,
+		Start:         m.Start,
+		DaysRemaining: daysUntil(m.Start),
+		Keywords:      matched,
+		Snippet:       snippet,
+		Link:          m.AgendaHTML,
+	}
+	if dryRun {
+		fmt.Printf("  DRY RUN alert: %s | %s\n", al.Title(), strings.Join(matched, ", "))
+		return nil
+	}
+	if err := n.Send(ctx, al); err != nil {
+		return fmt.Errorf("send alert for %s: %w", m.Title, err)
+	}
+	for _, kw := range matched {
+		if _, err := a.st.AlertSent(m.ID, strings.ToLower(kw), n.Name()); err != nil {
+			return err
+		}
+	}
+	fmt.Printf("  ALERT sent (%s): %s | matched %s\n", n.Name(), al.Title(), strings.Join(matched, ", "))
+	return nil
+}
+
+func cmdSearch(args []string) error {
+	fs := flag.NewFlagSet("search", flag.ExitOnError)
+	configPath := fs.String("config", "civicwatch.json", "config file")
+	limit := fs.Int("n", 20, "max results")
+	fs.Parse(args)
+	if fs.NArg() == 0 {
+		return fmt.Errorf("usage: civicwatch search <query>")
+	}
+	a, err := newApp(*configPath)
+	if err != nil {
+		return err
+	}
+	defer a.st.Close()
+	hits, err := a.st.Search(strings.Join(fs.Args(), " "), *limit)
+	if err != nil {
+		return err
+	}
+	if len(hits) == 0 {
+		fmt.Println("no matches")
+		return nil
+	}
+	for _, h := range hits {
+		fmt.Printf("%s  %s [%s]\n    %s\n",
+			h.Meeting.Start.Format("2006-01-02"), h.Meeting.Title, h.Source,
+			strings.ReplaceAll(h.Snippet, "\n", " "))
+	}
+	return nil
+}
+
+func cmdNotifyTest(args []string) error {
+	fs := flag.NewFlagSet("notify-test", flag.ExitOnError)
+	configPath := fs.String("config", "civicwatch.json", "config file")
+	fs.Parse(args)
+	a, err := newApp(*configPath)
+	if err != nil {
+		return err
+	}
+	defer a.st.Close()
+	n := a.notifier()
+	err = n.Send(context.Background(), alert.Alert{
+		MeetingTitle:  "CivicWatch test",
+		Start:         time.Now().Add(48 * time.Hour),
+		DaysRemaining: 2,
+		Keywords:      []string{"test"},
+		Snippet:       "If you can read this, the alert channel works.",
+	})
+	if err != nil {
+		return err
+	}
+	fmt.Printf("test notification sent via %s\n", n.Name())
+	return nil
+}
+
+func containsFold(haystack, needle string) bool {
+	return strings.Contains(strings.ToLower(haystack), strings.ToLower(needle))
+}
+
+func truncate(s string, n int) string {
+	if len(s) <= n {
+		return s
+	}
+	return s[:n] + "..."
+}
+
+// daysUntil counts calendar days from today to the meeting date in the
+// meeting's own timezone, so "1" always means tomorrow.
+func daysUntil(start time.Time) int {
+	loc := start.Location()
+	now := time.Now().In(loc)
+	today := time.Date(now.Year(), now.Month(), now.Day(), 0, 0, 0, 0, loc)
+	day := time.Date(start.Year(), start.Month(), start.Day(), 0, 0, 0, 0, loc)
+	return int(day.Sub(today).Hours() / 24)
+}
