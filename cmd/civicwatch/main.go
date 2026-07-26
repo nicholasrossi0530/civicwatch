@@ -28,8 +28,16 @@ func main() {
 	switch cmd {
 	case "watch":
 		err = cmdWatch(args)
+	case "backfill":
+		err = cmdBackfill(args)
+	case "digest":
+		err = cmdDigest(args)
+	case "leadtime":
+		err = cmdLeadtime(args)
 	case "search":
 		err = cmdSearch(args)
+	case "serve":
+		err = cmdServe(args)
 	case "notify-test":
 		err = cmdNotifyTest(args)
 	default:
@@ -47,7 +55,11 @@ func usage() {
 
 commands:
   watch        poll the portal once: ingest new agendas, alert on keyword matches
+  backfill     load every listed meeting: rows, agenda text, minutes text
+  digest       write the archive digest report (reports/manor-archive-digest.md)
+  leadtime     measure agenda-posting lead time (reports/agenda-leadtime.md)
   search       full-text search stored agendas and minutes
+  serve        run the local search UI (http://127.0.0.1:8787)
   notify-test  send a test notification to the configured channel
 `)
 }
