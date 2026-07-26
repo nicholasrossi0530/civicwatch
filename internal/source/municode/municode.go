@@ -46,7 +46,7 @@ func New(cid, allPPID string) *Client {
 		BaseURL: "https://meetings.municode.com",
 		CID:     cid,
 		AllPPID: allPPID,
-		HTTP:    &http.Client{Timeout: 60 * time.Second},
+		HTTP:    &http.Client{Timeout: 5 * time.Minute}, // packet PDFs run past 15 MB
 		Delay:   300 * time.Millisecond,
 		loc:     loc,
 	}
@@ -75,8 +75,18 @@ func (c *Client) get(ctx context.Context, url string) ([]byte, error) {
 	if resp.StatusCode != http.StatusOK {
 		return nil, fmt.Errorf("GET %s: %s", url, resp.Status)
 	}
-	// Packet PDFs run past 15 MB; the cap only guards against runaway bodies.
-	return io.ReadAll(io.LimitReader(resp.Body, 100<<20))
+	// Packet PDFs run past 100 MB. A silently truncated PDF loses its
+	// trailing xref table and parses as corrupt, so exceeding the cap is an
+	// error, never a truncation.
+	const maxBody = 512 << 20
+	body, err := io.ReadAll(io.LimitReader(resp.Body, maxBody+1))
+	if err != nil {
+		return nil, err
+	}
+	if len(body) > maxBody {
+		return nil, fmt.Errorf("GET %s: body exceeds %d MB cap", url, maxBody>>20)
+	}
+	return body, nil
 }
 
 func (c *Client) listURL(ppid string, page int) string {
