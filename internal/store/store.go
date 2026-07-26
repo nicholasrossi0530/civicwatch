@@ -41,6 +41,10 @@ CREATE VIRTUAL TABLE IF NOT EXISTS items_fts USING fts5(
 CREATE VIRTUAL TABLE IF NOT EXISTS minutes_fts USING fts5(
 	meeting_id UNINDEXED, text
 );
+CREATE TABLE IF NOT EXISTS agenda_posted_blob (
+	meeting_id    TEXT PRIMARY KEY,
+	last_modified TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS alerts (
 	id         INTEGER PRIMARY KEY,
 	meeting_id TEXT NOT NULL,
