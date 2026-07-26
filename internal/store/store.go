@@ -1,0 +1,309 @@
+// Package store persists meetings, agenda text, minutes text, and sent
+// alerts in a single SQLite database with FTS5 full-text indexes.
+package store
+
+import (
+	"database/sql"
+	"fmt"
+	"strings"
+	"time"
+
+	_ "modernc.org/sqlite"
+
+	"github.com/nicholasrossi0530/civicwatch/internal/source"
+)
+
+type Store struct {
+	DB *sql.DB
+}
+
+const schema = `
+CREATE TABLE IF NOT EXISTS meetings (
+	id            TEXT PRIMARY KEY,
+	board         TEXT NOT NULL,
+	title         TEXT NOT NULL,
+	start         TEXT NOT NULL,
+	location      TEXT NOT NULL DEFAULT '',
+	agenda_pdf    TEXT NOT NULL DEFAULT '',
+	agenda_html   TEXT NOT NULL DEFAULT '',
+	packet_pdf    TEXT NOT NULL DEFAULT '',
+	packet_html   TEXT NOT NULL DEFAULT '',
+	minutes_pdf   TEXT NOT NULL DEFAULT '',
+	video_url     TEXT NOT NULL DEFAULT '',
+	agenda_posted TEXT NOT NULL DEFAULT '',
+	has_minutes_text INTEGER NOT NULL DEFAULT 0,
+	ingested_at   TEXT NOT NULL
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS items_fts USING fts5(
+	meeting_id UNINDEXED, position UNINDEXED, kind UNINDEXED,
+	section, label UNINDEXED, text
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS minutes_fts USING fts5(
+	meeting_id UNINDEXED, text
+);
+CREATE TABLE IF NOT EXISTS alerts (
+	id         INTEGER PRIMARY KEY,
+	meeting_id TEXT NOT NULL,
+	keyword    TEXT NOT NULL,
+	channel    TEXT NOT NULL,
+	sent_at    TEXT NOT NULL,
+	UNIQUE(meeting_id, keyword, channel)
+);
+`
+
+func Open(path string) (*Store, error) {
+	db, err := sql.Open("sqlite", path)
+	if err != nil {
+		return nil, err
+	}
+	db.SetMaxOpenConns(1)
+	if _, err := db.Exec(schema); err != nil {
+		db.Close()
+		return nil, fmt.Errorf("apply schema: %w", err)
+	}
+	return &Store{DB: db}, nil
+}
+
+func (s *Store) Close() error { return s.DB.Close() }
+
+// UpsertMeeting writes the meeting row and replaces its agenda items.
+// Items may be nil when only the listing row is known.
+func (s *Store) UpsertMeeting(m source.Meeting, items []source.Item) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	posted := ""
+	if !m.AgendaPosted.IsZero() {
+		posted = m.AgendaPosted.Format(time.RFC3339)
+	}
+	_, err = tx.Exec(`
+		INSERT INTO meetings (id, board, title, start, location, agenda_pdf, agenda_html,
+			packet_pdf, packet_html, minutes_pdf, video_url, agenda_posted, ingested_at)
+		VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+		ON CONFLICT(id) DO UPDATE SET
+			board = CASE WHEN excluded.board != '' THEN excluded.board ELSE meetings.board END,
+			title = excluded.title,
+			start = excluded.start,
+			location = CASE WHEN excluded.location != '' THEN excluded.location ELSE meetings.location END,
+			agenda_pdf = CASE WHEN excluded.agenda_pdf != '' THEN excluded.agenda_pdf ELSE meetings.agenda_pdf END,
+			agenda_html = CASE WHEN excluded.agenda_html != '' THEN excluded.agenda_html ELSE meetings.agenda_html END,
+			packet_pdf = CASE WHEN excluded.packet_pdf != '' THEN excluded.packet_pdf ELSE meetings.packet_pdf END,
+			packet_html = CASE WHEN excluded.packet_html != '' THEN excluded.packet_html ELSE meetings.packet_html END,
+			minutes_pdf = CASE WHEN excluded.minutes_pdf != '' THEN excluded.minutes_pdf ELSE meetings.minutes_pdf END,
+			video_url = CASE WHEN excluded.video_url != '' THEN excluded.video_url ELSE meetings.video_url END,
+			agenda_posted = CASE WHEN excluded.agenda_posted != '' THEN excluded.agenda_posted ELSE meetings.agenda_posted END,
+			ingested_at = excluded.ingested_at`,
+		m.ID, m.Board, m.Title, m.Start.Format(time.RFC3339), m.Location,
+		m.AgendaPDF, m.AgendaHTML, m.PacketPDF, m.PacketHTML, m.MinutesPDF,
+		m.VideoURL, posted, time.Now().Format(time.RFC3339))
+	if err != nil {
+		return err
+	}
+	if items != nil {
+		if _, err := tx.Exec(`DELETE FROM items_fts WHERE meeting_id = ?`, m.ID); err != nil {
+			return err
+		}
+		for _, it := range items {
+			if _, err := tx.Exec(`INSERT INTO items_fts (meeting_id, position, kind, section, label, text)
+				VALUES (?, ?, ?, ?, ?, ?)`,
+				m.ID, it.Position, it.Kind, it.Section, it.Label, it.Text); err != nil {
+				return err
+			}
+		}
+	}
+	return tx.Commit()
+}
+
+// HasAgendaItems reports whether agenda text is already stored for a meeting.
+func (s *Store) HasAgendaItems(meetingID string) (bool, error) {
+	var n int
+	err := s.DB.QueryRow(`SELECT count(*) FROM items_fts WHERE meeting_id = ?`, meetingID).Scan(&n)
+	return n > 0, err
+}
+
+// SetMinutesText replaces the stored minutes text for a meeting.
+func (s *Store) SetMinutesText(meetingID, text string) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	if _, err := tx.Exec(`DELETE FROM minutes_fts WHERE meeting_id = ?`, meetingID); err != nil {
+		return err
+	}
+	if _, err := tx.Exec(`INSERT INTO minutes_fts (meeting_id, text) VALUES (?, ?)`, meetingID, text); err != nil {
+		return err
+	}
+	if _, err := tx.Exec(`UPDATE meetings SET has_minutes_text = 1 WHERE id = ?`, meetingID); err != nil {
+		return err
+	}
+	return tx.Commit()
+}
+
+// Meeting is a stored meeting row.
+type Meeting struct {
+	ID             string
+	Board          string
+	Title          string
+	Start          time.Time
+	Location       string
+	AgendaPDF      string
+	AgendaHTML     string
+	PacketPDF      string
+	PacketHTML     string
+	MinutesPDF     string
+	VideoURL       string
+	AgendaPosted   time.Time
+	HasMinutesText bool
+}
+
+func scanMeeting(rows *sql.Rows) (Meeting, error) {
+	var m Meeting
+	var start, posted string
+	err := rows.Scan(&m.ID, &m.Board, &m.Title, &start, &m.Location, &m.AgendaPDF,
+		&m.AgendaHTML, &m.PacketPDF, &m.PacketHTML, &m.MinutesPDF, &m.VideoURL,
+		&posted, &m.HasMinutesText)
+	if err != nil {
+		return m, err
+	}
+	m.Start, _ = time.Parse(time.RFC3339, start)
+	if posted != "" {
+		m.AgendaPosted, _ = time.Parse(time.RFC3339, posted)
+	}
+	return m, nil
+}
+
+const meetingCols = `id, board, title, start, location, agenda_pdf, agenda_html, packet_pdf, packet_html, minutes_pdf, video_url, agenda_posted, has_minutes_text`
+
+// Meetings returns stored meetings matching the given WHERE clause.
+func (s *Store) Meetings(where string, args ...any) ([]Meeting, error) {
+	q := `SELECT ` + meetingCols + ` FROM meetings`
+	if where != "" {
+		q += ` WHERE ` + where
+	}
+	q += ` ORDER BY start DESC`
+	rows, err := s.DB.Query(q, args...)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []Meeting
+	for rows.Next() {
+		m, err := scanMeeting(rows)
+		if err != nil {
+			return nil, err
+		}
+		out = append(out, m)
+	}
+	return out, rows.Err()
+}
+
+// ItemText is stored agenda text for one meeting.
+type ItemText struct {
+	Kind    string
+	Section string
+	Label   string
+	Text    string
+}
+
+// Items returns the stored agenda text of a meeting in document order.
+func (s *Store) Items(meetingID string) ([]ItemText, error) {
+	rows, err := s.DB.Query(`SELECT kind, section, label, text FROM items_fts
+		WHERE meeting_id = ? ORDER BY CAST(position AS INTEGER)`, meetingID)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []ItemText
+	for rows.Next() {
+		var it ItemText
+		if err := rows.Scan(&it.Kind, &it.Section, &it.Label, &it.Text); err != nil {
+			return nil, err
+		}
+		out = append(out, it)
+	}
+	return out, rows.Err()
+}
+
+// SearchHit is one full-text match.
+type SearchHit struct {
+	Meeting Meeting
+	Source  string // agenda or minutes
+	Snippet string
+}
+
+// Search runs an FTS5 query over agenda items and minutes.
+func (s *Store) Search(query string, limit int) ([]SearchHit, error) {
+	q := `
+		SELECT m.` + strings.ReplaceAll(meetingCols, ", ", ", m.") + `, hits.src, hits.snip
+		FROM (
+			SELECT meeting_id, 'agenda' AS src,
+				snippet(items_fts, 5, '>>', '<<', ' ... ', 20) AS snip,
+				rank AS r
+			FROM items_fts WHERE items_fts MATCH ?1
+			UNION ALL
+			SELECT meeting_id, 'minutes' AS src,
+				snippet(minutes_fts, 1, '>>', '<<', ' ... ', 20) AS snip,
+				rank AS r
+			FROM minutes_fts WHERE minutes_fts MATCH ?1
+		) hits
+		JOIN meetings m ON m.id = hits.meeting_id
+		ORDER BY hits.r LIMIT ?2`
+	rows, err := s.DB.Query(q, query, limit)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []SearchHit
+	for rows.Next() {
+		var h SearchHit
+		var start, posted string
+		err := rows.Scan(&h.Meeting.ID, &h.Meeting.Board, &h.Meeting.Title, &start,
+			&h.Meeting.Location, &h.Meeting.AgendaPDF, &h.Meeting.AgendaHTML,
+			&h.Meeting.PacketPDF, &h.Meeting.PacketHTML, &h.Meeting.MinutesPDF,
+			&h.Meeting.VideoURL, &posted, &h.Meeting.HasMinutesText, &h.Source, &h.Snippet)
+		if err != nil {
+			return nil, err
+		}
+		h.Meeting.Start, _ = time.Parse(time.RFC3339, start)
+		if posted != "" {
+			h.Meeting.AgendaPosted, _ = time.Parse(time.RFC3339, posted)
+		}
+		out = append(out, h)
+	}
+	return out, rows.Err()
+}
+
+// AlertedKeywords returns the lowercased keywords already alerted on for a
+// meeting over the given channel.
+func (s *Store) AlertedKeywords(meetingID, channel string) (map[string]bool, error) {
+	rows, err := s.DB.Query(`SELECT keyword FROM alerts WHERE meeting_id = ? AND channel = ?`,
+		meetingID, channel)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	out := map[string]bool{}
+	for rows.Next() {
+		var kw string
+		if err := rows.Scan(&kw); err != nil {
+			return nil, err
+		}
+		out[strings.ToLower(kw)] = true
+	}
+	return out, rows.Err()
+}
+
+// AlertSent records that an alert went out; it returns false when an alert
+// for this meeting, keyword, and channel was already recorded.
+func (s *Store) AlertSent(meetingID, keyword, channel string) (bool, error) {
+	res, err := s.DB.Exec(`INSERT OR IGNORE INTO alerts (meeting_id, keyword, channel, sent_at)
+		VALUES (?, ?, ?, ?)`, meetingID, keyword, channel, time.Now().Format(time.RFC3339))
+	if err != nil {
+		return false, err
+	}
+	n, err := res.RowsAffected()
+	return n > 0, err
+}
