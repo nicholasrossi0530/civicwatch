@@ -75,7 +75,8 @@ func (c *Client) get(ctx context.Context, url string) ([]byte, error) {
 	if resp.StatusCode != http.StatusOK {
 		return nil, fmt.Errorf("GET %s: %s", url, resp.Status)
 	}
-	return io.ReadAll(io.LimitReader(resp.Body, 20<<20))
+	// Packet PDFs run past 15 MB; the cap only guards against runaway bodies.
+	return io.ReadAll(io.LimitReader(resp.Body, 100<<20))
 }
 
 func (c *Client) listURL(ppid string, page int) string {

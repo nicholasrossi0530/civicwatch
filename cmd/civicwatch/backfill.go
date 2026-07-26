@@ -9,17 +9,19 @@ import (
 
 	"github.com/nicholasrossi0530/civicwatch/internal/pdftext"
 	"github.com/nicholasrossi0530/civicwatch/internal/source"
+	"github.com/nicholasrossi0530/civicwatch/internal/store"
 )
 
 // cmdBackfill loads every meeting the portal lists: listing rows from each
 // board's pages (so meetings get board attribution), then the all-meetings
-// pages for anything not in a board list, then agenda text and minutes text
-// for every meeting that has the documents. Re-running skips what is already
-// stored, so an interrupted backfill resumes.
+// pages for anything not in a board list, then agenda text, minutes text,
+// and packet text for every meeting that has the documents. Re-running skips
+// what is already stored, so an interrupted backfill resumes.
 func cmdBackfill(args []string) error {
 	fs := flag.NewFlagSet("backfill", flag.ExitOnError)
 	configPath := fs.String("config", "civicwatch.json", "config file")
 	skipMinutes := fs.Bool("skip-minutes", false, "do not download minutes PDFs")
+	skipPackets := fs.Bool("skip-packets", false, "do not download packet PDFs")
 	fs.Parse(args)
 
 	a, err := newApp(*configPath)
@@ -102,45 +104,60 @@ func cmdBackfill(args []string) error {
 	}
 	fmt.Printf("agendas: %d fetched, %d already stored, %d failed\n", fetched, skipped, failed)
 
-	// Pass 3: minutes text.
-	if *skipMinutes {
-		return nil
+	// Pass 3: minutes text. Pass 4: packet text.
+	if !*skipMinutes {
+		if err := a.extractPDFTexts(ctx, "minutes", "minutes_pdf != '' AND has_minutes_text = 0",
+			func(m store.Meeting) string { return m.MinutesPDF }, a.st.SetMinutesText); err != nil {
+			return err
+		}
 	}
+	if !*skipPackets {
+		if err := a.extractPDFTexts(ctx, "packet", "packet_pdf != '' AND has_packet_text = 0",
+			func(m store.Meeting) string { return m.PacketPDF }, a.st.SetPacketText); err != nil {
+			return err
+		}
+	}
+	return nil
+}
+
+// extractPDFTexts downloads each matching meeting's PDF, extracts its text
+// layer, and stores it. Failures skip the meeting rather than aborting the
+// pass; a re-run retries only what is still missing.
+func (a *app) extractPDFTexts(ctx context.Context, kind, where string,
+	url func(store.Meeting) string, save func(id, text string) error) error {
 	if !pdftext.Available() {
-		fmt.Fprintln(os.Stderr, "pdftotext not found on PATH; skipping minutes text (brew install poppler)")
+		fmt.Fprintf(os.Stderr, "pdftotext not found on PATH; skipping %s text (brew install poppler)\n", kind)
 		return nil
 	}
-	withMinutes, err := a.st.Meetings("minutes_pdf != '' AND has_minutes_text = 0")
+	pending, err := a.st.Meetings(where)
 	if err != nil {
 		return err
 	}
-	mFetched, mFailed := 0, 0
-	for _, sm := range withMinutes {
-		pdf, err := a.src.FetchPDF(ctx, sm.MinutesPDF)
+	fetched, failed := 0, 0
+	for _, sm := range pending {
+		pdf, err := a.src.FetchPDF(ctx, url(sm))
 		if err != nil {
-			mFailed++
-			fmt.Fprintf(os.Stderr, "  minutes %s (%s): %v\n", sm.Title, sm.Start.Format("2006-01-02"), err)
+			failed++
+			fmt.Fprintf(os.Stderr, "  %s %s (%s): %v\n", kind, sm.Title, sm.Start.Format("2006-01-02"), err)
 			continue
 		}
 		text, err := pdftext.Extract(pdf)
+		if err == nil && strings.TrimSpace(text) == "" {
+			err = fmt.Errorf("empty text layer (scanned?)")
+		}
 		if err != nil {
-			mFailed++
-			fmt.Fprintf(os.Stderr, "  minutes %s (%s): %v\n", sm.Title, sm.Start.Format("2006-01-02"), err)
+			failed++
+			fmt.Fprintf(os.Stderr, "  %s %s (%s): %v\n", kind, sm.Title, sm.Start.Format("2006-01-02"), err)
 			continue
 		}
-		if strings.TrimSpace(text) == "" {
-			mFailed++
-			fmt.Fprintf(os.Stderr, "  minutes %s (%s): empty text layer (scanned?)\n", sm.Title, sm.Start.Format("2006-01-02"))
-			continue
-		}
-		if err := a.st.SetMinutesText(sm.ID, text); err != nil {
+		if err := save(sm.ID, text); err != nil {
 			return err
 		}
-		mFetched++
-		if mFetched%25 == 0 {
-			fmt.Printf("  minutes: %d extracted\n", mFetched)
+		fetched++
+		if fetched%25 == 0 {
+			fmt.Printf("  %s: %d of %d extracted\n", kind, fetched, len(pending))
 		}
 	}
-	fmt.Printf("minutes: %d extracted, %d failed or empty\n", mFetched, mFailed)
+	fmt.Printf("%s: %d extracted, %d failed or empty\n", kind, fetched, failed)
 	return nil
 }

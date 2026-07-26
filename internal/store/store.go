@@ -41,6 +41,9 @@ CREATE VIRTUAL TABLE IF NOT EXISTS items_fts USING fts5(
 CREATE VIRTUAL TABLE IF NOT EXISTS minutes_fts USING fts5(
 	meeting_id UNINDEXED, text
 );
+CREATE VIRTUAL TABLE IF NOT EXISTS packets_fts USING fts5(
+	meeting_id UNINDEXED, text
+);
 CREATE TABLE IF NOT EXISTS agenda_posted_blob (
 	meeting_id    TEXT PRIMARY KEY,
 	last_modified TEXT NOT NULL
@@ -64,6 +67,19 @@ func Open(path string) (*Store, error) {
 	if _, err := db.Exec(schema); err != nil {
 		db.Close()
 		return nil, fmt.Errorf("apply schema: %w", err)
+	}
+	// has_packet_text arrived after v0.1 databases were created.
+	var n int
+	if err := db.QueryRow(`SELECT count(*) FROM pragma_table_info('meetings')
+		WHERE name = 'has_packet_text'`).Scan(&n); err != nil {
+		db.Close()
+		return nil, err
+	}
+	if n == 0 {
+		if _, err := db.Exec(`ALTER TABLE meetings ADD COLUMN has_packet_text INTEGER NOT NULL DEFAULT 0`); err != nil {
+			db.Close()
+			return nil, fmt.Errorf("migrate has_packet_text: %w", err)
+		}
 	}
 	return &Store{DB: db}, nil
 }
@@ -146,6 +162,35 @@ func (s *Store) SetMinutesText(meetingID, text string) error {
 	return tx.Commit()
 }
 
+// SetPacketText replaces the stored packet text for a meeting.
+func (s *Store) SetPacketText(meetingID, text string) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	if _, err := tx.Exec(`DELETE FROM packets_fts WHERE meeting_id = ?`, meetingID); err != nil {
+		return err
+	}
+	if _, err := tx.Exec(`INSERT INTO packets_fts (meeting_id, text) VALUES (?, ?)`, meetingID, text); err != nil {
+		return err
+	}
+	if _, err := tx.Exec(`UPDATE meetings SET has_packet_text = 1 WHERE id = ?`, meetingID); err != nil {
+		return err
+	}
+	return tx.Commit()
+}
+
+// PacketText returns the stored packet text for a meeting, or "" when none.
+func (s *Store) PacketText(meetingID string) (string, error) {
+	var text string
+	err := s.DB.QueryRow(`SELECT text FROM packets_fts WHERE meeting_id = ?`, meetingID).Scan(&text)
+	if err == sql.ErrNoRows {
+		return "", nil
+	}
+	return text, err
+}
+
 // Meeting is a stored meeting row.
 type Meeting struct {
 	ID             string
@@ -161,6 +206,7 @@ type Meeting struct {
 	VideoURL       string
 	AgendaPosted   time.Time
 	HasMinutesText bool
+	HasPacketText  bool
 }
 
 func scanMeeting(rows *sql.Rows) (Meeting, error) {
@@ -168,7 +214,7 @@ func scanMeeting(rows *sql.Rows) (Meeting, error) {
 	var start, posted string
 	err := rows.Scan(&m.ID, &m.Board, &m.Title, &start, &m.Location, &m.AgendaPDF,
 		&m.AgendaHTML, &m.PacketPDF, &m.PacketHTML, &m.MinutesPDF, &m.VideoURL,
-		&posted, &m.HasMinutesText)
+		&posted, &m.HasMinutesText, &m.HasPacketText)
 	if err != nil {
 		return m, err
 	}
@@ -179,7 +225,7 @@ func scanMeeting(rows *sql.Rows) (Meeting, error) {
 	return m, nil
 }
 
-const meetingCols = `id, board, title, start, location, agenda_pdf, agenda_html, packet_pdf, packet_html, minutes_pdf, video_url, agenda_posted, has_minutes_text`
+const meetingCols = `id, board, title, start, location, agenda_pdf, agenda_html, packet_pdf, packet_html, minutes_pdf, video_url, agenda_posted, has_minutes_text, has_packet_text`
 
 // Meetings returns stored meetings matching the given WHERE clause.
 func (s *Store) Meetings(where string, args ...any) ([]Meeting, error) {
@@ -234,11 +280,11 @@ func (s *Store) Items(meetingID string) ([]ItemText, error) {
 // SearchHit is one full-text match.
 type SearchHit struct {
 	Meeting Meeting
-	Source  string // agenda or minutes
+	Source  string // agenda, minutes, or packet
 	Snippet string
 }
 
-// Search runs an FTS5 query over agenda items and minutes.
+// Search runs an FTS5 query over agenda items, minutes, and packets.
 func (s *Store) Search(query string, limit int) ([]SearchHit, error) {
 	q := `
 		SELECT m.` + strings.ReplaceAll(meetingCols, ", ", ", m.") + `, hits.src, hits.snip
@@ -252,6 +298,11 @@ func (s *Store) Search(query string, limit int) ([]SearchHit, error) {
 				snippet(minutes_fts, 1, '>>', '<<', ' ... ', 20) AS snip,
 				rank AS r
 			FROM minutes_fts WHERE minutes_fts MATCH ?1
+			UNION ALL
+			SELECT meeting_id, 'packet' AS src,
+				snippet(packets_fts, 1, '>>', '<<', ' ... ', 20) AS snip,
+				rank AS r
+			FROM packets_fts WHERE packets_fts MATCH ?1
 		) hits
 		JOIN meetings m ON m.id = hits.meeting_id
 		ORDER BY hits.r LIMIT ?2`
@@ -267,7 +318,8 @@ func (s *Store) Search(query string, limit int) ([]SearchHit, error) {
 		err := rows.Scan(&h.Meeting.ID, &h.Meeting.Board, &h.Meeting.Title, &start,
 			&h.Meeting.Location, &h.Meeting.AgendaPDF, &h.Meeting.AgendaHTML,
 			&h.Meeting.PacketPDF, &h.Meeting.PacketHTML, &h.Meeting.MinutesPDF,
-			&h.Meeting.VideoURL, &posted, &h.Meeting.HasMinutesText, &h.Source, &h.Snippet)
+			&h.Meeting.VideoURL, &posted, &h.Meeting.HasMinutesText,
+			&h.Meeting.HasPacketText, &h.Source, &h.Snippet)
 		if err != nil {
 			return nil, err
 		}

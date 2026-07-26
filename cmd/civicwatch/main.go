@@ -13,6 +13,7 @@ import (
 
 	"github.com/nicholasrossi0530/civicwatch/internal/alert"
 	"github.com/nicholasrossi0530/civicwatch/internal/config"
+	"github.com/nicholasrossi0530/civicwatch/internal/pdftext"
 	"github.com/nicholasrossi0530/civicwatch/internal/source"
 	"github.com/nicholasrossi0530/civicwatch/internal/source/municode"
 	"github.com/nicholasrossi0530/civicwatch/internal/store"
@@ -54,8 +55,8 @@ func usage() {
 	fmt.Fprint(os.Stderr, `usage: civicwatch <command> [flags]
 
 commands:
-  watch        poll the portal once: ingest new agendas, alert on keyword matches
-  backfill     load every listed meeting: rows, agenda text, minutes text
+  watch        poll the portal once: ingest new agendas and packets, alert on keyword matches
+  backfill     load every listed meeting: rows, agenda text, minutes text, packet text
   digest       write the archive digest report (reports/manor-archive-digest.md)
   leadtime     measure agenda-posting lead time (reports/agenda-leadtime.md)
   search       full-text search stored agendas and minutes
@@ -148,6 +149,19 @@ func cmdWatch(args []string) error {
 		if !upcoming {
 			continue
 		}
+		// Packet text carries the staff reports and ordinance drafts, which
+		// is where the substance lives; match keywords there too.
+		if m.PacketPDF != "" && pdftext.Available() {
+			have, err := a.st.PacketText(m.ID)
+			if err != nil {
+				return err
+			}
+			if have == "" {
+				if err := a.ingestPacket(ctx, m); err != nil {
+					fmt.Fprintf(os.Stderr, "  packet fetch failed for %s: %v\n", m.Title, err)
+				}
+			}
+		}
 		if err := a.alertOnMatches(ctx, *m, *dryRun); err != nil {
 			return err
 		}
@@ -155,15 +169,39 @@ func cmdWatch(args []string) error {
 	return nil
 }
 
+func (a *app) ingestPacket(ctx context.Context, m *source.Meeting) error {
+	pdf, err := a.src.FetchPDF(ctx, m.PacketPDF)
+	if err != nil {
+		return err
+	}
+	text, err := pdftext.Extract(pdf)
+	if err != nil {
+		return err
+	}
+	if strings.TrimSpace(text) == "" {
+		return fmt.Errorf("empty text layer")
+	}
+	if err := a.st.SetPacketText(m.ID, text); err != nil {
+		return err
+	}
+	fmt.Printf("  ingested packet: %s (%s, %d chars)\n", m.Title, m.Start.Format("2006-01-02"), len(text))
+	return nil
+}
+
 // alertOnMatches sends one notification per meeting covering all newly
-// matched keywords. Already-alerted keywords (per channel) are skipped, so a
-// re-poll is quiet unless the agenda gained a new match.
+// matched keywords, checking agenda items first and packet text (staff
+// reports, ordinance drafts) second. Already-alerted keywords (per channel)
+// are skipped, so a re-poll is quiet unless the meeting gained a new match.
 func (a *app) alertOnMatches(ctx context.Context, m source.Meeting, dryRun bool) error {
 	items, err := a.st.Items(m.ID)
 	if err != nil {
 		return err
 	}
-	if len(items) == 0 {
+	packetText, err := a.st.PacketText(m.ID)
+	if err != nil {
+		return err
+	}
+	if len(items) == 0 && packetText == "" {
 		return nil
 	}
 	n := a.notifier()
@@ -177,14 +215,24 @@ func (a *app) alertOnMatches(ctx context.Context, m source.Meeting, dryRun bool)
 		if sent[strings.ToLower(kw)] {
 			continue
 		}
+		hit := false
 		for _, it := range items {
 			if containsFold(it.Text, kw) {
-				matched = append(matched, kw)
+				hit = true
 				if snippet == "" && it.Kind == "item" {
 					snippet = truncate(it.Text, 300)
 				}
 				break
 			}
+		}
+		if !hit && containsFold(packetText, kw) {
+			hit = true
+			if snippet == "" {
+				snippet = "In packet: " + packetSnippet(packetText, kw, 260)
+			}
+		}
+		if hit {
+			matched = append(matched, kw)
 		}
 	}
 	if len(matched) == 0 {
@@ -270,6 +318,24 @@ func cmdNotifyTest(args []string) error {
 
 func containsFold(haystack, needle string) bool {
 	return strings.Contains(strings.ToLower(haystack), strings.ToLower(needle))
+}
+
+// packetSnippet returns a whitespace-collapsed window of packet text around
+// the first occurrence of the keyword.
+func packetSnippet(text, kw string, width int) string {
+	i := strings.Index(strings.ToLower(text), strings.ToLower(kw))
+	if i < 0 {
+		return ""
+	}
+	start := i - width/3
+	if start < 0 {
+		start = 0
+	}
+	end := i + len(kw) + 2*width/3
+	if end > len(text) {
+		end = len(text)
+	}
+	return strings.Join(strings.Fields(text[start:end]), " ")
 }
 
 func truncate(s string, n int) string {
