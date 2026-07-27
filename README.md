@@ -35,13 +35,12 @@ CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o civicwatch ./cmd/civicwatch
 
 ## Add your city
 
-Your city qualifies if its agendas live on meetings.municode.com. Find the
-link on your city's website (usually "Agendas & Minutes"), which looks like
-`https://meetings.municode.com/PublishPage/index?cid=YOURCITY&ppid=...`.
-Then:
+Your city qualifies if its agendas live on meetings.municode.com or on a
+CivicPlus AgendaCenter (`<citysite>/AgendaCenter`). Find the link on your
+city's website (usually "Agendas & Minutes"). Then:
 
 ```
-./civicwatch add-city -url "<that link>" -name "Your City" [-tz America/Chicago]
+./civicwatch add-city -url "<that link>" -name "Your City" [-kind civicplus] [-tz America/Chicago]
 ./civicwatch backfill -city your-city
 ./civicwatch extract -city your-city && ./civicwatch threads -city your-city
 ./civicwatch coverage -city your-city
@@ -52,7 +51,7 @@ Then:
 `cities/<slug>.local.json`, which is gitignored. Each city gets its own
 database under `data/` and reports under `reports/<slug>/`. Cities on other
 vendors (Legistar, Granicus, CivicClerk, PrimeGov) need a source adapter
-first; see CONTRIBUTING.md.
+first; see CONTRIBUTING.md for the four things an adapter ships.
 
 ## Does the alert arrive in time to act?
 

@@ -40,9 +40,21 @@ listing, structured agendas, document download, and document timestamps.
 3. City configs select it via `"source": {"kind": "<vendor>", ...}`.
 
 Everything above the interface (extraction, decisions, money tags, geo,
-reports) is vendor-agnostic. Municode (`internal/source/municode/`) is the
-reference implementation; its golden tests parse saved live pages from
-`testdata/`.
+reports) is vendor-agnostic. Two implementations exist: Municode
+(`internal/source/municode/`) and CivicPlus AgendaCenter
+(`internal/source/civicplus/`). Each has golden tests over saved live
+pages in its `testdata/`, asserting the same contract: the type satisfies
+`source.Source`, listing rows carry stable ids, dates, and document
+links, and agenda parsing yields items. A new vendor should ship the
+same four things: the implementation, saved live pages, the contract
+assertions, and an `add-city` validation run against a real city.
+
+One field lesson worth knowing before picking a vendor to add: portals
+churn. Two of the six onboarded cities (Bay City on Municode, Elgin on
+AgendaCenter) stopped publishing to their portals after a vendor
+migration, and two of the three originally intended CivicPlus test
+cities had already left the platform. Verify a city is live before
+counting it.
 
 Portal variants already handled by the Municode adapter, for calibration:
 agenda HTML plus PDFs (Manor), PDF-only agendas with a venue column
