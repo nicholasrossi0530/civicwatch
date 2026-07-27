@@ -1,14 +1,19 @@
-// Package config loads the civicwatch JSON config file.
+// Package config loads per-city JSON configs.
+//
+// Public city config lives in cities/<slug>.json (committed, no secrets).
+// Personal values (ntfy topic, home address, alternate db path) go in
+// cities/<slug>.local.json, which is gitignored and overlays the base.
 package config
 
 import (
 	"encoding/json"
 	"fmt"
 	"os"
+	"strings"
 )
 
 type Source struct {
-	Kind string `json:"kind"` // only "municode" in v0.1
+	Kind string `json:"kind"` // "municode" is the only implementation in-tree
 	CID  string `json:"cid"`
 	PPID string `json:"ppid"` // the all-meetings publish page id
 }
@@ -25,25 +30,42 @@ type SMTP struct {
 	To   string `json:"to"`
 }
 
+// Config describes one city. Boards and Cadence are informational for
+// humans reading the config; the portal itself is authoritative for both.
 type Config struct {
-	DBPath   string   `json:"db_path"`
-	Source   Source   `json:"source"`
-	Keywords []string `json:"keywords"`
-	Ntfy     Ntfy     `json:"ntfy"`
-	SMTP     SMTP     `json:"smtp"`
+	Name        string   `json:"name"`
+	Slug        string   `json:"slug"`
+	Timezone    string   `json:"timezone"`
+	DBPath      string   `json:"db_path"`
+	Source      Source   `json:"source"`
+	Swagit      string   `json:"swagit,omitempty"`
+	Boards      []string `json:"boards,omitempty"`
+	Cadence     string   `json:"cadence,omitempty"`
+	Keywords    []string `json:"keywords"`
+	Ntfy        Ntfy     `json:"ntfy"`
+	SMTP        SMTP     `json:"smtp"`
+	HomeAddress string   `json:"home_address,omitempty"`
 }
 
-func Load(path string) (*Config, error) {
-	data, err := os.ReadFile(path)
-	if err != nil {
-		return nil, err
+// ReportDir is where this city's generated reports go.
+func (c *Config) ReportDir() string { return "reports/" + c.Slug }
+
+func (c *Config) applyDefaults() error {
+	if c.Slug == "" {
+		return fmt.Errorf("config missing slug")
 	}
-	var c Config
-	if err := json.Unmarshal(data, &c); err != nil {
-		return nil, fmt.Errorf("parse %s: %w", path, err)
+	if c.Name == "" {
+		words := strings.Fields(strings.ReplaceAll(c.Slug, "-", " "))
+		for i, w := range words {
+			words[i] = strings.ToUpper(w[:1]) + w[1:]
+		}
+		c.Name = strings.Join(words, " ")
+	}
+	if c.Timezone == "" {
+		c.Timezone = "America/Chicago"
 	}
 	if c.DBPath == "" {
-		c.DBPath = "data/civicwatch.db"
+		c.DBPath = "data/" + c.Slug + ".db"
 	}
 	if c.Source.Kind == "" {
 		c.Source.Kind = "municode"
@@ -51,5 +73,57 @@ func Load(path string) (*Config, error) {
 	if c.Ntfy.Server == "" {
 		c.Ntfy.Server = "https://ntfy.sh"
 	}
-	return &c, nil
+	return nil
+}
+
+func loadInto(c *Config, path string) error {
+	data, err := os.ReadFile(path)
+	if err != nil {
+		return err
+	}
+	if err := json.Unmarshal(data, c); err != nil {
+		return fmt.Errorf("parse %s: %w", path, err)
+	}
+	return nil
+}
+
+// CityPath returns the base config path for a slug.
+func CityPath(slug string) string { return "cities/" + slug + ".json" }
+
+// LoadCity loads cities/<slug>.json plus the optional
+// cities/<slug>.local.json overlay.
+func LoadCity(slug string) (*Config, error) {
+	var c Config
+	if err := loadInto(&c, CityPath(slug)); err != nil {
+		return nil, err
+	}
+	if _, err := os.Stat("cities/" + slug + ".local.json"); err == nil {
+		if err := loadInto(&c, "cities/"+slug+".local.json"); err != nil {
+			return nil, err
+		}
+	}
+	if c.Slug == "" {
+		c.Slug = slug
+	}
+	return &c, c.applyDefaults()
+}
+
+// Load reads one explicit config file (no overlay). Kept for -config and
+// for the legacy single-city civicwatch.json, which predates slugs.
+func Load(path string) (*Config, error) {
+	var c Config
+	if err := loadInto(&c, path); err != nil {
+		return nil, err
+	}
+	if c.Slug == "" {
+		// Legacy civicwatch.json was Manor-only and had no slug.
+		c.Slug = "manor"
+		if c.Name == "" {
+			c.Name = "Manor"
+		}
+		if c.DBPath == "" {
+			c.DBPath = "data/civicwatch.db"
+		}
+	}
+	return &c, c.applyDefaults()
 }

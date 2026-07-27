@@ -38,8 +38,10 @@ type Client struct {
 	loc *time.Location
 }
 
-func New(cid, allPPID string) *Client {
-	loc, err := time.LoadLocation("America/Chicago")
+// New builds a client for one city's portal. tz is the city's IANA
+// timezone (meeting times on the portal are local).
+func New(cid, allPPID, tz string) *Client {
+	loc, err := time.LoadLocation(tz)
 	if err != nil {
 		loc = time.UTC
 	}
@@ -202,6 +204,8 @@ func (c *Client) parseRow(tr *html.Node, board source.Board) (source.Meeting, bo
 		switch {
 		case hasToken(classes, "meeting"):
 			m.Title = collapse(text(td))
+		case hasToken(classes, "venue"):
+			m.Location = collapse(text(td))
 		case hasToken(classes, "date"):
 			dateStr = collapse(text(td))
 		case hasToken(classes, "time"):
@@ -343,13 +347,13 @@ func (c *Client) parseAgenda(body string, m *source.Meeting) ([]source.Item, err
 	return items, nil
 }
 
-// AgendaPDFLastModified issues a HEAD request for the agenda PDF and returns
-// its Last-Modified time. Used as the lead-time fallback when an agenda has
-// no parseable posting certification.
-func (c *Client) AgendaPDFLastModified(ctx context.Context, m *source.Meeting) (time.Time, error) {
-	u := unwrapDoc(m.AgendaPDF)
+// DocumentLastModified issues a HEAD request for a document and returns its
+// Last-Modified time. Used as the lead-time fallback when an agenda has no
+// parseable posting certification.
+func (c *Client) DocumentLastModified(ctx context.Context, docURL string) (time.Time, error) {
+	u := unwrapDoc(docURL)
 	if u == "" {
-		return time.Time{}, fmt.Errorf("no agenda PDF")
+		return time.Time{}, fmt.Errorf("no document URL")
 	}
 	req, err := http.NewRequestWithContext(ctx, http.MethodHead, u, nil)
 	if err != nil {
@@ -368,9 +372,9 @@ func (c *Client) AgendaPDFLastModified(ctx context.Context, m *source.Meeting) (
 	return http.ParseTime(lm)
 }
 
-// FetchPDFToFile streams a document PDF (minutes, agenda, packet) to path.
-// Packets run past 500 MB, so bodies never go through memory.
-func (c *Client) FetchPDFToFile(ctx context.Context, url, path string) error {
+// FetchDocumentToFile streams a document PDF (minutes, agenda, packet) to
+// path. Packets run past 500 MB, so bodies never go through memory.
+func (c *Client) FetchDocumentToFile(ctx context.Context, url, path string) error {
 	if c.Delay > 0 {
 		select {
 		case <-time.After(c.Delay):

@@ -228,6 +228,16 @@ func (s *Store) SetPacketText(meetingID, text string) error {
 	return tx.Commit()
 }
 
+// MinutesText returns the stored minutes text for a meeting, or "" when none.
+func (s *Store) MinutesText(meetingID string) (string, error) {
+	var text string
+	err := s.DB.QueryRow(`SELECT text FROM minutes_fts WHERE meeting_id = ?`, meetingID).Scan(&text)
+	if err == sql.ErrNoRows {
+		return "", nil
+	}
+	return text, err
+}
+
 // PacketText returns the stored packet text for a meeting, or "" when none.
 func (s *Store) PacketText(meetingID string) (string, error) {
 	var text string

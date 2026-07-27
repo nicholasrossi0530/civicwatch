@@ -13,6 +13,7 @@ import (
 
 	"github.com/nicholasrossi0530/civicwatch/internal/alert"
 	"github.com/nicholasrossi0530/civicwatch/internal/config"
+	"github.com/nicholasrossi0530/civicwatch/internal/extract"
 	"github.com/nicholasrossi0530/civicwatch/internal/pdftext"
 	"github.com/nicholasrossi0530/civicwatch/internal/source"
 	"github.com/nicholasrossi0530/civicwatch/internal/source/municode"
@@ -43,6 +44,10 @@ func main() {
 		err = cmdSearch(args)
 	case "serve":
 		err = cmdServe(args)
+	case "add-city":
+		err = cmdAddCity(args)
+	case "coverage":
+		err = cmdCoverage(args)
 	case "notify-test":
 		err = cmdNotifyTest(args)
 	default:
@@ -67,23 +72,64 @@ commands:
   threads      rebuild recurring-item threads (reports/recurring-threads.md)
   search       full-text search stored agendas and minutes
   serve        run the local search UI (http://127.0.0.1:8787)
+  add-city     scaffold and validate a new city config from its portal URL
+  coverage     write the per-city coverage report
   notify-test  send a test notification to the configured channel
+
+Every command takes -city <slug> (default manor). Configs live in
+cities/<slug>.json with personal overrides in cities/<slug>.local.json.
 `)
 }
 
 type app struct {
 	cfg *config.Config
 	st  *store.Store
-	src *municode.Client
+	src source.Source
 }
 
-func newApp(configPath string) (*app, error) {
-	cfg, err := config.Load(configPath)
+// cityFlags adds the shared -city / -config pair to a command's FlagSet.
+func cityFlags(fs *flag.FlagSet) (city, configPath *string) {
+	city = fs.String("city", "manor", "city slug (loads cities/<slug>.json)")
+	configPath = fs.String("config", "", "explicit config file path (overrides -city)")
+	return
+}
+
+// loadConfig resolves -config, then cities/<slug>.json, then the legacy
+// single-city civicwatch.json for manor.
+func loadConfig(city, configPath string) (*config.Config, error) {
+	if configPath != "" {
+		return config.Load(configPath)
+	}
+	if _, err := os.Stat(config.CityPath(city)); err == nil {
+		return config.LoadCity(city)
+	}
+	if city == "manor" {
+		if _, err := os.Stat("civicwatch.json"); err == nil {
+			return config.Load("civicwatch.json")
+		}
+	}
+	return nil, fmt.Errorf("no config for city %q: expected %s (create one with add-city)", city, config.CityPath(city))
+}
+
+// newSource is the vendor registry. Adding a vendor means implementing
+// source.Source and adding a case here.
+func newSource(cfg *config.Config) (source.Source, error) {
+	switch cfg.Source.Kind {
+	case "municode":
+		return municode.New(cfg.Source.CID, cfg.Source.PPID, cfg.Timezone), nil
+	default:
+		return nil, fmt.Errorf("unknown source kind %q", cfg.Source.Kind)
+	}
+}
+
+func newAppFor(city, configPath string) (*app, error) {
+	cfg, err := loadConfig(city, configPath)
 	if err != nil {
 		return nil, err
 	}
-	if cfg.Source.Kind != "municode" {
-		return nil, fmt.Errorf("unknown source kind %q", cfg.Source.Kind)
+	src, err := newSource(cfg)
+	if err != nil {
+		return nil, err
 	}
 	if err := os.MkdirAll(dirOf(cfg.DBPath), 0o755); err != nil {
 		return nil, err
@@ -92,7 +138,7 @@ func newApp(configPath string) (*app, error) {
 	if err != nil {
 		return nil, err
 	}
-	return &app{cfg: cfg, st: st, src: municode.New(cfg.Source.CID, cfg.Source.PPID)}, nil
+	return &app{cfg: cfg, st: st, src: src}, nil
 }
 
 func dirOf(p string) string {
@@ -111,11 +157,11 @@ func (a *app) notifier() alert.Notifier {
 // repeatedly; the command itself does not loop.
 func cmdWatch(args []string) error {
 	fs := flag.NewFlagSet("watch", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
+	city, configPath := cityFlags(fs)
 	dryRun := fs.Bool("dry-run", false, "match and print but send no notifications")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
@@ -134,13 +180,13 @@ func cmdWatch(args []string) error {
 		m := &meetings[i]
 		upcoming := !m.Start.Before(now.Truncate(24 * time.Hour))
 		var items []source.Item
-		if m.AgendaHTML != "" {
+		if m.AgendaHTML != "" || m.AgendaPDF != "" {
 			have, err := a.st.HasAgendaItems(m.ID)
 			if err != nil {
 				return err
 			}
 			if !have && upcoming {
-				items, err = a.src.Agenda(ctx, m)
+				items, err = a.ingestAgendaItems(ctx, m)
 				if err != nil {
 					fmt.Fprintf(os.Stderr, "  agenda fetch failed for %s: %v\n", m.Title, err)
 				} else {
@@ -173,6 +219,22 @@ func cmdWatch(args []string) error {
 		}
 	}
 	return nil
+}
+
+// ingestAgendaItems fetches a meeting's agenda items: structured HTML when
+// the portal serves it, otherwise the agenda PDF's text layer.
+func (a *app) ingestAgendaItems(ctx context.Context, m *source.Meeting) ([]source.Item, error) {
+	if m.AgendaHTML != "" {
+		return a.src.Agenda(ctx, m)
+	}
+	if m.AgendaPDF != "" && pdftext.Available() {
+		text, err := a.fetchPDFText(ctx, m.AgendaPDF)
+		if err != nil {
+			return nil, err
+		}
+		return extract.AgendaItems(text), nil
+	}
+	return nil, nil
 }
 
 func (a *app) ingestPacket(ctx context.Context, m *source.Meeting) error {
@@ -264,13 +326,13 @@ func (a *app) alertOnMatches(ctx context.Context, m source.Meeting, dryRun bool)
 
 func cmdSearch(args []string) error {
 	fs := flag.NewFlagSet("search", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
+	city, configPath := cityFlags(fs)
 	limit := fs.Int("n", 20, "max results")
 	fs.Parse(args)
 	if fs.NArg() == 0 {
 		return fmt.Errorf("usage: civicwatch search <query>")
 	}
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
@@ -293,9 +355,9 @@ func cmdSearch(args []string) error {
 
 func cmdNotifyTest(args []string) error {
 	fs := flag.NewFlagSet("notify-test", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
+	city, configPath := cityFlags(fs)
 	fs.Parse(args)
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}

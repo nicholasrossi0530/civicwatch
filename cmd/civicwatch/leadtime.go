@@ -9,7 +9,6 @@ import (
 	"strings"
 	"time"
 
-	"github.com/nicholasrossi0530/civicwatch/internal/source"
 	"github.com/nicholasrossi0530/civicwatch/internal/store"
 )
 
@@ -24,16 +23,19 @@ import (
 //     which makes the measured lead time conservative).
 func cmdLeadtime(args []string) error {
 	fs := flag.NewFlagSet("leadtime", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
-	outPath := fs.String("o", "reports/agenda-leadtime.md", "output file")
+	city, configPath := cityFlags(fs)
+	outPath := fs.String("o", "", "output file (default reports/<city>/agenda-leadtime.md)")
 	noHead := fs.Bool("no-head", false, "skip HEAD requests, use only stored data")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
 	defer a.st.Close()
+	if *outPath == "" {
+		*outPath = a.cfg.ReportDir() + "/agenda-leadtime.md"
+	}
 	ctx := context.Background()
 
 	meetings, err := a.st.Meetings("agenda_pdf != '' OR agenda_posted != ''")
@@ -65,8 +67,7 @@ func cmdLeadtime(args []string) error {
 			if _, ok := blob[m.ID]; ok {
 				continue
 			}
-			sm := source.Meeting{AgendaPDF: m.AgendaPDF}
-			lm, err := a.src.AgendaPDFLastModified(ctx, &sm)
+			lm, err := a.src.DocumentLastModified(ctx, m.AgendaPDF)
 			if err != nil {
 				fmt.Fprintf(os.Stderr, "  HEAD failed %s (%s): %v\n", m.Title, m.Start.Format("2006-01-02"), err)
 				continue
@@ -87,7 +88,10 @@ func cmdLeadtime(args []string) error {
 		days   float64
 		method string
 	}
-	loc, _ := time.LoadLocation("America/Chicago")
+	loc, err := time.LoadLocation(a.cfg.Timezone)
+	if err != nil {
+		loc = time.UTC
+	}
 	var samples []sample
 	var certVsBlob []float64
 	for _, m := range meetings {
@@ -127,7 +131,7 @@ func cmdLeadtime(args []string) error {
 
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
-	w("# Manor agenda-posting lead time\n\n")
+	w("# %s agenda-posting lead time\n\n", a.cfg.Name)
 	w("Generated %s by `civicwatch leadtime`.\n\n", time.Now().Format("2006-01-02"))
 	w("**How many days before a meeting is its agenda posted?** This is the window a resident has to see an item and decide to show up.\n\n")
 	w("- Samples: **%d meetings** (%d dated by the agenda's own posting certification, %d by the PDF's Last-Modified header)\n",

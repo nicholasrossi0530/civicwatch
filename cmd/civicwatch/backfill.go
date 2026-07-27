@@ -19,12 +19,12 @@ import (
 // what is already stored, so an interrupted backfill resumes.
 func cmdBackfill(args []string) error {
 	fs := flag.NewFlagSet("backfill", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
+	city, configPath := cityFlags(fs)
 	skipMinutes := fs.Bool("skip-minutes", false, "do not download minutes PDFs")
 	skipPackets := fs.Bool("skip-packets", false, "do not download packet PDFs")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
@@ -69,8 +69,9 @@ func cmdBackfill(args []string) error {
 		fmt.Printf("  %-55s %d rows\n", b.Name, count)
 	}
 
-	// Pass 2: agenda text.
-	stored, err := a.st.Meetings("agenda_html != ''")
+	// Pass 2: agenda text (structured HTML when the portal serves it, the
+	// agenda PDF's text layer otherwise).
+	stored, err := a.st.Meetings("agenda_html != '' OR agenda_pdf != ''")
 	if err != nil {
 		return err
 	}
@@ -86,9 +87,9 @@ func cmdBackfill(args []string) error {
 		}
 		m := source.Meeting{
 			ID: sm.ID, Board: sm.Board, Title: sm.Title, Start: sm.Start,
-			AgendaHTML: sm.AgendaHTML,
+			AgendaHTML: sm.AgendaHTML, AgendaPDF: sm.AgendaPDF,
 		}
-		items, err := a.src.Agenda(ctx, &m)
+		items, err := a.ingestAgendaItems(ctx, &m)
 		if err != nil {
 			failed++
 			fmt.Fprintf(os.Stderr, "  agenda %s (%s): %v\n", sm.Title, sm.Start.Format("2006-01-02"), err)
@@ -161,7 +162,7 @@ func (a *app) fetchPDFText(ctx context.Context, url string) (string, error) {
 	}
 	tmp.Close()
 	defer os.Remove(tmp.Name())
-	if err := a.src.FetchPDFToFile(ctx, url, tmp.Name()); err != nil {
+	if err := a.src.FetchDocumentToFile(ctx, url, tmp.Name()); err != nil {
 		return "", err
 	}
 	text, err := pdftext.ExtractFile(tmp.Name())

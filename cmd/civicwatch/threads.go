@@ -18,15 +18,18 @@ import (
 // invisible on any single agenda.
 func cmdThreads(args []string) error {
 	fs := flag.NewFlagSet("threads", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
-	outPath := fs.String("o", "reports/recurring-threads.md", "report output file")
+	city, configPath := cityFlags(fs)
+	outPath := fs.String("o", "", "report output file (default reports/<city>/recurring-threads.md)")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
 	defer a.st.Close()
+	if *outPath == "" {
+		*outPath = a.cfg.ReportDir() + "/recurring-threads.md"
+	}
 
 	items, err := a.st.AllItemTexts()
 	if err != nil {
@@ -119,7 +122,7 @@ func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta ma
 
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
-	w("# Recurring agenda-item threads, Manor\n\n")
+	w("# Recurring agenda-item threads, %s\n\n", a.cfg.Name)
 	w("Generated %s by `civicwatch threads`. An item appearing at multiple meetings is being re-read, tabled, or contested. Routine standing business recurs too; span and recency separate the two. Outcomes come from the decisions table (run `extract` first); threads without outcomes had no parseable vote in any packet's minutes.\n\n", time.Now().Format("2006-01-02"))
 
 	byCount := append([]store.ThreadRow(nil), rows...)

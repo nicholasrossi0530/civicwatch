@@ -19,22 +19,28 @@ import (
 // reports/entities.md and reports/money.md.
 func cmdExtract(args []string) error {
 	fs := flag.NewFlagSet("extract", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
-	outPath := fs.String("o", "reports/entities.md", "report output file")
-	moneyPath := fs.String("money-o", "reports/money.md", "money report output file")
+	city, configPath := cityFlags(fs)
+	outPath := fs.String("o", "", "report output file (default reports/<city>/entities.md)")
+	moneyPath := fs.String("money-o", "", "money report output file (default reports/<city>/money.md)")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
 	defer a.st.Close()
+	if *outPath == "" {
+		*outPath = a.cfg.ReportDir() + "/entities.md"
+	}
+	if *moneyPath == "" {
+		*moneyPath = a.cfg.ReportDir() + "/money.md"
+	}
 
 	meetings, err := a.st.Meetings("")
 	if err != nil {
 		return err
 	}
-	res := newResolver(meetings)
+	res := newResolver(meetings, a.cfg.Name)
 	counts := map[string]int{}
 	decided, unresolved := 0, 0
 	for i, m := range meetings {
@@ -57,7 +63,14 @@ func cmdExtract(args []string) error {
 		if err := a.extractInto(m.ID, "packet", packetText, counts); err != nil {
 			return err
 		}
-		rows, skipped, err := a.resolveDecisions(res, packetText)
+		minutesText := ""
+		if m.HasMinutesText {
+			minutesText, err = a.st.MinutesText(m.ID)
+			if err != nil {
+				return err
+			}
+		}
+		rows, skipped, err := a.resolveDecisions(res, m, packetText, minutesText)
 		if err != nil {
 			return err
 		}
@@ -88,12 +101,16 @@ func cmdExtract(args []string) error {
 // resolver maps a minutes date and body hint to a stored meeting, and
 // caches each meeting's items for label matching.
 type resolver struct {
-	byDate map[string][]store.Meeting
-	items  map[string][]store.ItemText
+	byDate    map[string][]store.Meeting
+	items     map[string][]store.ItemText
+	cityWords map[string]bool
 }
 
-func newResolver(meetings []store.Meeting) *resolver {
-	r := &resolver{byDate: map[string][]store.Meeting{}, items: map[string][]store.ItemText{}}
+func newResolver(meetings []store.Meeting, cityName string) *resolver {
+	r := &resolver{byDate: map[string][]store.Meeting{}, items: map[string][]store.ItemText{}, cityWords: map[string]bool{}}
+	for _, w := range strings.Fields(strings.ToLower(cityName)) {
+		r.cityWords[w] = true
+	}
 	for _, m := range meetings {
 		key := m.Start.Format("2006-01-02")
 		r.byDate[key] = append(r.byDate[key], m)
@@ -101,7 +118,7 @@ func newResolver(meetings []store.Meeting) *resolver {
 	return r
 }
 
-var hintStop = map[string]bool{"city": true, "of": true, "manor": true, "the": true, "tx": true, "texas": true, "minutes": true, "session": true}
+var hintStop = map[string]bool{"city": true, "of": true, "the": true, "tx": true, "texas": true, "minutes": true, "session": true}
 
 // meetingFor picks the meeting a minutes block describes. Single candidate
 // on the date wins; multiple candidates are scored by word overlap with the
@@ -117,7 +134,7 @@ func (r *resolver) meetingFor(d extract.Decision) (store.Meeting, bool) {
 	}
 	hintWords := map[string]bool{}
 	for _, w := range strings.Fields(strings.ToLower(d.BodyHint)) {
-		if !hintStop[w] {
+		if !hintStop[w] && !r.cityWords[w] {
 			hintWords[w] = true
 		}
 	}
@@ -142,15 +159,26 @@ func (r *resolver) meetingFor(d extract.Decision) (store.Meeting, bool) {
 	return best, true
 }
 
-// resolveDecisions parses one packet's minutes text and resolves each
-// decision to a meeting, an item position, and a thread key.
-func (a *app) resolveDecisions(res *resolver, packetText string) ([]store.DecisionRow, int, error) {
-	if strings.TrimSpace(packetText) == "" {
+// resolveDecisions parses minutes reproduced in the packet plus the
+// meeting's own standalone minutes document (when the city publishes real
+// minutes), and resolves each decision to a meeting, item position, and
+// thread key. The standalone parse is seeded with the meeting's own date
+// since the caller already knows whose minutes they are.
+func (a *app) resolveDecisions(res *resolver, m store.Meeting, packetText, minutesText string) ([]store.DecisionRow, int, error) {
+	var parsed []extract.Decision
+	if strings.TrimSpace(packetText) != "" {
+		parsed = append(parsed, extract.Decisions(packetText)...)
+	}
+	if strings.TrimSpace(minutesText) != "" {
+		seed := time.Date(m.Start.Year(), m.Start.Month(), m.Start.Day(), 0, 0, 0, 0, time.UTC)
+		parsed = append(parsed, extract.DecisionsSeeded(minutesText, seed, m.Board+" "+m.Title)...)
+	}
+	if len(parsed) == 0 {
 		return nil, 0, nil
 	}
 	var rows []store.DecisionRow
 	skipped := 0
-	for _, d := range extract.Decisions(packetText) {
+	for _, d := range parsed {
 		m, ok := res.meetingFor(d)
 		if !ok {
 			skipped++
@@ -182,13 +210,15 @@ func (a *app) resolveDecisions(res *resolver, packetText string) ([]store.Decisi
 	return rows, skipped, nil
 }
 
+func (a *app) extractor() *extract.Extractor { return extract.New(a.cfg.Name) }
+
 func (a *app) extractInto(meetingID, source, text string, counts map[string]int) error {
 	if strings.TrimSpace(text) == "" {
 		return a.st.ReplaceEntities(meetingID, source, nil)
 	}
 	seen := map[string]bool{}
 	var rows []store.EntityRow
-	for _, e := range extract.Text(text) {
+	for _, e := range a.extractor().Text(text) {
 		key := e.Kind + "\x00" + e.Norm
 		if seen[key] {
 			continue
@@ -207,7 +237,7 @@ func (a *app) writeMoneyReport(outPath string) error {
 	db := a.st.DB
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
-	w("# Money in the Manor record, by context\n\n")
+	w("# Money in the %s record, by context\n\n", a.cfg.Name)
 	w("Generated %s by `civicwatch extract`. Each dollar figure is tagged by its surrounding text. ", time.Now().Format("2006-01-02"))
 	w("Counts are per meeting and source; the same figure quoted at five meetings counts five times, which is itself a signal of attention.\n\n")
 
@@ -266,7 +296,7 @@ func (a *app) writeEntityReport(outPath string) error {
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
 
-	w("# Extracted entities, Manor meeting record\n\n")
+	w("# Extracted entities, %s meeting record\n\n", a.cfg.Name)
 	w("Generated %s by `civicwatch extract`. Deterministic regex extraction from agenda items and packet text; precision favored over recall, so gaps exist. Query the `entities` table for anything not shown here (see AGENTS.md).\n\n", time.Now().Format("2006-01-02"))
 
 	sections := []struct {

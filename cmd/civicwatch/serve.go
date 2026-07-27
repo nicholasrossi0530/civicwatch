@@ -13,11 +13,11 @@ import (
 // hosting is explicitly out of scope for v0.1.
 func cmdServe(args []string) error {
 	fs := flag.NewFlagSet("serve", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
+	city, configPath := cityFlags(fs)
 	addr := fs.String("addr", "127.0.0.1:8787", "listen address")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
@@ -27,7 +27,7 @@ func cmdServe(args []string) error {
 
 	http.HandleFunc("/", func(rw http.ResponseWriter, r *http.Request) {
 		q := r.URL.Query().Get("q")
-		data := pageData{Query: q}
+		data := pageData{City: a.cfg.Name, Query: q}
 		if q != "" {
 			hits, err := a.st.Search(q, 50)
 			if err != nil {
@@ -89,6 +89,7 @@ func highlight(s string) template.HTML {
 }
 
 type pageData struct {
+	City   string
 	Query  string
 	Error  string
 	Hits   []hitView
@@ -100,7 +101,7 @@ const pageTemplate = `<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>CivicWatch, Manor TX</title>
+<title>CivicWatch, {{.City}}</title>
 <style>
  body { font-family: -apple-system, sans-serif; max-width: 780px; margin: 2rem auto; padding: 0 1rem; color: #1a1a1a; }
  h1 { font-size: 1.4rem; } h1 span { color: #888; font-weight: normal; font-size: 1rem; }
@@ -115,7 +116,7 @@ const pageTemplate = `<!doctype html>
 </style>
 </head>
 <body>
-<h1>CivicWatch <span>search Manor's meeting record</span></h1>
+<h1>CivicWatch <span>search {{.City}}'s meeting record</span></h1>
 <form action="/" method="get">
  <input type="text" name="q" value="{{.Query}}" placeholder="rezoning, impact fee, a street name..." autofocus>
  <button type="submit">Search</button>

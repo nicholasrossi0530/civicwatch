@@ -19,7 +19,7 @@ func TestParseList(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	c := New("MANORTX", allPPID)
+	c := New("MANORTX", allPPID, "America/Chicago")
 	meetings, maxPage, err := c.parseList(string(body), source.Board{Ref: allPPID})
 	if err != nil {
 		t.Fatal(err)
@@ -67,7 +67,7 @@ func TestParseAgenda(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	c := New("MANORTX", allPPID)
+	c := New("MANORTX", allPPID, "America/Chicago")
 	m := &source.Meeting{ID: "00635fc3c57246049f3d5b1ddbb1b084"}
 	items, err := c.parseAgenda(string(body), m)
 	if err != nil {

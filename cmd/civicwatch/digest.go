@@ -16,23 +16,26 @@ import (
 // re-run.
 func cmdDigest(args []string) error {
 	fs := flag.NewFlagSet("digest", flag.ExitOnError)
-	configPath := fs.String("config", "civicwatch.json", "config file")
-	outPath := fs.String("o", "reports/manor-archive-digest.md", "output file")
+	city, configPath := cityFlags(fs)
+	outPath := fs.String("o", "", "output file (default reports/<city>/archive-digest.md)")
 	fs.Parse(args)
 
-	a, err := newApp(*configPath)
+	a, err := newAppFor(*city, *configPath)
 	if err != nil {
 		return err
 	}
 	defer a.st.Close()
+	if *outPath == "" {
+		*outPath = a.cfg.ReportDir() + "/archive-digest.md"
+	}
 	db := a.st.DB
 
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
 
-	w("# Manor, TX meeting archive digest\n\n")
+	w("# %s meeting archive digest\n\n", a.cfg.Name)
 	w("Generated %s by `civicwatch digest` from the local database. ", time.Now().Format("2006-01-02"))
-	w("Source: Manor's public Municode Meetings portal.\n\n")
+	w("Source: the city's public meeting portal (%s).\n\n", a.src.Name())
 
 	// Totals.
 	var total int
@@ -152,9 +155,13 @@ func cmdDigest(args []string) error {
 	}
 	w("\n")
 
-	// Most mentioned terms.
+	// Most mentioned terms. The city's own name is noise in its own record.
+	cityWords := map[string]bool{}
+	for _, word := range strings.Fields(strings.ToLower(a.cfg.Name)) {
+		cityWords[word] = true
+	}
 	w("## Most mentioned terms\n\n")
-	w("Word frequency over all agenda item text, procedural words removed. A rough map of what Manor's government spends its attention on.\n\n")
+	w("Word frequency over all agenda item text, procedural words removed. A rough map of what the city government spends its attention on.\n\n")
 	counts := map[string]int{}
 	rows, err = db.Query(`SELECT text FROM items_fts WHERE kind = 'item'`)
 	if err != nil {
@@ -164,7 +171,7 @@ func cmdDigest(args []string) error {
 		var t string
 		rows.Scan(&t)
 		for _, word := range reWord.FindAllString(strings.ToLower(t), -1) {
-			if len(word) < 4 || stopwords[word] {
+			if len(word) < 4 || stopwords[word] || cityWords[word] {
 				continue
 			}
 			counts[word]++
@@ -267,7 +274,7 @@ var stopwords = map[string]bool{
 	"consideration": true, "discussion": true, "possible": true, "action": true,
 	"approve": true, "approval": true, "approving": true, "regarding": true,
 	"minutes": true, "meeting": true, "meetings": true, "regular": true,
-	"session": true, "city": true, "council": true, "manor": true, "texas": true,
+	"session": true, "city": true, "council": true, "texas": true,
 	"item": true, "items": true, "agenda": true, "adjourn": true,
 	"adjournment": true, "order": true, "quorum": true, "present": true,
 	"call": true, "motion": true, "second": true, "vote": true, "member": true,
