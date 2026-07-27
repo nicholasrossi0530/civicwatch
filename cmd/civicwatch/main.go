@@ -55,6 +55,8 @@ func main() {
 		err = cmdAddCity(args)
 	case "coverage":
 		err = cmdCoverage(args)
+	case "stats":
+		err = cmdStats(args)
 	case "notify-test":
 		err = cmdNotifyTest(args)
 	default:
@@ -86,6 +88,7 @@ commands:
   geojson      export geocoded activity as GeoJSON for any map tool
   add-city     scaffold and validate a new city config from its portal URL
   coverage     write the per-city coverage report
+  stats        headline metrics derived from the committed DBs (-fleet writes STATS.md)
   notify-test  send a test notification to the configured channel
 
 Every command takes -city <slug> (default manor). Configs live in

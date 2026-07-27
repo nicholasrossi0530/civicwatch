@@ -91,7 +91,11 @@ func cmdExtract(args []string) error {
 	for _, k := range kinds {
 		fmt.Printf("%-10s %d\n", k, counts[k])
 	}
-	fmt.Printf("decisions  %d resolved, %d dropped (unresolvable meeting date)\n", decided, unresolved)
+	var storedDecisions int
+	a.st.DB.QueryRow(`SELECT count(*) FROM decisions`).Scan(&storedDecisions)
+	fmt.Printf("decisions  %d parsed, %d stored after dedupe, %d dropped (unresolvable attribution)\n",
+		decided, storedDecisions, unresolved)
+	fmt.Println("note: cite numbers from `civicwatch stats`, not from this console output")
 	if err := a.writeEntityReport(*outPath); err != nil {
 		return err
 	}
