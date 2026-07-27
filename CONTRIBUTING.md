@@ -50,14 +50,18 @@ listing, structured agendas, document download, and document timestamps.
 3. City configs select it via `"source": {"kind": "<vendor>", ...}`.
 
 Everything above the interface (extraction, decisions, money tags, geo,
-reports) is vendor-agnostic. Two implementations exist: Municode
-(`internal/source/municode/`) and CivicPlus AgendaCenter
-(`internal/source/civicplus/`). Each has golden tests over saved live
-pages in its `testdata/`, asserting the same contract: the type satisfies
-`source.Source`, listing rows carry stable ids, dates, and document
-links, and agenda parsing yields items. A new vendor should ship the
-same four things: the implementation, saved live pages, the contract
-assertions, and an `add-city` validation run against a real city.
+reports) is vendor-agnostic. Three implementations exist: Municode
+(`internal/source/municode/`), CivicPlus AgendaCenter
+(`internal/source/civicplus/`), and Legistar
+(`internal/source/legistar/`, with an API mode and an HTML mode for
+jurisdictions whose web API is server-side broken). Each has golden
+tests over saved live pages or payloads in its `testdata/`, asserting
+the same contract: the type satisfies `source.Source`, listing rows
+carry stable ids, dates, and document links, and agenda text is
+reachable (structured HTML, or PDFs the caller's pdftotext fallback
+handles). A new vendor ships the same four things: the implementation,
+saved live pages, the contract assertions, and an `add-city` validation
+run against a real city.
 
 One field lesson worth knowing before picking a vendor to add: portals
 churn. Two of the six onboarded cities (Bay City on Municode, Elgin on
