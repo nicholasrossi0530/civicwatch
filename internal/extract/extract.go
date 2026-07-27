@@ -16,12 +16,14 @@ import (
 )
 
 // Entity is one extracted value. Norm is the grouping key; Amount is set for
-// money and acreage.
+// money and acreage; Tag is the context classification, currently only for
+// money.
 type Entity struct {
 	Kind   string
 	Value  string
 	Norm   string
 	Amount float64
+	Tag    string
 }
 
 var (
@@ -71,12 +73,24 @@ var (
 func Text(text string) []Entity {
 	var out []Entity
 
-	for _, m := range reMoney.FindAllStringSubmatch(text, -1) {
-		v, err := strconv.ParseFloat(strings.ReplaceAll(m[1], ",", ""), 64)
+	for _, idx := range reMoney.FindAllStringSubmatchIndex(text, -1) {
+		raw := text[idx[2]:idx[3]]
+		v, err := strconv.ParseFloat(strings.ReplaceAll(raw, ",", ""), 64)
 		if err != nil || v < 100 {
 			continue
 		}
-		out = append(out, Entity{Kind: "money", Value: "$" + m[1], Norm: strconv.FormatFloat(v, 'f', 2, 64), Amount: v})
+		// Two-stage window: dense financial tables carry no context within
+		// 300 chars of a cell, but the table's own heading (CIP, TIRZ,
+		// taxpayer list) is usually within 1500.
+		tag := ClassifyMoney(window(text, idx[0], idx[1], 300))
+		if tag == TagOther {
+			tag = ClassifyMoney(window(text, idx[0], idx[1], 1500))
+		}
+		out = append(out, Entity{
+			Kind: "money", Value: "$" + raw,
+			Norm: strconv.FormatFloat(v, 'f', 2, 64), Amount: v,
+			Tag: tag,
+		})
 	}
 
 	for _, m := range reAddress.FindAllStringSubmatch(text, -1) {
@@ -128,6 +142,81 @@ func Text(text string) []Entity {
 	}
 
 	return out
+}
+
+// window returns a slice of text around [start,end), clipped to bounds.
+func window(text string, start, end, radius int) string {
+	lo, hi := start-radius, end+radius
+	if lo < 0 {
+		lo = 0
+	}
+	if hi > len(text) {
+		hi = len(text)
+	}
+	return text[lo:hi]
+}
+
+// Money context tags. Rules are ordered most-specific first; the external
+// jurisdiction check runs before abatement because comparison tables of
+// other cities' deals (the Taylor-Samsung Chapter 380 row) would otherwise
+// tag as Manor's own abatement.
+const (
+	TagSpend      = "spend/contract"
+	TagBond       = "bond/CO"
+	TagAppraised  = "appraised_value"
+	TagComparable = "comparable"
+	TagAssessment = "assessment/PID"
+	TagAbatement  = "abatement"
+	TagParcel     = "parcel_or_id"
+	TagOther      = "other"
+)
+
+var reCityOf = regexp.MustCompile(`(?i)city of ([a-z]+)`)
+
+// otherCity reports whether the window names a city other than Manor.
+func otherCity(w string) bool {
+	for _, m := range reCityOf.FindAllStringSubmatch(w, -1) {
+		if !strings.EqualFold(m[1], "manor") {
+			return true
+		}
+	}
+	return false
+}
+
+// ClassifyMoney tags a dollar figure by its surrounding text window.
+// Deterministic keyword rules, first match wins; unmatched windows are
+// "other" rather than guessed.
+func ClassifyMoney(w string) string {
+	lw := strings.ToLower(w)
+	has := func(subs ...string) bool { return containsAny(lw, subs...) }
+	switch {
+	case has("tcad parcel", "parcel no", "geographic id", "geo id"):
+		return TagParcel
+	case has("certificates of obligation", "certificate of obligation", "notice of intention to issue",
+		"principal amount", "debt service", "maturity date", "revenue bonds", "bond proposition",
+		"general obligation"):
+		return TagBond
+	case has("public improvement district", "service and assessment", "assessment plan",
+		"assessment rate", "pid bonds", "the pid"):
+		return TagAssessment
+	case has("taxable value", "appraised value", "assessed value", "appraisal district",
+		"tax increment", "tirz", "captured value", "certified estimate of value",
+		"taxpayer", "valuation"):
+		return TagAppraised
+	case !has("interlocal") && (otherCity(w) ||
+		has("lead agency", "potential funding sources", "fema")):
+		// A figure whose actor is another jurisdiction (a comparison table
+		// row, a county plan estimate) is context, not Manor's money.
+		return TagComparable
+	case has("chapter 380", "380 agreement", "abatement", "tax rebate"):
+		return TagAbatement
+	case has("contract", "purchase", "not to exceed", "amount of", "award", "bid",
+		"change order", "expenditure", "budget", "fee", "cost", "payment",
+		"compensation", "interlocal", "grant", "capital improvement"):
+		return TagSpend
+	default:
+		return TagOther
+	}
 }
 
 // trimProjectName drops leading stop words from a capital-run capture and
