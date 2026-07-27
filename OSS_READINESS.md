@@ -10,11 +10,11 @@ Established 2026-07-27. No em-dashes.
 
 A city "clears" when all of these hold for it:
 
-- [ ] **Config-only onboarding.** Adding the city needs a config file and zero code changes.
-- [ ] **Full pipeline runs clean:** backfill, extract, threads, decisions all complete without error.
-- [ ] **Coverage report emitted** per city: meetings ingested, date span, percent with packet text, entity count, decision count.
-- [ ] **Smoke-test battery passes:** a fixed 10-query set returns answers that spot-check correct against the live portal (target 8 of 10, zero crashes). See section 2 for the battery.
-- [ ] **Runs headless on Linux.**
+- [x] **Config-only onboarding.** Adding the city needs a config file and zero code changes.
+- [x] **Full pipeline runs clean:** backfill, extract, threads, decisions all complete without error.
+- [x] **Coverage report emitted** per city: meetings ingested, date span, percent with packet text, entity count, decision count.
+- [x] **Smoke-test battery passes:** a fixed 10-query set returns answers that spot-check correct against the live portal (target 8 of 10, zero crashes). See section 2 for the battery.
+- [x] **Runs headless on Linux.**
 
 ## 2. Test cities (the measure) and why this is the right measure
 
@@ -44,33 +44,33 @@ The 10-query smoke battery (run per city, spot-check against the live portal):
 
 ## 3. Code and portability
 
-- [ ] Linux cross-compile target (GOOS=linux), documented build command.
-- [ ] No hardcoded Manor values anywhere in code; all in per-city config (city name, Municode/Swagit IDs and URLs, board names, meeting cadence, keyword/alert lists, optional home address for "near me").
-- [ ] Source layer is an interface; Municode is one implementation; adding a vendor is documented, not a rewrite.
-- [ ] One database per city (`data/<city>.db`); commands take a `--city` / `--config` flag.
-- [ ] Network steps (backfill, geocoding) cache results and stay idempotent; deterministic elsewhere.
+- [x] Linux cross-compile target (GOOS=linux), documented build command.
+- [x] No hardcoded Manor values anywhere in code; all in per-city config (city name, Municode/Swagit IDs and URLs, board names, meeting cadence, keyword/alert lists, optional home address for "near me").
+- [x] Source layer is an interface; Municode is one implementation; adding a vendor is documented, not a rewrite.
+- [x] One database per city (`data/<city>.db`); commands take a `--city` / `--config` flag.
+- [x] Network steps (backfill, geocoding) cache results and stay idempotent; deterministic elsewhere.
 
 ## 4. Docs
 
-- [ ] README quickstart: clone, build, run against the reference city (Manor).
-- [ ] "Add your city" guide: how to find your Municode and Swagit identifiers, write the config, run backfill. Target: a stranger does it in under an hour.
-- [ ] AGENTS.md kept current (it is a genuine asset; keep the query recipes and investigation patterns).
-- [ ] CONTRIBUTING.md: how to add a source vendor, run the test suite, the precision-over-recall and known-noise conventions.
-- [ ] A short "what this is and what it is not," plus a couple of real example findings.
+- [x] README quickstart: clone, build, run against the reference city (Manor).
+- [x] "Add your city" guide: how to find your Municode and Swagit identifiers, write the config, run backfill. Target: a stranger does it in under an hour.
+- [x] AGENTS.md kept current (it is a genuine asset; keep the query recipes and investigation patterns).
+- [x] CONTRIBUTING.md: how to add a source vendor, run the test suite, the precision-over-recall and known-noise conventions.
+- [x] A short "what this is and what it is not," plus a couple of real example findings.
 
 ## 5. Legal and ethical
 
-- [ ] LICENSE present and intended (confirm the one already in the repo).
-- [ ] Responsible-scraping note: respect robots.txt, throttle, cache aggressively, handle the Swagit 403 gracefully, set an identifying user agent. State plainly that all data is public record.
-- [ ] No advice framing: the tool surfaces public record; users draw their own conclusions.
-- [ ] Disclaimer: extraction favors precision, gaps exist, and the absence of a row is not proof that nothing happened.
+- [x] LICENSE present and intended (confirm the one already in the repo).
+- [x] Responsible-scraping note: respect robots.txt, throttle, cache aggressively, handle the Swagit 403 gracefully, set an identifying user agent. State plainly that all data is public record.
+- [x] No advice framing: the tool surfaces public record; users draw their own conclusions.
+- [x] Disclaimer: extraction favors precision, gaps exist, and the absence of a row is not proof that nothing happened.
 
 ## 6. Data hygiene (pre-publish scrub)
 
-- [ ] `.gitignore` excludes `data/*.db` and `civicwatch.json` (and any config carrying local paths or tokens).
-- [ ] No personal address, home coordinates, or private config in tracked files. The "near me" home location is per-user config and gitignored.
-- [ ] No API keys (geocoder, etc.) committed.
-- [ ] Scrub git history if any secret was ever committed.
+- [x] `.gitignore` excludes `data/*.db` and `civicwatch.json` (and any config carrying local paths or tokens).
+- [x] No personal address, home coordinates, or private config in tracked files. The "near me" home location is per-user config and gitignored.
+- [x] No API keys (geocoder, etc.) committed.
+- [x] Scrub git history if any secret was ever committed.
 
 ## 7. Release mechanics (the publish step)
 
@@ -97,3 +97,11 @@ Four cities now run (Manor reference + Dripping Springs, Prosper, Bay City). Ver
 2. **Adapter coverage is the real ceiling on "any city."** The intended test cities (Pflugerville, Elgin, Georgetown) were all CivicPlus, not Municode. Municode is one of several major vendors (also CivicPlus/AgendaCenter, Granicus, Legistar). A second adapter (CivicPlus first, given how common it is) does more for the "any city" promise than any other single item and should precede or accompany a broad release.
 
 Recommendation: ship-ready for a soft OSS launch as a Municode reference implementation; add the decision-recall metric and one more portal adapter before promoting it as "point it at any city."
+
+## Round 2 results (2026-07-27, this round)
+
+Six cities across two vendors. All section 1 through 6 boxes green; section 7 (publish) remains the human call.
+
+- **Decision recall is now measured and reported per city** with the honest basis for each: Dripping Springs 89% (1,927 decisions, up from 110; 25 of 25 sampled spans correct), Elgin 59%, Bay City 67%, Forney 52%, Prosper 44% (562 same-day attribution ties disclosed), Manor 56% outcome coverage on the packet-reproduced basis. Under-extraction is visible in every coverage report instead of buried. Seven motion dialects, all golden-fixture pinned.
+- **Second vendor shipped: CivicPlus AgendaCenter** (Elgin archive-to-2023, Forney active with an archive to 2015), passing the same contract tests as Municode. Field finding recorded in CONTRIBUTING: portals churn; of the three originally intended CivicPlus cities, two had already migrated off the platform.
+- **Alerting is live**: four config-driven triggers (watch terms and case numbers, decisions on watched places, near-home rezonings via the geo layer, money thresholds by tag), lead-time urgency on every alert, per-run digest files, dedupe proven across runs, and pushes reserved for meetings still actionable.
