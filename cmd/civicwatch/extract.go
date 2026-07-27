@@ -12,14 +12,16 @@ import (
 	"github.com/nicholasrossi0530/civicwatch/internal/store"
 )
 
-// cmdExtract rebuilds the entities table from stored agenda items and packet
-// text, then writes reports/entities.md. Entities (addresses, highways,
-// money, acreage, cases, ordinances, projects, submitters) are the queryable
-// layer for agent analysis and the groundwork for geographic alerting.
+// cmdExtract rebuilds the derived layers from stored text: the entities
+// table (addresses, highways, money with context tags, acreage, cases,
+// ordinances, projects, submitters) and the decisions table (dispositions
+// and votes parsed from minutes reproduced in packets). Writes
+// reports/entities.md and reports/money.md.
 func cmdExtract(args []string) error {
 	fs := flag.NewFlagSet("extract", flag.ExitOnError)
 	configPath := fs.String("config", "civicwatch.json", "config file")
 	outPath := fs.String("o", "reports/entities.md", "report output file")
+	moneyPath := fs.String("money-o", "reports/money.md", "money report output file")
 	fs.Parse(args)
 
 	a, err := newApp(*configPath)
@@ -32,7 +34,9 @@ func cmdExtract(args []string) error {
 	if err != nil {
 		return err
 	}
+	res := newResolver(meetings)
 	counts := map[string]int{}
+	decided, unresolved := 0, 0
 	for i, m := range meetings {
 		items, err := a.st.Items(m.ID)
 		if err != nil {
@@ -53,6 +57,15 @@ func cmdExtract(args []string) error {
 		if err := a.extractInto(m.ID, "packet", packetText, counts); err != nil {
 			return err
 		}
+		rows, skipped, err := a.resolveDecisions(res, packetText)
+		if err != nil {
+			return err
+		}
+		if err := a.st.ReplaceDecisions(m.ID, rows); err != nil {
+			return err
+		}
+		decided += len(rows)
+		unresolved += skipped
 		if (i+1)%100 == 0 {
 			fmt.Printf("  %d of %d meetings scanned\n", i+1, len(meetings))
 		}
@@ -65,7 +78,108 @@ func cmdExtract(args []string) error {
 	for _, k := range kinds {
 		fmt.Printf("%-10s %d\n", k, counts[k])
 	}
-	return a.writeEntityReport(*outPath)
+	fmt.Printf("decisions  %d resolved, %d dropped (unresolvable meeting date)\n", decided, unresolved)
+	if err := a.writeEntityReport(*outPath); err != nil {
+		return err
+	}
+	return a.writeMoneyReport(*moneyPath)
+}
+
+// resolver maps a minutes date and body hint to a stored meeting, and
+// caches each meeting's items for label matching.
+type resolver struct {
+	byDate map[string][]store.Meeting
+	items  map[string][]store.ItemText
+}
+
+func newResolver(meetings []store.Meeting) *resolver {
+	r := &resolver{byDate: map[string][]store.Meeting{}, items: map[string][]store.ItemText{}}
+	for _, m := range meetings {
+		key := m.Start.Format("2006-01-02")
+		r.byDate[key] = append(r.byDate[key], m)
+	}
+	return r
+}
+
+var hintStop = map[string]bool{"city": true, "of": true, "manor": true, "the": true, "tx": true, "texas": true, "minutes": true, "session": true}
+
+// meetingFor picks the meeting a minutes block describes. Single candidate
+// on the date wins; multiple candidates are scored by word overlap with the
+// minutes header (so "Workshop" minutes resolve to the workshop, not the
+// regular meeting); a tie resolves to nothing, precision over recall.
+func (r *resolver) meetingFor(d extract.Decision) (store.Meeting, bool) {
+	cands := r.byDate[d.MinutesDate.Format("2006-01-02")]
+	if len(cands) == 0 {
+		return store.Meeting{}, false
+	}
+	if len(cands) == 1 {
+		return cands[0], true
+	}
+	hintWords := map[string]bool{}
+	for _, w := range strings.Fields(strings.ToLower(d.BodyHint)) {
+		if !hintStop[w] {
+			hintWords[w] = true
+		}
+	}
+	best, bestScore, ties := store.Meeting{}, -1, 0
+	for _, c := range cands {
+		score := 0
+		for _, w := range strings.Fields(strings.ToLower(c.Board + " " + c.Title)) {
+			if hintWords[w] {
+				score++
+			}
+		}
+		switch {
+		case score > bestScore:
+			best, bestScore, ties = c, score, 1
+		case score == bestScore:
+			ties++
+		}
+	}
+	if ties > 1 {
+		return store.Meeting{}, false
+	}
+	return best, true
+}
+
+// resolveDecisions parses one packet's minutes text and resolves each
+// decision to a meeting, an item position, and a thread key.
+func (a *app) resolveDecisions(res *resolver, packetText string) ([]store.DecisionRow, int, error) {
+	if strings.TrimSpace(packetText) == "" {
+		return nil, 0, nil
+	}
+	var rows []store.DecisionRow
+	skipped := 0
+	for _, d := range extract.Decisions(packetText) {
+		m, ok := res.meetingFor(d)
+		if !ok {
+			skipped++
+			continue
+		}
+		items, ok := res.items[m.ID]
+		if !ok {
+			var err error
+			items, err = a.st.Items(m.ID)
+			if err != nil {
+				return nil, 0, err
+			}
+			res.items[m.ID] = items
+		}
+		pos, threadKey := -1, ""
+		for _, it := range items {
+			if it.Kind == "item" && it.Label == d.AgendaRef {
+				pos, threadKey = it.Position, extract.ThreadKey(it.Text)
+				break
+			}
+		}
+		rows = append(rows, store.DecisionRow{
+			MeetingID: m.ID, AgendaRef: d.AgendaRef, ItemPosition: pos,
+			ThreadKey: threadKey, Disposition: d.Disposition,
+			VoteFor: d.VoteFor, VoteAgainst: d.VoteAgainst,
+			Mover: d.Mover, Seconder: d.Seconder, SourceSpan: d.SourceSpan,
+		})
+	}
+	return rows, skipped, nil
 }
 
 func (a *app) extractInto(meetingID, source, text string, counts map[string]int) error {
@@ -80,10 +194,71 @@ func (a *app) extractInto(meetingID, source, text string, counts map[string]int)
 			continue
 		}
 		seen[key] = true
-		rows = append(rows, store.EntityRow{Kind: e.Kind, Value: e.Value, Norm: e.Norm, Amount: e.Amount})
+		rows = append(rows, store.EntityRow{Kind: e.Kind, Value: e.Value, Norm: e.Norm, Amount: e.Amount, Tag: e.Tag})
 		counts[e.Kind]++
 	}
 	return a.st.ReplaceEntities(meetingID, source, rows)
+}
+
+// writeMoneyReport groups money entities by context tag. A bare figure is
+// meaningless; the tag says whether it is Manor's own spending, debt, an
+// appraisal, or someone else's number quoted for context.
+func (a *app) writeMoneyReport(outPath string) error {
+	db := a.st.DB
+	var b strings.Builder
+	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
+	w("# Money in the Manor record, by context\n\n")
+	w("Generated %s by `civicwatch extract`. Each dollar figure is tagged by its surrounding text. ", time.Now().Format("2006-01-02"))
+	w("Counts are per meeting and source; the same figure quoted at five meetings counts five times, which is itself a signal of attention.\n\n")
+
+	w("| Tag | Figures | Meetings | Largest |\n|---|---|---|---|\n")
+	rows, err := db.Query(`SELECT context_tag, count(*), count(DISTINCT meeting_id), max(amount)
+		FROM entities WHERE kind='money' GROUP BY context_tag ORDER BY count(*) DESC`)
+	if err != nil {
+		return err
+	}
+	for rows.Next() {
+		var tag string
+		var n, mtgs int
+		var maxAmt float64
+		if err := rows.Scan(&tag, &n, &mtgs, &maxAmt); err != nil {
+			rows.Close()
+			return err
+		}
+		w("| %s | %d | %d | $%s |\n", tag, n, mtgs, humanAmount(maxAmt))
+	}
+	rows.Close()
+	w("\n")
+
+	for _, tag := range []string{"spend/contract", "bond/CO", "assessment/PID", "abatement", "appraised_value", "comparable", "other"} {
+		w("## %s, largest\n\n", tag)
+		rows, err := db.Query(`SELECT e.value, substr(m.start,1,10), m.title, e.source
+			FROM entities e JOIN meetings m ON m.id = e.meeting_id
+			WHERE e.kind='money' AND e.context_tag = ?
+			GROUP BY e.norm ORDER BY e.amount DESC LIMIT 8`, tag)
+		if err != nil {
+			return err
+		}
+		for rows.Next() {
+			var value, date, title, source string
+			if err := rows.Scan(&value, &date, &title, &source); err != nil {
+				rows.Close()
+				return err
+			}
+			w("- **%s** (%s, %s, %s)\n", value, date, title, source)
+		}
+		rows.Close()
+		w("\n")
+	}
+
+	if err := os.MkdirAll(dirOf(outPath), 0o755); err != nil {
+		return err
+	}
+	if err := os.WriteFile(outPath, []byte(b.String()), 0o644); err != nil {
+		return err
+	}
+	fmt.Printf("money report written to %s\n", outPath)
+	return nil
 }
 
 func (a *app) writeEntityReport(outPath string) error {

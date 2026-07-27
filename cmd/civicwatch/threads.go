@@ -93,10 +93,34 @@ func cmdThreads(args []string) error {
 }
 
 func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta map[string]store.Meeting) error {
+	// Outcomes per thread key, from the decisions table (built by extract).
+	outcomes := map[string][]string{}
+	if dr, err := a.st.DB.Query(`SELECT d.thread_key, d.disposition, substr(m.start,1,10)
+		FROM decisions d JOIN meetings m ON m.id = d.meeting_id
+		WHERE d.thread_key != '' ORDER BY m.start`); err == nil {
+		for dr.Next() {
+			var key, disp, date string
+			if dr.Scan(&key, &disp, &date) == nil {
+				outcomes[key] = append(outcomes[key], fmt.Sprintf("%s %s", disp, date))
+			}
+		}
+		dr.Close()
+	}
+	outcomeSuffix := func(key string) string {
+		o := outcomes[key]
+		if len(o) == 0 {
+			return ""
+		}
+		if len(o) > 4 {
+			o = append(o[:4], "...")
+		}
+		return " [outcomes: " + strings.Join(o, "; ") + "]"
+	}
+
 	var b strings.Builder
 	w := func(format string, args ...any) { fmt.Fprintf(&b, format, args...) }
 	w("# Recurring agenda-item threads, Manor\n\n")
-	w("Generated %s by `civicwatch threads`. An item appearing at multiple meetings is being re-read, tabled, or contested. Routine standing business recurs too; span and recency separate the two.\n\n", time.Now().Format("2006-01-02"))
+	w("Generated %s by `civicwatch threads`. An item appearing at multiple meetings is being re-read, tabled, or contested. Routine standing business recurs too; span and recency separate the two. Outcomes come from the decisions table (run `extract` first); threads without outcomes had no parseable vote in any packet's minutes.\n\n", time.Now().Format("2006-01-02"))
 
 	byCount := append([]store.ThreadRow(nil), rows...)
 	sort.Slice(byCount, func(i, j int) bool {
@@ -114,10 +138,10 @@ func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta ma
 			continue
 		}
 		n++
-		w("- **%dx over %d days** (%s to %s): %s\n",
+		w("- **%dx over %d days** (%s to %s): %s%s\n",
 			len(t.MeetingIDs), int(t.LastStart.Sub(t.FirstStart).Hours()/24),
 			t.FirstStart.Format("2006-01-02"), t.LastStart.Format("2006-01-02"),
-			truncate(t.Sample, 200))
+			truncate(t.Sample, 200), outcomeSuffix(t.Key))
 	}
 
 	w("\n## Longest-running threads of all time\n\n")
@@ -129,10 +153,10 @@ func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta ma
 		if i >= 15 {
 			break
 		}
-		w("- **%d days, %d meetings** (%s to %s): %s\n",
+		w("- **%d days, %d meetings** (%s to %s): %s%s\n",
 			int(t.LastStart.Sub(t.FirstStart).Hours()/24), len(t.MeetingIDs),
 			t.FirstStart.Format("2006-01-02"), t.LastStart.Format("2006-01-02"),
-			truncate(t.Sample, 200))
+			truncate(t.Sample, 200), outcomeSuffix(t.Key))
 	}
 	w("\n")
 

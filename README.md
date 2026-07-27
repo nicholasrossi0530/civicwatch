@@ -51,6 +51,15 @@ What is verified and what is not, stated up front:
   geographic awareness yet: "a development near my street" only alerts if
   your configured street name literally appears. TODO(v0.2): geographic
   alerting is the highest-value feature and the hard one.
+- **Vote outcomes cover 246 of 446 meetings.** Dispositions and votes are
+  parsed from minutes reproduced inside later packets, so a meeting whose
+  minutes never appeared in a packet has no outcome records. Absence of a
+  decision row is not evidence nothing passed. Motions that FAILED are
+  recorded with the verbatim motion text so the mapping is auditable.
+- **Money figures carry a context tag** (spend/contract, bond/CO,
+  appraised value, external comparable, PID assessment, abatement) derived
+  from surrounding text. "other" is mostly financial-statement table
+  cells, which is the honest label for them.
 - **Lead-time caveat:** posting dates come from each agenda's own posting
   certification (406 of 420 samples); the rest use the agenda PDF's
   Last-Modified header, which is an upper bound (re-uploads move it later).
@@ -65,8 +74,8 @@ civicwatch search <q>   full-text search (FTS5) over agendas and minutes
 civicwatch serve        local search UI at http://127.0.0.1:8787
 civicwatch digest       write reports/manor-archive-digest.md
 civicwatch leadtime     write reports/agenda-leadtime.md
-civicwatch extract      rebuild the entities table (reports/entities.md)
-civicwatch threads      rebuild recurring-item threads (reports/recurring-threads.md)
+civicwatch extract      rebuild entities and decisions (reports/entities.md, reports/money.md)
+civicwatch threads      rebuild recurring-item threads with outcomes (reports/recurring-threads.md)
 civicwatch notify-test  send a test notification
 ```
 

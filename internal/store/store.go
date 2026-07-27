@@ -69,6 +69,22 @@ CREATE TABLE IF NOT EXISTS thread_meetings (
 	meeting_id TEXT NOT NULL,
 	UNIQUE(thread_id, meeting_id)
 );
+CREATE TABLE IF NOT EXISTS decisions (
+	id                INTEGER PRIMARY KEY,
+	meeting_id        TEXT NOT NULL,
+	source_meeting_id TEXT NOT NULL,
+	agenda_ref        TEXT NOT NULL,
+	item_position     INTEGER,
+	thread_key        TEXT NOT NULL DEFAULT '',
+	disposition       TEXT NOT NULL,
+	vote_for          INTEGER,
+	vote_against      INTEGER,
+	mover             TEXT NOT NULL DEFAULT '',
+	seconder          TEXT NOT NULL DEFAULT '',
+	source_span       TEXT NOT NULL,
+	UNIQUE(meeting_id, agenda_ref, disposition)
+);
+CREATE INDEX IF NOT EXISTS decisions_thread_key ON decisions(thread_key);
 CREATE TABLE IF NOT EXISTS agenda_posted_blob (
 	meeting_id    TEXT PRIMARY KEY,
 	last_modified TEXT NOT NULL
@@ -93,17 +109,23 @@ func Open(path string) (*Store, error) {
 		db.Close()
 		return nil, fmt.Errorf("apply schema: %w", err)
 	}
-	// has_packet_text arrived after v0.1 databases were created.
-	var n int
-	if err := db.QueryRow(`SELECT count(*) FROM pragma_table_info('meetings')
-		WHERE name = 'has_packet_text'`).Scan(&n); err != nil {
-		db.Close()
-		return nil, err
+	// Additive column migrations for databases created by older versions.
+	migrations := []struct{ table, column, ddl string }{
+		{"meetings", "has_packet_text", `ALTER TABLE meetings ADD COLUMN has_packet_text INTEGER NOT NULL DEFAULT 0`},
+		{"entities", "context_tag", `ALTER TABLE entities ADD COLUMN context_tag TEXT NOT NULL DEFAULT ''`},
 	}
-	if n == 0 {
-		if _, err := db.Exec(`ALTER TABLE meetings ADD COLUMN has_packet_text INTEGER NOT NULL DEFAULT 0`); err != nil {
+	for _, mig := range migrations {
+		var n int
+		if err := db.QueryRow(`SELECT count(*) FROM pragma_table_info(?) WHERE name = ?`,
+			mig.table, mig.column).Scan(&n); err != nil {
 			db.Close()
-			return nil, fmt.Errorf("migrate has_packet_text: %w", err)
+			return nil, err
+		}
+		if n == 0 {
+			if _, err := db.Exec(mig.ddl); err != nil {
+				db.Close()
+				return nil, fmt.Errorf("migrate %s.%s: %w", mig.table, mig.column, err)
+			}
 		}
 	}
 	return &Store{DB: db}, nil
@@ -277,15 +299,16 @@ func (s *Store) Meetings(where string, args ...any) ([]Meeting, error) {
 
 // ItemText is stored agenda text for one meeting.
 type ItemText struct {
-	Kind    string
-	Section string
-	Label   string
-	Text    string
+	Position int
+	Kind     string
+	Section  string
+	Label    string
+	Text     string
 }
 
 // Items returns the stored agenda text of a meeting in document order.
 func (s *Store) Items(meetingID string) ([]ItemText, error) {
-	rows, err := s.DB.Query(`SELECT kind, section, label, text FROM items_fts
+	rows, err := s.DB.Query(`SELECT CAST(position AS INTEGER), kind, section, label, text FROM items_fts
 		WHERE meeting_id = ? ORDER BY CAST(position AS INTEGER)`, meetingID)
 	if err != nil {
 		return nil, err
@@ -294,7 +317,7 @@ func (s *Store) Items(meetingID string) ([]ItemText, error) {
 	var out []ItemText
 	for rows.Next() {
 		var it ItemText
-		if err := rows.Scan(&it.Kind, &it.Section, &it.Label, &it.Text); err != nil {
+		if err := rows.Scan(&it.Position, &it.Kind, &it.Section, &it.Label, &it.Text); err != nil {
 			return nil, err
 		}
 		out = append(out, it)
@@ -363,6 +386,7 @@ type EntityRow struct {
 	Value  string
 	Norm   string
 	Amount float64
+	Tag    string
 }
 
 // ReplaceEntities swaps a meeting's entities for one source (agenda or
@@ -377,8 +401,55 @@ func (s *Store) ReplaceEntities(meetingID, source string, rows []EntityRow) erro
 		return err
 	}
 	for _, r := range rows {
-		if _, err := tx.Exec(`INSERT OR IGNORE INTO entities (meeting_id, source, kind, value, norm, amount)
-			VALUES (?, ?, ?, ?, ?, ?)`, meetingID, source, r.Kind, r.Value, r.Norm, r.Amount); err != nil {
+		if _, err := tx.Exec(`INSERT OR IGNORE INTO entities (meeting_id, source, kind, value, norm, amount, context_tag)
+			VALUES (?, ?, ?, ?, ?, ?, ?)`, meetingID, source, r.Kind, r.Value, r.Norm, r.Amount, r.Tag); err != nil {
+			return err
+		}
+	}
+	return tx.Commit()
+}
+
+// DecisionRow is one resolved decision to persist.
+type DecisionRow struct {
+	MeetingID    string
+	AgendaRef    string
+	ItemPosition int // -1 when unmatched
+	ThreadKey    string
+	Disposition  string
+	VoteFor      int // -1 when not stated
+	VoteAgainst  int
+	Mover        string
+	Seconder     string
+	SourceSpan   string
+}
+
+// ReplaceDecisions swaps all decisions recorded by one source meeting's
+// packet. INSERT OR IGNORE tolerates the same minutes being reproduced in
+// two packets.
+func (s *Store) ReplaceDecisions(sourceMeetingID string, rows []DecisionRow) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	if _, err := tx.Exec(`DELETE FROM decisions WHERE source_meeting_id = ?`, sourceMeetingID); err != nil {
+		return err
+	}
+	for _, r := range rows {
+		pos := any(r.ItemPosition)
+		if r.ItemPosition < 0 {
+			pos = nil
+		}
+		vf, va := any(r.VoteFor), any(r.VoteAgainst)
+		if r.VoteFor < 0 {
+			vf, va = nil, nil
+		}
+		if _, err := tx.Exec(`INSERT OR IGNORE INTO decisions
+			(meeting_id, source_meeting_id, agenda_ref, item_position, thread_key,
+			 disposition, vote_for, vote_against, mover, seconder, source_span)
+			VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+			r.MeetingID, sourceMeetingID, r.AgendaRef, pos, r.ThreadKey,
+			r.Disposition, vf, va, r.Mover, r.Seconder, r.SourceSpan); err != nil {
 			return err
 		}
 	}

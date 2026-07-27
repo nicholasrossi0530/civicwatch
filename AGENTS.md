@@ -19,7 +19,9 @@ the tool's own context. Add durable findings there, not here.
 ```
 
 `watch` runs on a schedule and only handles alerting; the three commands
-above are the batch refresh. All are idempotent.
+above are the batch refresh. All are idempotent. `extract` also rebuilds
+the decisions table and the money report; run it before `threads` so the
+threads report can join outcomes.
 
 ## Tables
 
@@ -36,12 +38,33 @@ above are the batch refresh. All are idempotent.
   agenda lines are one-sentence summaries.
 - `minutes_fts(meeting_id, text)`. FTS5. Nearly empty because the city
   publishes almost no minutes PDFs, not because ingestion missed them.
-- `entities(meeting_id, source, kind, value, norm, amount)`. Deterministic
-  regex extraction, deduplicated per meeting and source. `source` is
-  `agenda` or `packet`. `kind` is one of `money`, `address`, `highway`,
-  `acreage`, `case`, `ordinance`, `project`, `submitter`. `norm` is the
-  grouping key (canonicalized suffixes and directions for addresses);
-  `amount` is numeric for money and acreage.
+- `entities(meeting_id, source, kind, value, norm, amount, context_tag)`.
+  Deterministic regex extraction, deduplicated per meeting and source.
+  `source` is `agenda` or `packet`. `kind` is one of `money`, `address`,
+  `highway`, `acreage`, `case`, `ordinance`, `project`, `submitter`. `norm`
+  is the grouping key (canonicalized suffixes and directions for
+  addresses); `amount` is numeric for money and acreage. `context_tag` is
+  set for money only: one of `spend/contract`, `bond/CO`,
+  `appraised_value`, `comparable` (an external jurisdiction's figure, like
+  the Taylor-Samsung table row or a county plan estimate), `assessment/PID`,
+  `abatement`, `parcel_or_id`, `other`. Classification is a two-stage
+  window (300 then 1500 chars) so table cells can reach their document
+  heading; `other` is mostly financial-statement cells (audit tables,
+  pension schedules) where that is the honest label.
+- `decisions(meeting_id, source_meeting_id, agenda_ref, item_position,
+  thread_key, disposition, vote_for, vote_against, mover, seconder,
+  source_span)`. Vote outcomes parsed from minutes reproduced inside later
+  packets. `meeting_id` is the meeting the decision happened at;
+  `source_meeting_id` is the packet that recorded it. `disposition` is one
+  of approved, denied, tabled, postponed, withdrawn, no_action. A motion to
+  approve that FAILED is recorded as denied; a failed motion with any other
+  verb is no_action; `source_span` always carries the verbatim motion and
+  result text, so check it when the distinction matters. Coverage: only
+  meetings whose minutes were reproduced in a later packet have decisions
+  (246 of 446 as of 2026-07-27). Consent-agenda motions expand to one row
+  per consent item when the minutes list them, else a single row with
+  agenda_ref `consent`. Procedural motions (close the hearing, adjourn) are
+  deliberately dropped.
 - `threads(id, key, sample, meetings, first_start, last_start, span_days)`
   and `thread_meetings(thread_id, meeting_id)`. Agenda items whose
   normalized text (reading prefixes and submitter suffixes stripped)
@@ -95,6 +118,37 @@ JOIN meetings m ON m.id = e.meeting_id
 WHERE e.kind='address' AND e.norm LIKE '%eggleston%' ORDER BY m.start;
 ```
 
+A thread's full outcome history (recurrence plus what actually passed):
+
+```sql
+SELECT substr(m.start,1,10), d.disposition, d.vote_for, d.vote_against,
+       substr(d.source_span,1,120)
+FROM decisions d JOIN meetings m ON m.id = d.meeting_id
+WHERE d.thread_key = (SELECT key FROM threads WHERE sample LIKE '%Tillgang%' LIMIT 1)
+ORDER BY m.start;
+```
+
+Everything the council ever denied, tabled, or split on:
+
+```sql
+SELECT substr(m.start,1,10), m.title, d.disposition, d.vote_for, d.vote_against,
+       substr(d.source_span,1,150)
+FROM decisions d JOIN meetings m ON m.id = d.meeting_id
+WHERE d.disposition IN ('denied','tabled')
+   OR (d.vote_against IS NOT NULL AND d.vote_against > 0)
+ORDER BY m.start DESC;
+```
+
+Manor's own money by context (bare figures are meaningless; tags say whose
+money and what kind):
+
+```sql
+SELECT e.value, substr(m.start,1,10), m.title FROM entities e
+JOIN meetings m ON m.id = e.meeting_id
+WHERE e.kind='money' AND e.context_tag='bond/CO' AND e.amount >= 1000000
+GROUP BY e.norm ORDER BY e.amount DESC LIMIT 20;
+```
+
 ## Investigation patterns that have worked
 
 - **The packet says what the agenda hides.** The 7/15/2026 agenda line
@@ -115,6 +169,12 @@ WHERE e.kind='address' AND e.norm LIKE '%eggleston%' ORDER BY m.start;
   median 5 days) when judging whether something was rushed: the 9/15/2023
   Friday special session for the $20.8M land purchase stands out against
   that baseline.
+- **P&Z-approves-then-council-diverges is a fight worth reading.** The Las
+  Entradas medical-office SUP was postponed 4/15/2026, approved by P&Z
+  5/13/2026, then denied and tabled by council 5/20/2026. The
+  denied/tabled/split-vote query above surfaces these; a unanimous archive
+  is mostly consent business, so the non-unanimous rows are where the
+  politics live (50 denials and 22 tablings in six years).
 
 ## Known noise, do not "fix" silently
 
@@ -126,7 +186,14 @@ WHERE e.kind='address' AND e.norm LIKE '%eggleston%' ORDER BY m.start;
 - Source typos are preserved as found ("City Moore", "Interm Development
   Services Director" are in Manor's own agendas).
 - Giant packet dollar figures (a $17B figure in the 2022-08-17 packet) are
-  usually presentation or budget-document contents, not city spending.
-  Check the packet text around them before citing.
+  usually presentation or budget-document contents, not city spending. The
+  `context_tag` now labels these (`comparable`, `appraised_value`), but
+  still check the packet text around them before citing. These exact cases
+  are pinned as test fixtures in `internal/extract/money_test.go`.
+- Decision coverage is bounded by what packets reproduce: a meeting whose
+  minutes never appeared in a later packet has no decisions rows, and 37
+  parsed decisions were dropped because their minutes date could not be
+  resolved to a stored meeting. Absence of a decisions row is not evidence
+  nothing passed.
 - One packet (2021-03-10 P&Z, a cancelled meeting) is a scan with no text
   layer and is absent from `packets_fts`.
