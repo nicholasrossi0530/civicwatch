@@ -15,6 +15,22 @@
     "zoning change",
     "public hearing",
     "rate increase",
-    "charter amendment"
-  ]
+    "charter amendment",
+    "certificate of obligation",
+    "TIRZ",
+    "chapter 380",
+    "public improvement district"
+  ],
+  "watch": {
+    "developments": [
+      "Manor Heights",
+      "EntradaGlen",
+      "Kimbro Crossing",
+      "Las Entradas"
+    ],
+    "money_threshold": 5000000,
+    "money_tags": [
+      "bond/CO"
+    ]
+  }
 }

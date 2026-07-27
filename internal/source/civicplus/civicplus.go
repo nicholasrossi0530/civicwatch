@@ -219,10 +219,18 @@ func (c *Client) parseRow(tr *html.Node, board source.Board) (source.Meeting, bo
 			abs = c.BaseURL + abs
 		}
 		isHTML := strings.Contains(href, "html=true")
+		isPacket := strings.Contains(href, "packet=true")
 		switch dm[1] {
 		case "Agenda":
 			if m.ID == "" {
 				m.ID = dm[2] + "-" + dm[3]
+			}
+			// The agenda packet is the agenda URL with packet=true.
+			if isPacket {
+				if m.PacketPDF == "" {
+					m.PacketPDF = abs
+				}
+				return
 			}
 			if isHTML {
 				m.AgendaHTML = abs

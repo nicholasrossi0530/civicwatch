@@ -31,6 +31,27 @@ type SMTP struct {
 	To   string `json:"to"`
 }
 
+// Watch is the alerting watch set. Keywords come from the top-level list;
+// everything here is additive to it. Case numbers are watched
+// automatically (every entities.kind='case').
+type Watch struct {
+	// Developments are watched project or subdivision names; a new item
+	// mentioning one, or a decision on one, alerts.
+	Developments []string `json:"developments,omitempty"`
+	// Addresses are watched street addresses (exact-ish text match).
+	Addresses []string `json:"addresses,omitempty"`
+	// HomeAddress or HomeSubdivision anchor the near-home trigger
+	// (rezoning, specific use permit, industrial items within HomeRadius).
+	// Personal values; they belong in cities/<slug>.local.json.
+	HomeAddress     string `json:"home_address,omitempty"`
+	HomeSubdivision string `json:"home_subdivision,omitempty"`
+	HomeRadius      string `json:"home_radius,omitempty"` // default 1mi
+	// MoneyThreshold alerts on new money entities at or above it whose
+	// context tag is in MoneyTags (default bond/CO and spend/contract).
+	MoneyThreshold float64  `json:"money_threshold,omitempty"`
+	MoneyTags      []string `json:"money_tags,omitempty"`
+}
+
 // Config describes one city. Boards and Cadence are informational for
 // humans reading the config; the portal itself is authoritative for both.
 type Config struct {
@@ -43,6 +64,7 @@ type Config struct {
 	Boards      []string `json:"boards,omitempty"`
 	Cadence     string   `json:"cadence,omitempty"`
 	Keywords    []string `json:"keywords"`
+	Watch       Watch    `json:"watch,omitempty"`
 	Ntfy        Ntfy     `json:"ntfy"`
 	SMTP        SMTP     `json:"smtp"`
 	HomeAddress string   `json:"home_address,omitempty"`

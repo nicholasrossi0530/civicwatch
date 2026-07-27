@@ -71,7 +71,9 @@ func usage() {
 	fmt.Fprint(os.Stderr, `usage: civicwatch <command> [flags]
 
 commands:
-  watch        poll the portal once: ingest new agendas and packets, alert on keyword matches
+  watch        poll once and run the watch-set triggers (keywords, cases,
+               decisions on watched places, near-home rezonings, money
+               thresholds); -lookback N evaluates past days into the digest
   backfill     load every listed meeting: rows, agenda text, minutes text, packet text
   digest       write the archive digest report (reports/manor-archive-digest.md)
   leadtime     measure agenda-posting lead time (reports/agenda-leadtime.md)
@@ -171,6 +173,7 @@ func cmdWatch(args []string) error {
 	fs := flag.NewFlagSet("watch", flag.ExitOnError)
 	city, configPath := cityFlags(fs)
 	dryRun := fs.Bool("dry-run", false, "match and print but send no notifications")
+	lookback := fs.Int("lookback", 0, "also evaluate triggers over the past N days (historical dry runs)")
 	fs.Parse(args)
 
 	a, err := newAppFor(*city, *configPath)
@@ -229,7 +232,7 @@ func cmdWatch(args []string) error {
 			continue
 		}
 		// Packet text carries the staff reports and ordinance drafts, which
-		// is where the substance lives; match keywords there too.
+		// is where the substance lives; the triggers match there too.
 		if m.PacketPDF != "" && pdftext.Available() {
 			have, err := a.st.PacketText(m.ID)
 			if err != nil {
@@ -241,11 +244,13 @@ func cmdWatch(args []string) error {
 				}
 			}
 		}
-		if err := a.alertOnMatches(ctx, *m, *dryRun); err != nil {
-			return err
-		}
 	}
-	return nil
+
+	fired, notes, err := a.evaluateTriggers(ctx, *lookback, now)
+	if err != nil {
+		return err
+	}
+	return a.deliverAlerts(ctx, fired, notes, *dryRun, now)
 }
 
 // ingestAgendaItems fetches a meeting's agenda items: structured HTML when
@@ -273,81 +278,6 @@ func (a *app) ingestPacket(ctx context.Context, m *source.Meeting) error {
 		return err
 	}
 	fmt.Printf("  ingested packet: %s (%s, %d chars)\n", m.Title, m.Start.Format("2006-01-02"), len(text))
-	return nil
-}
-
-// alertOnMatches sends one notification per meeting covering all newly
-// matched keywords, checking agenda items first and packet text (staff
-// reports, ordinance drafts) second. Already-alerted keywords (per channel)
-// are skipped, so a re-poll is quiet unless the meeting gained a new match.
-func (a *app) alertOnMatches(ctx context.Context, m source.Meeting, dryRun bool) error {
-	items, err := a.st.Items(m.ID)
-	if err != nil {
-		return err
-	}
-	packetText, err := a.st.PacketText(m.ID)
-	if err != nil {
-		return err
-	}
-	if len(items) == 0 && packetText == "" {
-		return nil
-	}
-	n := a.notifier()
-	sent, err := a.st.AlertedKeywords(m.ID, n.Name())
-	if err != nil {
-		return err
-	}
-	var matched []string
-	snippet := ""
-	for _, kw := range a.cfg.Keywords {
-		if sent[strings.ToLower(kw)] {
-			continue
-		}
-		hit := false
-		for _, it := range items {
-			if containsFold(it.Text, kw) {
-				hit = true
-				if snippet == "" && it.Kind == "item" {
-					snippet = truncate(it.Text, 300)
-				}
-				break
-			}
-		}
-		if !hit && containsFold(packetText, kw) {
-			hit = true
-			if snippet == "" {
-				snippet = "In packet: " + packetSnippet(packetText, kw, 260)
-			}
-		}
-		if hit {
-			matched = append(matched, kw)
-		}
-	}
-	if len(matched) == 0 {
-		return nil
-	}
-	al := alert.Alert{
-		MeetingTitle:  m.Title,
-		Board:         m.Board,
-		Start:         m.Start,
-		DaysRemaining: daysUntil(m.Start),
-		Keywords:      matched,
-		Snippet:       snippet,
-		Link:          m.AgendaHTML,
-	}
-	if dryRun {
-		fmt.Printf("  DRY RUN alert: %s | %s\n", al.Title(), strings.Join(matched, ", "))
-		return nil
-	}
-	if err := n.Send(ctx, al); err != nil {
-		return fmt.Errorf("send alert for %s: %w", m.Title, err)
-	}
-	for _, kw := range matched {
-		if _, err := a.st.AlertSent(m.ID, strings.ToLower(kw), n.Name()); err != nil {
-			return err
-		}
-	}
-	fmt.Printf("  ALERT sent (%s): %s | matched %s\n", n.Name(), al.Title(), strings.Join(matched, ", "))
 	return nil
 }
 

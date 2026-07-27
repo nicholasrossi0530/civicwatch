@@ -89,4 +89,13 @@ func TestParseRows(t *testing.T) {
 	if withMinutes == 0 {
 		t.Error("no minutes links parsed from the 2022 archive")
 	}
+	withPacket := 0
+	for _, m := range meetings {
+		if m.PacketPDF != "" {
+			withPacket++
+		}
+	}
+	if withPacket < 20 {
+		t.Errorf("packet links (?packet=true) parsed for only %d rows", withPacket)
+	}
 }
