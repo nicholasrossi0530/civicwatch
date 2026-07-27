@@ -7,7 +7,7 @@ import "testing"
 func find(t *testing.T, text, kind string) []Entity {
 	t.Helper()
 	var out []Entity
-	for _, e := range Text(text) {
+	for _, e := range New("Manor").Text(text) {
 		if e.Kind == kind {
 			out = append(out, e)
 		}

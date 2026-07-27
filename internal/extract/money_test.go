@@ -35,7 +35,7 @@ func TestClassifyMoneyKnownCases(t *testing.T) {
 		{"5.1M construction contract", windowContract, TagSpend},
 	}
 	for _, c := range cases {
-		if got := ClassifyMoney(c.window); got != c.want {
+		if got := New("Manor").ClassifyMoney(c.window); got != c.want {
 			t.Errorf("%s: got %s, want %s", c.name, got, c.want)
 		}
 	}
@@ -55,7 +55,7 @@ func TestMoneyEntitiesCarryTags(t *testing.T) {
 // comparable, even though another city's name appears.
 func TestClassifyMoneyInterlocalIsSpend(t *testing.T) {
 	w := `Consideration, discussion, and possible action on an Interlocal Agreement between the City of Manor and the City of Austin for dispatch services in the amount of $150,000.`
-	if got := ClassifyMoney(w); got != TagSpend {
+	if got := New("Manor").ClassifyMoney(w); got != TagSpend {
 		t.Errorf("interlocal: got %s, want %s", got, TagSpend)
 	}
 }

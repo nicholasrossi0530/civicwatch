@@ -69,8 +69,17 @@ var (
 	}
 )
 
+// Extractor extracts entities for one city. HomeCity distinguishes the
+// city's own transactions from other jurisdictions' figures quoted for
+// context (the comparable tag).
+type Extractor struct {
+	HomeCity string
+}
+
+func New(homeCity string) *Extractor { return &Extractor{HomeCity: homeCity} }
+
 // Text extracts every entity from one block of text.
-func Text(text string) []Entity {
+func (e *Extractor) Text(text string) []Entity {
 	var out []Entity
 
 	for _, idx := range reMoney.FindAllStringSubmatchIndex(text, -1) {
@@ -82,9 +91,9 @@ func Text(text string) []Entity {
 		// Two-stage window: dense financial tables carry no context within
 		// 300 chars of a cell, but the table's own heading (CIP, TIRZ,
 		// taxpayer list) is usually within 1500.
-		tag := ClassifyMoney(window(text, idx[0], idx[1], 300))
+		tag := e.ClassifyMoney(window(text, idx[0], idx[1], 300))
 		if tag == TagOther {
-			tag = ClassifyMoney(window(text, idx[0], idx[1], 1500))
+			tag = e.ClassifyMoney(window(text, idx[0], idx[1], 1500))
 		}
 		out = append(out, Entity{
 			Kind: "money", Value: "$" + raw,
@@ -173,10 +182,13 @@ const (
 
 var reCityOf = regexp.MustCompile(`(?i)city of ([a-z]+)`)
 
-// otherCity reports whether the window names a city other than Manor.
-func otherCity(w string) bool {
+// otherCity reports whether the window names a city other than the home
+// city. Only the first word of a multi-word city name is compared, since
+// the regex captures one word ("city of bay" for Bay City).
+func (e *Extractor) otherCity(w string) bool {
+	home := strings.ToLower(strings.Fields(e.HomeCity + " x")[0])
 	for _, m := range reCityOf.FindAllStringSubmatch(w, -1) {
-		if !strings.EqualFold(m[1], "manor") {
+		if !strings.EqualFold(m[1], home) {
 			return true
 		}
 	}
@@ -186,7 +198,7 @@ func otherCity(w string) bool {
 // ClassifyMoney tags a dollar figure by its surrounding text window.
 // Deterministic keyword rules, first match wins; unmatched windows are
 // "other" rather than guessed.
-func ClassifyMoney(w string) string {
+func (e *Extractor) ClassifyMoney(w string) string {
 	lw := strings.ToLower(w)
 	has := func(subs ...string) bool { return containsAny(lw, subs...) }
 	switch {
@@ -203,7 +215,7 @@ func ClassifyMoney(w string) string {
 		"tax increment", "tirz", "captured value", "certified estimate of value",
 		"taxpayer", "valuation"):
 		return TagAppraised
-	case !has("interlocal") && (otherCity(w) ||
+	case !has("interlocal") && (e.otherCity(w) ||
 		has("lead agency", "potential funding sources", "fema")):
 		// A figure whose actor is another jurisdiction (a comparison table
 		// row, a county plan estimate) is context, not Manor's money.
