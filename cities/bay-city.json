@@ -2,7 +2,7 @@
   "name": "Bay City",
   "slug": "bay-city",
   "timezone": "America/Chicago",
-  "db_path": "",
+  "db_path": "data/bay-city.db",
   "source": {
     "kind": "municode",
     "cid": "BAYCITYTX",
@@ -12,7 +12,7 @@
   "boards": [
     "City Council",
     "BCCDC",
-    "Other Boards \u0026 Committees",
+    "Other Boards & Committees",
     "Historic Commission",
     "Main Street",
     "Planning Commission",

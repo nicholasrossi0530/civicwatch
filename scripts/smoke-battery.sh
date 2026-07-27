@@ -15,7 +15,7 @@ try:
     c.update(l)
 except FileNotFoundError:
     pass
-print(c.get('db_path', 'data/$CITY.db'))")
+print(c.get('db_path') or 'data/$CITY.db')")
 echo "== battery for $CITY (db: $DB) =="
 echo "-- 1. most recent meeting"
 sqlite3 "$DB" "SELECT substr(start,1,10), title FROM meetings ORDER BY start DESC LIMIT 1;"

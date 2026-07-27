@@ -287,3 +287,33 @@ Motion carried.
 		t.Fatalf("agenda-context motions must not emit, got %+v", got)
 	}
 }
+
+// Verbatim from Dripping Springs Utility Commission minutes of 2026-05-21
+// (a standalone minutes PDF): "A motion was made by ... The motion carried
+// unanimously 3 to 0." Votes spelled with "to" instead of a hyphen.
+const fixtureDrippingSprings = `
+MINUTES
+      1.    Consider approval of the February 19, 2026 Utility Commission regular meeting
+            minutes.
+            A motion was made by Commissioner Dudek and seconded by Commissioner Austin, to
+            approve the February 19, 2026 Utility Commission regular meeting minutes. The motion
+            carried unanimously 3 to 0.
+`
+
+func TestDecisionsDrippingSpringsDialect(t *testing.T) {
+	seed := time.Date(2026, 5, 21, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureDrippingSprings, seed, "Utility Commission Regular Meeting")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	d := got[0]
+	if d.Disposition != "approved" || d.AgendaRef != "1" {
+		t.Errorf("got %+v", d)
+	}
+	if d.Mover != "Commissioner Dudek" || d.Seconder != "Commissioner Austin" {
+		t.Errorf("mover/seconder: %q / %q", d.Mover, d.Seconder)
+	}
+	if d.VoteFor != 3 || d.VoteAgainst != 0 {
+		t.Errorf("votes = %d-%d, want 3-0", d.VoteFor, d.VoteAgainst)
+	}
+}

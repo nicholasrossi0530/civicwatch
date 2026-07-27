@@ -43,6 +43,7 @@ func cmdAddCity(args []string) error {
 		Name:     *name,
 		Slug:     *slug,
 		Timezone: *tz,
+		DBPath:   "data/" + *slug + ".db",
 		Source:   config.Source{Kind: "municode", CID: cid, PPID: ppid},
 		Swagit:   *swagit,
 		Keywords: []string{"impact fee", "ordinance", "rezoning", "public hearing", "annexation", "bond", "tax rate"},

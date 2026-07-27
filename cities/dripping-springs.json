@@ -2,7 +2,7 @@
   "name": "Dripping Springs",
   "slug": "dripping-springs",
   "timezone": "America/Chicago",
-  "db_path": "",
+  "db_path": "data/dripping-springs.db",
   "source": {
     "kind": "municode",
     "cid": "DRIPPINGTX",
@@ -15,9 +15,9 @@
     "Farmers Market Committee",
     "Founders Day Commission",
     "Historic Preservation Commission",
-    "Parks \u0026 Recreation Commission",
-    "Planning \u0026 Zoning Commission",
-    "TIRZ No. 1 \u0026 No. 2 Board",
+    "Parks & Recreation Commission",
+    "Planning & Zoning Commission",
+    "TIRZ No. 1 & No. 2 Board",
     "Utility Commission"
   ],
   "keywords": [

@@ -2,7 +2,7 @@
   "name": "Prosper",
   "slug": "prosper",
   "timezone": "America/Chicago",
-  "db_path": "",
+  "db_path": "data/prosper.db",
   "source": {
     "kind": "municode",
     "cid": "PROSPERTX",

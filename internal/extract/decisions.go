@@ -35,7 +35,10 @@ var (
 	reSection    = regexp.MustCompile(`^\s*(CONSENT AGENDA|REGULAR AGENDA|PUBLIC HEARINGS?|EXECUTIVE SESSION|OPEN SESSION|PROCLAMATIONS|REPORTS|ADJOURNMENT|WORKSHOP)\b`)
 	reMinItem    = regexp.MustCompile(`^\s{0,12}(\d{1,2}|[A-Z])\.(?:\s+(\S.*))?$`)
 	reMotion     = regexp.MustCompile(`(?i)^\s*MOTION:`)
-	reMotionBody = regexp.MustCompile(`(?i)upon a motion (?:was )?(?:made )?by\s+(.{2,60}?)\s+and\s+seconded by\s+(.{2,60}?),?\s+to\s+(.{2,400})`)
+	// Covers "Upon a motion made by X and seconded by Y, to Z" (Manor) and
+	// "A motion was made by X and seconded by Y, to Z" (Dripping Springs).
+	reMotionBody = regexp.MustCompile(`(?i)(?:upon )?a motion (?:was )?(?:made )?by\s+(.{2,60}?)\s+and\s+seconded by\s+(.{2,60}?),?\s+to\s+(.{2,400})`)
+	reMotionWas  = regexp.MustCompile(`(?i)^A motion was made by\s`)
 	// "Motion to Deny carried 5-0." / "Motion Failed 3-3." / "Motion to approve carried unanimously"
 	reResult   = regexp.MustCompile(`(?i)^\s*Motion(?:\s+to\s+([A-Za-z ]{2,40}?))?\s+(carried|failed)\s*(?:(\d{1,2})\s*-\s*(\d{1,2})|(unanimously))?`)
 	reNoAction = regexp.MustCompile(`(?i)^\s*No Action(?: was)? Taken\.?\s*$`)
@@ -52,6 +55,8 @@ var (
 	reBareResult = regexp.MustCompile(`(?i)\bmotion\s+(carried|failed|passed)\b`)
 	// "Tuesday, January 14, 2025 at 6:00 PM" / "Tuesday, May 12, 2026"
 	reWeekdayDate = regexp.MustCompile(`(?i)^(?:(?:sun|mon|tues|wednes|thurs|fri|satur)day,?\s+)?(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),\s+(\d{4})(?:\s+at\s+.*)?$`)
+	// "carried unanimously 3 to 0" / "carried 4-1" on a result line.
+	reInlineVotes = regexp.MustCompile(`(?i)(?:carried|failed|passed)\D{0,20}?(\d{1,2})\s*(?:-|to)\s*(\d{1,2})`)
 	rePageNum     = regexp.MustCompile(`^\s*\d{1,4}\s*$`)
 	reItemMark    = regexp.MustCompile(`^\s*Item \d{1,3}\.\s*$`)
 	reAllCaps     = regexp.MustCompile(`^[A-Z][A-Z &()/,'.-]{5,}$`)
@@ -277,7 +282,7 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 			}
 			continue
 		}
-		if reMotion.MatchString(line) || reMadeByMotion.MatchString(line) || reNarrMotion.MatchString(line) {
+		if reMotion.MatchString(line) || reMadeByMotion.MatchString(line) || reMotionWas.MatchString(line) || reNarrMotion.MatchString(line) {
 			motionText = line
 			motionOpen, motionLines = true, 1
 			// A single-line narrative motion can carry its own result.
@@ -298,7 +303,12 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 			}
 			if reBareResult.MatchString(line) {
 				motionText += " " + line
-				closeMotion("", -1, -1, line)
+				forVotes, againstVotes := -1, -1
+				if v := reInlineVotes.FindStringSubmatch(line); v != nil {
+					forVotes, _ = strconv.Atoi(v[1])
+					againstVotes, _ = strconv.Atoi(v[2])
+				}
+				closeMotion("", forVotes, againstVotes, line)
 				continue
 			}
 		}
@@ -324,6 +334,17 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 		if motionOpen {
 			motionText += " " + line
 			motionLines++
+			// A line wrap can split "The motion" from "carried 3 to 0", so
+			// the result check also runs on the accumulated text.
+			if reBareResult.MatchString(motionText) {
+				forVotes, againstVotes := -1, -1
+				if v := reInlineVotes.FindStringSubmatch(motionText); v != nil {
+					forVotes, _ = strconv.Atoi(v[1])
+					againstVotes, _ = strconv.Atoi(v[2])
+				}
+				closeMotion("", forVotes, againstVotes, line)
+				continue
+			}
 			if motionLines > 25 {
 				// runaway accumulation without a result line: drop it
 				motionText, motionOpen, motionLines = "", false, 0
