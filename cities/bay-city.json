@@ -1,0 +1,43 @@
+{
+  "name": "Bay City",
+  "slug": "bay-city",
+  "timezone": "America/Chicago",
+  "db_path": "",
+  "source": {
+    "kind": "municode",
+    "cid": "BAYCITYTX",
+    "ppid": "541a76d0-938c-41e1-add7-1009497fb8ae"
+  },
+  "swagit": "baycitytx.new.swagit.com",
+  "boards": [
+    "City Council",
+    "BCCDC",
+    "Other Boards \u0026 Committees",
+    "Historic Commission",
+    "Main Street",
+    "Planning Commission",
+    "TIRZ Board 1",
+    "TIRZ Board 2",
+    "TIRZ Board 3",
+    "Tourism Board"
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

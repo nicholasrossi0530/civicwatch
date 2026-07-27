@@ -1,0 +1,31 @@
+{
+  "name": "Prosper",
+  "slug": "prosper",
+  "timezone": "America/Chicago",
+  "db_path": "",
+  "source": {
+    "kind": "municode",
+    "cid": "PROSPERTX",
+    "ppid": "fd76d5a0-7965-46fa-81c6-d657b33ad501"
+  },
+  "swagit": "prospertx.new.swagit.com",
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

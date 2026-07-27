@@ -1,0 +1,42 @@
+{
+  "name": "Dripping Springs",
+  "slug": "dripping-springs",
+  "timezone": "America/Chicago",
+  "db_path": "",
+  "source": {
+    "kind": "municode",
+    "cid": "DRIPPINGTX",
+    "ppid": "3b7b4a4f-c0eb-467b-ad06-576d10da27a2"
+  },
+  "boards": [
+    "All Meetings",
+    "Drippings Springs Ranch Park Board of Directors",
+    "Emergency Management Commission",
+    "Farmers Market Committee",
+    "Founders Day Commission",
+    "Historic Preservation Commission",
+    "Parks \u0026 Recreation Commission",
+    "Planning \u0026 Zoning Commission",
+    "TIRZ No. 1 \u0026 No. 2 Board",
+    "Utility Commission"
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

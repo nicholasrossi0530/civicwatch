@@ -1,3 +1,5 @@
 /civicwatch
 /data/
 /civicwatch.json
+cities/*.local.json
+dist/

@@ -1,0 +1,20 @@
+{
+  "name": "Manor",
+  "slug": "manor",
+  "timezone": "America/Chicago",
+  "source": {
+    "kind": "municode",
+    "cid": "MANORTX",
+    "ppid": "e12611c2-0cb3-4b57-8637-b359e513146c"
+  },
+  "swagit": "manortx.new.swagit.com",
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "zoning change",
+    "public hearing",
+    "rate increase",
+    "charter amendment"
+  ]
+}
