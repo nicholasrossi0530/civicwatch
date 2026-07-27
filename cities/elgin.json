@@ -1,0 +1,41 @@
+{
+  "name": "Elgin",
+  "slug": "elgin",
+  "timezone": "America/Chicago",
+  "db_path": "data/elgin.db",
+  "source": {
+    "kind": "civicplus",
+    "url": "https://www.elgintx.com"
+  },
+  "boards": [
+    "City Council",
+    "Board of Adjustments",
+    "Building Standards Commission",
+    "Economic Development Corporation",
+    "Historic Review Board",
+    "Library Advisory Board",
+    "Main Street Board",
+    "Parks \u0026 Recreation Advisory Board",
+    "Planning \u0026 Zoning Commission",
+    "Public Safety Advisory Committee"
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

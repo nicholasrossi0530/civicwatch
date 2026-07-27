@@ -18,7 +18,8 @@ import (
 // Onboarding a city is this command plus backfill: no code changes.
 func cmdAddCity(args []string) error {
 	fs := flag.NewFlagSet("add-city", flag.ExitOnError)
-	portalURL := fs.String("url", "", "the city's public PublishPage URL (find it via the city website's Agendas link)")
+	portalURL := fs.String("url", "", "the portal URL: a Municode PublishPage link, or the city site's /AgendaCenter for CivicPlus")
+	kind := fs.String("kind", "municode", "portal vendor: municode or civicplus")
 	name := fs.String("name", "", "city name, e.g. \"Bay City\"")
 	slug := fs.String("slug", "", "short slug, e.g. bay-city (default: name lowercased)")
 	swagit := fs.String("swagit", "", "optional Swagit video host, e.g. citytx.new.swagit.com")
@@ -27,16 +28,29 @@ func cmdAddCity(args []string) error {
 	if *portalURL == "" || *name == "" {
 		return fmt.Errorf("usage: civicwatch add-city -url <PublishPage url> -name <City Name> [-slug s] [-swagit host] [-tz zone]")
 	}
-	u, err := url.Parse(*portalURL)
-	if err != nil {
-		return err
-	}
-	cid, ppid := u.Query().Get("cid"), u.Query().Get("ppid")
-	if cid == "" || ppid == "" {
-		return fmt.Errorf("URL carries no cid/ppid query parameters; expected a meetings.municode.com/PublishPage link")
-	}
 	if *slug == "" {
 		*slug = strings.ToLower(strings.Join(strings.Fields(*name), "-"))
+	}
+	var srcCfg config.Source
+	switch *kind {
+	case "municode":
+		u, err := url.Parse(*portalURL)
+		if err != nil {
+			return err
+		}
+		cid, ppid := u.Query().Get("cid"), u.Query().Get("ppid")
+		if cid == "" || ppid == "" {
+			return fmt.Errorf("URL carries no cid/ppid query parameters; expected a meetings.municode.com/PublishPage link")
+		}
+		srcCfg = config.Source{Kind: "municode", CID: cid, PPID: ppid}
+	case "civicplus":
+		u, err := url.Parse(*portalURL)
+		if err != nil {
+			return err
+		}
+		srcCfg = config.Source{Kind: "civicplus", URL: u.Scheme + "://" + u.Host}
+	default:
+		return fmt.Errorf("unknown -kind %q (municode or civicplus)", *kind)
 	}
 
 	cfg := config.Config{
@@ -44,7 +58,7 @@ func cmdAddCity(args []string) error {
 		Slug:     *slug,
 		Timezone: *tz,
 		DBPath:   "data/" + *slug + ".db",
-		Source:   config.Source{Kind: "municode", CID: cid, PPID: ppid},
+		Source:   srcCfg,
 		Swagit:   *swagit,
 		Keywords: []string{"impact fee", "ordinance", "rezoning", "public hearing", "annexation", "bond", "tax rate"},
 	}
@@ -59,15 +73,23 @@ func cmdAddCity(args []string) error {
 	if err != nil {
 		return fmt.Errorf("portal validation failed (boards): %w", err)
 	}
-	meetings, _, err := src.Meetings(ctx, source.Board{Ref: ppid}, 1)
-	if err != nil {
-		return fmt.Errorf("portal validation failed (meetings): %w", err)
+	allRef := cfg.Source.PPID
+	if allRef == "" && len(boards) > 0 {
+		allRef = boards[0].Ref
+	}
+	var meetings []source.Meeting
+	for page := 1; page <= 3 && len(meetings) == 0; page++ {
+		var err error
+		meetings, _, err = src.Meetings(ctx, source.Board{Name: boards[0].Name, Ref: allRef}, page)
+		if err != nil {
+			return fmt.Errorf("portal validation failed (meetings): %w", err)
+		}
 	}
 	if len(meetings) == 0 {
-		return fmt.Errorf("portal returned zero meetings; check the URL is the all-meetings PublishPage")
+		return fmt.Errorf("portal returned zero meetings on the first pages; check the URL")
 	}
 	for _, b := range boards {
-		if b.Ref != ppid {
+		if b.Ref != cfg.Source.PPID {
 			cfg.Boards = append(cfg.Boards, b.Name)
 		}
 	}

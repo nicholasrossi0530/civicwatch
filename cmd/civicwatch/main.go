@@ -16,6 +16,7 @@ import (
 	"github.com/nicholasrossi0530/civicwatch/internal/extract"
 	"github.com/nicholasrossi0530/civicwatch/internal/pdftext"
 	"github.com/nicholasrossi0530/civicwatch/internal/source"
+	"github.com/nicholasrossi0530/civicwatch/internal/source/civicplus"
 	"github.com/nicholasrossi0530/civicwatch/internal/source/municode"
 	"github.com/nicholasrossi0530/civicwatch/internal/store"
 )
@@ -126,6 +127,8 @@ func newSource(cfg *config.Config) (source.Source, error) {
 	switch cfg.Source.Kind {
 	case "municode":
 		return municode.New(cfg.Source.CID, cfg.Source.PPID, cfg.Timezone), nil
+	case "civicplus":
+		return civicplus.New(cfg.Source.URL, cfg.Timezone), nil
 	default:
 		return nil, fmt.Errorf("unknown source kind %q", cfg.Source.Kind)
 	}
@@ -177,13 +180,28 @@ func cmdWatch(args []string) error {
 	defer a.st.Close()
 	ctx := context.Background()
 
-	board := source.Board{Ref: a.cfg.Source.PPID}
-	meetings, _, err := a.src.Meetings(ctx, board, 1)
-	if err != nil {
-		return fmt.Errorf("fetch meeting list: %w", err)
+	// Municode has an all-meetings view; other vendors poll each board's
+	// newest page.
+	var polls []source.Board
+	if a.cfg.Source.PPID != "" {
+		polls = []source.Board{{Ref: a.cfg.Source.PPID}}
+	} else {
+		boards, err := a.src.Boards(ctx)
+		if err != nil {
+			return fmt.Errorf("list boards: %w", err)
+		}
+		polls = boards
+	}
+	var meetings []source.Meeting
+	for _, board := range polls {
+		page, _, err := a.src.Meetings(ctx, board, 1)
+		if err != nil {
+			return fmt.Errorf("fetch meeting list (%s): %w", board.Name, err)
+		}
+		meetings = append(meetings, page...)
 	}
 	now := time.Now()
-	fmt.Printf("listing page 1: %d meetings\n", len(meetings))
+	fmt.Printf("polled %d board list(s): %d meetings\n", len(polls), len(meetings))
 
 	for i := range meetings {
 		m := &meetings[i]

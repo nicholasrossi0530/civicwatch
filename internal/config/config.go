@@ -13,9 +13,10 @@ import (
 )
 
 type Source struct {
-	Kind string `json:"kind"` // "municode" is the only implementation in-tree
-	CID  string `json:"cid"`
-	PPID string `json:"ppid"` // the all-meetings publish page id
+	Kind string `json:"kind"`           // "municode" or "civicplus"
+	CID  string `json:"cid,omitempty"`  // municode client id
+	PPID string `json:"ppid,omitempty"` // municode all-meetings publish page id
+	URL  string `json:"url,omitempty"`  // civicplus site base URL
 }
 
 type Ntfy struct {

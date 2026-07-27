@@ -1,0 +1,45 @@
+{
+  "name": "Forney",
+  "slug": "forney",
+  "timezone": "America/Chicago",
+  "db_path": "data/forney.db",
+  "source": {
+    "kind": "civicplus",
+    "url": "https://www.forneytx.gov"
+  },
+  "boards": [
+    "City Council",
+    "Public Meetings and Meetings of Interest",
+    "Animal Adoption Center / Shelter Advisory Committee",
+    "Board of Adjustment",
+    "Bond Committee",
+    "Building Standards Commission",
+    "Capital Improvements Advisory Committee",
+    "Civil Service Commission",
+    "Economic Development Corporation",
+    "Forney Charter Commission",
+    "Historic Overlay District Architectural Review Board",
+    "Parks \u0026 Recreation Board",
+    "Planning \u0026 Zoning Commission",
+    "Texas Increment Reinvestment Zone No. One (TIF / TIRZ) Board"
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}
