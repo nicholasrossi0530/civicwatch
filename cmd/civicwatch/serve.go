@@ -1,6 +1,7 @@
 package main
 
 import (
+	"encoding/json"
 	"flag"
 	"fmt"
 	"html/template"
@@ -65,7 +66,21 @@ func cmdServe(args []string) error {
 		tmpl.Execute(rw, data)
 	})
 
-	fmt.Printf("civicwatch search UI on http://%s\n", *addr)
+	http.HandleFunc("/map.geojson", func(rw http.ResponseWriter, r *http.Request) {
+		fc, err := a.buildGeoJSON()
+		if err != nil {
+			http.Error(rw, err.Error(), 500)
+			return
+		}
+		rw.Header().Set("Content-Type", "application/geo+json")
+		json.NewEncoder(rw).Encode(fc)
+	})
+	http.HandleFunc("/map", func(rw http.ResponseWriter, r *http.Request) {
+		rw.Header().Set("Content-Type", "text/html; charset=utf-8")
+		fmt.Fprintf(rw, mapTemplate, template.HTMLEscapeString(a.cfg.Name))
+	})
+
+	fmt.Printf("civicwatch search UI on http://%s (map at /map)\n", *addr)
 	return http.ListenAndServe(*addr, nil)
 }
 
@@ -143,5 +158,42 @@ const pageTemplate = `<!doctype html>
  </div>
  {{end}}
 {{end}}
+</body>
+</html>`
+
+// mapTemplate renders every geocoded address on a Leaflet map fed by
+// /map.geojson. Leaflet loads from its CDN, so the map page needs internet;
+// the data never leaves the machine.
+const mapTemplate = `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CivicWatch map, %s</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>html, body, #map { height: 100%%; margin: 0; }</style>
+</head>
+<body>
+<div id="map"></div>
+<script>
+const map = L.map('map');
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  { attribution: '&copy; OpenStreetMap contributors' }).addTo(map);
+fetch('/map.geojson').then(r => r.json()).then(fc => {
+  const layer = L.geoJSON(fc, {
+    pointToLayer: (f, latlng) => L.circleMarker(latlng, {
+      radius: Math.min(4 + f.properties.mentions, 14),
+      fillOpacity: 0.6, weight: 1
+    }),
+    onEachFeature: (f, l) => l.bindPopup(
+      '<b>' + f.properties.address + '</b><br>' +
+      f.properties.mentions + ' meeting(s), last ' + f.properties.last +
+      '<br><small>' + (f.properties.sample || '') + '</small>')
+  }).addTo(map);
+  if (fc.features.length) map.fitBounds(layer.getBounds().pad(0.1));
+  else map.setView([31, -97.5], 6);
+});
+</script>
 </body>
 </html>`

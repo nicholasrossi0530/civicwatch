@@ -112,3 +112,10 @@ func TestThreadKey(t *testing.T) {
 		t.Fatal("distinct items must not collide")
 	}
 }
+
+func TestParcel(t *testing.T) {
+	got := find(t, "being TCAD parcel 236976, also known as 14305 E US 290 HWY", "parcel")
+	if len(got) != 1 || got[0].Norm != "236976" {
+		t.Fatalf("got %+v", got)
+	}
+}

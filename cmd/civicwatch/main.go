@@ -44,6 +44,12 @@ func main() {
 		err = cmdSearch(args)
 	case "serve":
 		err = cmdServe(args)
+	case "geocode":
+		err = cmdGeocode(args)
+	case "near":
+		err = cmdNear(args)
+	case "geojson":
+		err = cmdGeoJSON(args)
 	case "add-city":
 		err = cmdAddCity(args)
 	case "coverage":
@@ -72,6 +78,9 @@ commands:
   threads      rebuild recurring-item threads (reports/recurring-threads.md)
   search       full-text search stored agendas and minutes
   serve        run the local search UI (http://127.0.0.1:8787)
+  geocode      resolve extracted addresses to coordinates (Census geocoder, cached)
+  near         what is happening near an address or subdivision (-radius 0.5mi)
+  geojson      export geocoded activity as GeoJSON for any map tool
   add-city     scaffold and validate a new city config from its portal URL
   coverage     write the per-city coverage report
   notify-test  send a test notification to the configured channel

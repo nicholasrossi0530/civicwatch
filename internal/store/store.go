@@ -85,6 +85,18 @@ CREATE TABLE IF NOT EXISTS decisions (
 	UNIQUE(meeting_id, agenda_ref, disposition)
 );
 CREATE INDEX IF NOT EXISTS decisions_thread_key ON decisions(thread_key);
+CREATE TABLE IF NOT EXISTS geo (
+	id          INTEGER PRIMARY KEY,
+	norm        TEXT NOT NULL UNIQUE,
+	query       TEXT NOT NULL,
+	status      TEXT NOT NULL,
+	matched     TEXT NOT NULL DEFAULT '',
+	lat         REAL NOT NULL DEFAULT 0,
+	lon         REAL NOT NULL DEFAULT 0,
+	exact       INTEGER NOT NULL DEFAULT 0,
+	resolved_at TEXT NOT NULL
+);
+CREATE VIRTUAL TABLE IF NOT EXISTS geo_rtree USING rtree(id, min_lat, max_lat, min_lon, max_lon);
 CREATE TABLE IF NOT EXISTS agenda_posted_blob (
 	meeting_id    TEXT PRIMARY KEY,
 	last_modified TEXT NOT NULL
@@ -532,6 +544,112 @@ func (s *Store) ReplaceThreads(threads []ThreadRow) error {
 		}
 	}
 	return tx.Commit()
+}
+
+// PendingAddress is an extracted address norm not yet geocoded.
+type PendingAddress struct {
+	Norm  string
+	Value string
+}
+
+// GeoPending returns address norms with no geocoding attempt yet. The cache
+// is by norm, so an address is never re-geocoded.
+func (s *Store) GeoPending() ([]PendingAddress, error) {
+	rows, err := s.DB.Query(`SELECT e.norm, max(e.value) FROM entities e
+		LEFT JOIN geo g ON g.norm = e.norm
+		WHERE e.kind = 'address' AND g.norm IS NULL GROUP BY e.norm`)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []PendingAddress
+	for rows.Next() {
+		var p PendingAddress
+		if err := rows.Scan(&p.Norm, &p.Value); err != nil {
+			return nil, err
+		}
+		out = append(out, p)
+	}
+	return out, rows.Err()
+}
+
+// GeoRow is one stored geocoding outcome.
+type GeoRow struct {
+	Norm    string
+	Query   string
+	Status  string
+	Matched string
+	Lat     float64
+	Lon     float64
+	Exact   bool
+}
+
+// SaveGeo stores geocoding outcomes and indexes matches in the R*Tree.
+func (s *Store) SaveGeo(rowsIn []GeoRow) error {
+	tx, err := s.DB.Begin()
+	if err != nil {
+		return err
+	}
+	defer tx.Rollback()
+	for _, g := range rowsIn {
+		res, err := tx.Exec(`INSERT OR REPLACE INTO geo (norm, query, status, matched, lat, lon, exact, resolved_at)
+			VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+			g.Norm, g.Query, g.Status, g.Matched, g.Lat, g.Lon, g.Exact, time.Now().Format(time.RFC3339))
+		if err != nil {
+			return err
+		}
+		if g.Status == "match" {
+			id, err := res.LastInsertId()
+			if err != nil {
+				return err
+			}
+			if _, err := tx.Exec(`INSERT OR REPLACE INTO geo_rtree (id, min_lat, max_lat, min_lon, max_lon)
+				VALUES (?, ?, ?, ?, ?)`, id, g.Lat, g.Lat, g.Lon, g.Lon); err != nil {
+				return err
+			}
+		}
+	}
+	return tx.Commit()
+}
+
+// GeoCandidates returns matched addresses inside a bounding box (the R*Tree
+// prefilter); the caller refines with haversine.
+func (s *Store) GeoCandidates(minLat, maxLat, minLon, maxLon float64) ([]GeoRow, error) {
+	rows, err := s.DB.Query(`SELECT g.norm, g.query, g.status, g.matched, g.lat, g.lon, g.exact
+		FROM geo_rtree r JOIN geo g ON g.id = r.id
+		WHERE r.min_lat >= ? AND r.max_lat <= ? AND r.min_lon >= ? AND r.max_lon <= ?`,
+		minLat, maxLat, minLon, maxLon)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []GeoRow
+	for rows.Next() {
+		var g GeoRow
+		if err := rows.Scan(&g.Norm, &g.Query, &g.Status, &g.Matched, &g.Lat, &g.Lon, &g.Exact); err != nil {
+			return nil, err
+		}
+		out = append(out, g)
+	}
+	return out, rows.Err()
+}
+
+// GeoMatchedAll returns every matched address, for the GeoJSON export.
+func (s *Store) GeoMatchedAll() ([]GeoRow, error) {
+	rows, err := s.DB.Query(`SELECT norm, query, status, matched, lat, lon, exact FROM geo WHERE status = 'match'`)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+	var out []GeoRow
+	for rows.Next() {
+		var g GeoRow
+		if err := rows.Scan(&g.Norm, &g.Query, &g.Status, &g.Matched, &g.Lat, &g.Lon, &g.Exact); err != nil {
+			return nil, err
+		}
+		out = append(out, g)
+	}
+	return out, rows.Err()
 }
 
 // AlertedKeywords returns the lowercased keywords already alerted on for a

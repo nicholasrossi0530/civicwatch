@@ -41,6 +41,10 @@ var (
 	// Travis County district court cause numbers.
 	reCase = regexp.MustCompile(`\bD-1-GN-\d{2}-\d{6}\b`)
 
+	// County appraisal district parcel ids: "TCAD parcel 236976". Extracted
+	// for the record; geocoding them needs county GIS and is not attempted.
+	reParcel = regexp.MustCompile(`(?i)\b[A-Z]{2,5}AD\s+parcel\s+(\d{4,9})\b`)
+
 	// "Ordinance No. 716", "Resolution No. 2023-14"
 	reOrdinance = regexp.MustCompile(`\b(Ordinance|Resolution)\s+No\.\s*([\w][\w.-]*\d)`)
 
@@ -126,6 +130,10 @@ func (e *Extractor) Text(text string) []Entity {
 
 	for _, m := range reCase.FindAllString(text, -1) {
 		out = append(out, Entity{Kind: "case", Value: m, Norm: m})
+	}
+
+	for _, m := range reParcel.FindAllStringSubmatch(text, -1) {
+		out = append(out, Entity{Kind: "parcel", Value: m[0], Norm: m[1]})
 	}
 
 	for _, m := range reOrdinance.FindAllStringSubmatch(text, -1) {
