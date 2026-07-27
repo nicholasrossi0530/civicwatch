@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"flag"
 	"fmt"
+	"net/http"
 	"net/url"
 	"os"
 	"strings"
@@ -19,7 +20,7 @@ import (
 func cmdAddCity(args []string) error {
 	fs := flag.NewFlagSet("add-city", flag.ExitOnError)
 	portalURL := fs.String("url", "", "the portal URL: a Municode PublishPage link, or the city site's /AgendaCenter for CivicPlus")
-	kind := fs.String("kind", "municode", "portal vendor: municode or civicplus")
+	kind := fs.String("kind", "municode", "portal vendor: municode, civicplus, or legistar (auto-detected from a legistar.com URL)")
 	name := fs.String("name", "", "city name, e.g. \"Bay City\"")
 	slug := fs.String("slug", "", "short slug, e.g. bay-city (default: name lowercased)")
 	swagit := fs.String("swagit", "", "optional Swagit video host, e.g. citytx.new.swagit.com")
@@ -31,26 +32,37 @@ func cmdAddCity(args []string) error {
 	if *slug == "" {
 		*slug = strings.ToLower(strings.Join(strings.Fields(*name), "-"))
 	}
+	u, err := url.Parse(*portalURL)
+	if err != nil {
+		return err
+	}
+	if strings.HasSuffix(u.Hostname(), ".legistar.com") {
+		*kind = "legistar"
+	}
 	var srcCfg config.Source
 	switch *kind {
 	case "municode":
-		u, err := url.Parse(*portalURL)
-		if err != nil {
-			return err
-		}
 		cid, ppid := u.Query().Get("cid"), u.Query().Get("ppid")
 		if cid == "" || ppid == "" {
 			return fmt.Errorf("URL carries no cid/ppid query parameters; expected a meetings.municode.com/PublishPage link")
 		}
 		srcCfg = config.Source{Kind: "municode", CID: cid, PPID: ppid}
-	case "civicplus":
-		u, err := url.Parse(*portalURL)
-		if err != nil {
-			return err
+	case "legistar":
+		client := strings.TrimSuffix(u.Hostname(), ".legistar.com")
+		mode := "html"
+		// Prefer the web API when this jurisdiction's events endpoint works
+		// (some Legistar instances 400 on it server-side).
+		if probe, perr := http.Get("https://webapi.legistar.com/v1/" + client + "/events?$top=1"); perr == nil {
+			if probe.StatusCode == http.StatusOK {
+				mode = "api"
+			}
+			probe.Body.Close()
 		}
+		srcCfg = config.Source{Kind: "legistar", CID: client, Mode: mode}
+	case "civicplus":
 		srcCfg = config.Source{Kind: "civicplus", URL: u.Scheme + "://" + u.Host}
 	default:
-		return fmt.Errorf("unknown -kind %q (municode or civicplus)", *kind)
+		return fmt.Errorf("unknown -kind %q (municode, civicplus, or legistar)", *kind)
 	}
 
 	cfg := config.Config{

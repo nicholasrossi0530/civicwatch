@@ -1,0 +1,34 @@
+{
+  "name": "Pflugerville",
+  "slug": "pflugerville",
+  "timezone": "America/Chicago",
+  "db_path": "data/pflugerville.db",
+  "source": {
+    "kind": "legistar",
+    "cid": "pflugerville",
+    "mode": "html"
+  },
+  "boards": [
+    ""
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "watch": {},
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

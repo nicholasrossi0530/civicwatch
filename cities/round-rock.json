@@ -1,0 +1,34 @@
+{
+  "name": "Round Rock",
+  "slug": "round-rock",
+  "timezone": "America/Chicago",
+  "db_path": "data/round-rock.db",
+  "source": {
+    "kind": "legistar",
+    "cid": "roundrock",
+    "mode": "api"
+  },
+  "boards": [
+    ""
+  ],
+  "keywords": [
+    "impact fee",
+    "ordinance",
+    "rezoning",
+    "public hearing",
+    "annexation",
+    "bond",
+    "tax rate"
+  ],
+  "watch": {},
+  "ntfy": {
+    "server": "",
+    "topic": ""
+  },
+  "smtp": {
+    "host": "",
+    "port": 0,
+    "from": "",
+    "to": ""
+  }
+}

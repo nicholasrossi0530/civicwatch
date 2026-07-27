@@ -13,10 +13,11 @@ import (
 )
 
 type Source struct {
-	Kind string `json:"kind"`           // "municode" or "civicplus"
-	CID  string `json:"cid,omitempty"`  // municode client id
+	Kind string `json:"kind"`           // municode, civicplus, or legistar
+	CID  string `json:"cid,omitempty"`  // municode client id; legistar client
 	PPID string `json:"ppid,omitempty"` // municode all-meetings publish page id
 	URL  string `json:"url,omitempty"`  // civicplus site base URL
+	Mode string `json:"mode,omitempty"` // legistar: "api" or "html"
 }
 
 type Ntfy struct {

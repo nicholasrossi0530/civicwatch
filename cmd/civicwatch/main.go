@@ -17,6 +17,7 @@ import (
 	"github.com/nicholasrossi0530/civicwatch/internal/pdftext"
 	"github.com/nicholasrossi0530/civicwatch/internal/source"
 	"github.com/nicholasrossi0530/civicwatch/internal/source/civicplus"
+	"github.com/nicholasrossi0530/civicwatch/internal/source/legistar"
 	"github.com/nicholasrossi0530/civicwatch/internal/source/municode"
 	"github.com/nicholasrossi0530/civicwatch/internal/store"
 )
@@ -134,6 +135,8 @@ func newSource(cfg *config.Config) (source.Source, error) {
 		return municode.New(cfg.Source.CID, cfg.Source.PPID, cfg.Timezone), nil
 	case "civicplus":
 		return civicplus.New(cfg.Source.URL, cfg.Timezone), nil
+	case "legistar":
+		return legistar.New(cfg.Source.CID, cfg.Source.Mode, cfg.Timezone), nil
 	default:
 		return nil, fmt.Errorf("unknown source kind %q", cfg.Source.Kind)
 	}
