@@ -81,3 +81,19 @@ The 10-query smoke battery (run per city, spot-check against the live portal):
 ## Go / no-go
 
 Publish when sections 1 through 6 are green and at least three cities clear the section 1 bar. Publishing earlier is defensible only if the README frames it honestly as "Manor reference implementation, multi-city generalization in progress." My recommendation is to hold for the three-city bar, because CivicWatch's real distinction is that it works on a real town, and that lands hardest when someone can run it on theirs.
+
+---
+
+## Round 1 results (2026-07-27, independently assessed)
+
+Four cities now run (Manor reference + Dripping Springs, Prosper, Bay City). Verified against the repo and DBs.
+
+**Green:** config-only onboarding, six-method source interface (Municode adapter), per-city DBs, Linux binaries (amd64 + arm64), gitignore hygiene, geospatial layer with failure tracking (1,711 matched addresses; `near` and `/map` verified), five golden-fixture motion dialects, no Manor regression. Sections 1 through 6 substantially met.
+
+**Two things to close before promoting past a soft launch:**
+
+1. **Decision-extraction recall varies by city and can silently under-report.** Dripping Springs shows ~110 decisions despite 415 minutes containing "carried"/"motion" (about 10x low); Prosper dropped 817 decisions to ambiguous dates. Add a per-city decision-recall metric to the coverage report (decisions vs minutes containing a vote verb) so under-extraction is visible, and decide per city whether it is a fix or a disclosed limit. A national tool that under-reports "what passed" in some cities is a credibility risk.
+
+2. **Adapter coverage is the real ceiling on "any city."** The intended test cities (Pflugerville, Elgin, Georgetown) were all CivicPlus, not Municode. Municode is one of several major vendors (also CivicPlus/AgendaCenter, Granicus, Legistar). A second adapter (CivicPlus first, given how common it is) does more for the "any city" promise than any other single item and should precede or accompany a broad release.
+
+Recommendation: ship-ready for a soft OSS launch as a Municode reference implementation; add the decision-recall metric and one more portal adapter before promoting it as "point it at any city."
