@@ -10,8 +10,49 @@ watches the portal for you. It makes the whole meeting archive full-text
 searchable, and it sends you an alert when something you care about lands on
 an upcoming agenda, with enough lead time to actually show up.
 
-Built first for Manor, TX, with one resident (Nick) as the first user. v0.1
-is personal software: it runs locally, no accounts, no hosting.
+Built first for Manor, TX, with one resident as the first user, and
+generalized to any city on the Municode Meetings portal
+(meetings.municode.com): onboarding a new city is one command and a config
+file, no code. It runs locally, no accounts, no hosting.
+
+## Quickstart (reference city: Manor, TX)
+
+```
+git clone https://github.com/nicholasrossi0530/civicwatch && cd civicwatch
+go build -o civicwatch ./cmd/civicwatch   # Go 1.22+; pdftotext (poppler) recommended
+./civicwatch backfill -city manor          # ingest the whole archive (an hour or so)
+./civicwatch extract -city manor           # entities, decisions, money tags
+./civicwatch threads -city manor           # recurrence threads with outcomes
+./civicwatch geocode -city manor           # addresses to coordinates (Census, free)
+./civicwatch serve -city manor             # search at :8787, map at :8787/map
+```
+
+Linux builds cross-compile cleanly (pure Go, static):
+
+```
+CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o civicwatch ./cmd/civicwatch
+```
+
+## Add your city
+
+Your city qualifies if its agendas live on meetings.municode.com. Find the
+link on your city's website (usually "Agendas & Minutes"), which looks like
+`https://meetings.municode.com/PublishPage/index?cid=YOURCITY&ppid=...`.
+Then:
+
+```
+./civicwatch add-city -url "<that link>" -name "Your City" [-tz America/Chicago]
+./civicwatch backfill -city your-city
+./civicwatch extract -city your-city && ./civicwatch threads -city your-city
+./civicwatch coverage -city your-city
+```
+
+`add-city` validates against the live portal before writing
+`cities/<slug>.json`. Personal values (ntfy topic, home address) go in
+`cities/<slug>.local.json`, which is gitignored. Each city gets its own
+database under `data/` and reports under `reports/<slug>/`. Cities on other
+vendors (Legistar, Granicus, CivicClerk, PrimeGov) need a source adapter
+first; see CONTRIBUTING.md.
 
 ## Does the alert arrive in time to act?
 
@@ -47,10 +88,13 @@ What is verified and what is not, stated up front:
   ZodiacCorpus pipeline transfers directly).
 - **Alert matching is plain keyword substring matching** against agenda item
   text and, for upcoming meetings, full packet text, so a keyword buried in
-  a staff report triggers even when the agenda line says nothing. No
-  geographic awareness yet: "a development near my street" only alerts if
-  your configured street name literally appears. TODO(v0.2): geographic
-  alerting is the highest-value feature and the hard one.
+  a staff report triggers even when the agenda line says nothing. The
+  spatial layer answers "what is near me" on demand (`near`, `/map`);
+  alerts do not use it yet.
+- **Geocoding is precision-honest:** the Census geocoder matches roughly a
+  third of extracted address strings; the rest are out-of-town letterhead
+  addresses, OCR noise, or partial street references, all cached and
+  counted rather than dropped.
 - **Vote outcomes cover 246 of 446 meetings.** Dispositions and votes are
   parsed from minutes reproduced inside later packets, so a meeting whose
   minutes never appeared in a packet has no outcome records. Absence of a
@@ -68,20 +112,23 @@ What is verified and what is not, stated up front:
 ## How it works
 
 ```
-civicwatch watch        one poll pass: ingest new agendas, alert on keyword matches
-civicwatch backfill     load every listed meeting: rows, agenda text, minutes text
-civicwatch search <q>   full-text search (FTS5) over agendas and minutes
-civicwatch serve        local search UI at http://127.0.0.1:8787
-civicwatch digest       write reports/manor-archive-digest.md
-civicwatch leadtime     write reports/agenda-leadtime.md
-civicwatch extract      rebuild entities and decisions (reports/entities.md, reports/money.md)
-civicwatch threads      rebuild recurring-item threads with outcomes (reports/recurring-threads.md)
-civicwatch notify-test  send a test notification
+civicwatch watch        one poll pass: ingest new agendas and packets, alert on matches
+civicwatch backfill     load every listed meeting: rows, agendas, minutes, packets
+civicwatch search <q>   full-text search (FTS5) over agendas, minutes, packets
+civicwatch serve        local search UI at :8787, map at :8787/map
+civicwatch digest       archive digest report
+civicwatch leadtime     agenda-posting lead time report
+civicwatch extract      rebuild entities, money tags, and decisions
+civicwatch threads      rebuild recurring-item threads with outcomes
+civicwatch geocode      resolve addresses to coordinates (cached)
+civicwatch near         what is happening near an address or subdivision
+civicwatch geojson      export the geocoded record for any map tool
+civicwatch add-city     onboard a new city from its portal URL
+civicwatch coverage     per-city honest-coverage report
 ```
 
-Single Go binary. Storage is one SQLite file with FTS5. Copy
-`civicwatch.example.json` to `civicwatch.json`, set your ntfy topic and
-keywords, then run `backfill` once and schedule `watch`.
+Every command takes `-city <slug>`. Single Go binary, one SQLite file per
+city with FTS5 and an R*Tree spatial index. Schedule `watch` for alerts.
 
 Alerts go to [ntfy](https://ntfy.sh): subscribe to your configured topic in
 the ntfy app and alerts push to your phone with the meeting date, days
@@ -89,19 +136,31 @@ remaining, matched keywords, and a link to the agenda. Email (SMTP) is a
 stub pending credentials. The scheduler is launchd running `watch` every 30
 minutes; see `deploy/` for the plist and Mac mini instructions.
 
-Ingestion is a source adapter (`internal/source`): Manor's vendor is
-Municode Meetings (`meetings.municode.com`), whose public pages are fully
-server rendered, so ingestion is plain HTTP GETs plus HTML parsing with no
-auth. Other vendors (Legistar, Granicus, CivicClerk, PrimeGov) would be new
-adapters behind the same interface. TODO(v0.2+): more cities, only after
-Manor proves useful.
+Ingestion is a source adapter (`internal/source`): Municode Meetings
+(`meetings.municode.com`) is the reference implementation, whose public
+pages are fully server rendered, so ingestion is plain HTTP GETs plus HTML
+parsing with no auth. The adapter already handles the portal variants seen
+in the wild (agenda HTML, PDF-only agendas, packet-reproduced minutes,
+standalone OCR minutes, four motion dialects). Other vendors (Legistar,
+Granicus, CivicClerk, PrimeGov) are new adapters behind the same interface;
+see CONTRIBUTING.md.
 
-## Out of scope for v0.1
+## Out of scope, still
 
-- Geographic alerting (map agenda text to real locations near you)
-- OCR of packet attachments and scanned staff reports
-- Other cities and other portal vendors (the adapter seam exists, unused)
+- Geo-aware alerting (the near layer exists; alert rules on it do not yet)
+- OCR of scanned pages inside packets
+- Parcel-id geocoding (needs county GIS; parcels are extracted and counted)
 - Public hosting, accounts, anything multi-user
+
+## Responsible use
+
+All data is public record, fetched politely: throttled requests, aggressive
+caching (documents and geocoding are never fetched twice), an identifying
+User-Agent, and no workarounds for hosts that refuse scripted requests
+(Swagit returns 403; CivicWatch keeps the link and moves on). The tool
+surfaces the record; it does not interpret it, and it offers no advice.
+Extraction favors precision over recall, so gaps exist, and the absence of
+a row is never evidence that nothing happened.
 
 ## License
 

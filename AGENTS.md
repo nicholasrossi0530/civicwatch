@@ -1,10 +1,12 @@
 # CivicWatch agent guide
 
-This file is for an AI agent (or a human with sqlite3) analyzing Manor's
-meeting record. The database at `data/civicwatch.db` holds six years of
-agendas, packets, and derived structure. Everything here is public record
-scraped from Manor's Municode portal; keep meeting dates on claims so they
-stay traceable.
+This file is for an AI agent (or a human with sqlite3) analyzing a city's
+meeting record. CivicWatch is multi-city: every command takes `-city
+<slug>` (configs in `cities/`), each city has its own database under
+`data/` (Manor's lives at `data/civicwatch.db` for historical reasons; new
+cities get `data/<slug>.db`), and reports land in `reports/<slug>/`.
+Everything here is public record scraped from each city's Municode portal;
+keep meeting dates on claims so they stay traceable.
 
 Vault context lives outside this repo: `Projects/Manor/Manor Context.md` is
 the standing record of findings about the city, `Projects/CivicWatch/` is
@@ -13,9 +15,11 @@ the tool's own context. Add durable findings there, not here.
 ## Refresh sequence
 
 ```
-./civicwatch backfill   # new meetings, agendas, minutes, packets
-./civicwatch extract    # rebuild entities from current text
-./civicwatch threads    # rebuild recurrence threads
+./civicwatch backfill -city <slug>   # new meetings, agendas, minutes, packets
+./civicwatch extract -city <slug>    # entities, money tags, decisions
+./civicwatch threads -city <slug>    # recurrence threads with outcomes
+./civicwatch geocode -city <slug>    # new addresses to coordinates (cached)
+./civicwatch coverage -city <slug>   # the honest-coverage report
 ```
 
 `watch` runs on a schedule and only handles alerting; the three commands
@@ -72,6 +76,12 @@ threads report can join outcomes.
 - `alerts(meeting_id, keyword, channel, sent_at)`. Alert dedupe log.
 - `agenda_posted_blob(meeting_id, last_modified)`. Cached HEAD timestamps
   for lead-time measurement.
+- `geo(norm, query, status, matched, lat, lon, exact, resolved_at)` plus
+  the `geo_rtree` spatial index. One row per attempted address norm;
+  `status` is match, no_match, or tie, so failures are visible. Roughly a
+  third of extracted addresses match, which is honest: the rest are
+  letterhead addresses from other cities, OCR noise, or partial street
+  references. Parcels (kind `parcel`) are extracted but never geocoded.
 
 ## Query recipes
 
@@ -147,6 +157,19 @@ SELECT e.value, substr(m.start,1,10), m.title FROM entities e
 JOIN meetings m ON m.id = e.meeting_id
 WHERE e.kind='money' AND e.context_tag='bond/CO' AND e.amount >= 1000000
 GROUP BY e.norm ORDER BY e.amount DESC LIMIT 20;
+```
+
+Geography: `./civicwatch near -city <slug> -radius 0.5mi "<address or
+subdivision>"` returns nearby meetings, item snippets, and recorded
+dispositions newest first. SQL equivalent:
+
+```sql
+SELECT g.matched, substr(m.start,1,10), m.title FROM geo g
+JOIN entities e ON e.norm = g.norm AND e.kind='address'
+JOIN meetings m ON m.id = e.meeting_id
+WHERE g.status='match'
+  AND g.lat BETWEEN 30.33 AND 30.35 AND g.lon BETWEEN -97.57 AND -97.54
+ORDER BY m.start DESC;
 ```
 
 ## Investigation patterns that have worked
