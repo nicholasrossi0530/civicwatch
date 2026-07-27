@@ -109,3 +109,7 @@ Six cities across two vendors. All section 1 through 6 boxes green; section 7 (p
 ## Round 3 note (2026-07-27): reconcile reported numbers to the artifact
 
 Round 3 closed the Dripping Springs recall gap (110 -> 1,103 decisions, ~97% meeting-level coverage) and added a real CivicPlus adapter (Elgin, Forney), so the two Round 1 flags are addressed. One pre-publish item: the handoff's headline counts overstated the committed DBs (claimed fleet decisions 7,172 vs actual 5,274; claimed DS 1,927 vs actual 1,103). Add a `stats` command that derives every published metric from the committed DB, and source all README/release numbers from it, so nothing in the public repo can drift from what a user downloads.
+
+## Round 4 results (2026-07-27)
+
+Numbers from STATS.md, which `civicwatch stats -fleet` derives from the committed databases; prose-carried totals are now a contributing violation. Eight cities, three vendors (Municode, CivicPlus, Legistar), 6,380 meetings, 5,797 decisions. Round Rock and Pflugerville cleared the section 1 bar (9 of 10 battery each, with their gaps disclosed: Round Rock has no denials to surface, Pflugerville's posting lead time is unmeasurable from available signals). Known recall floor: Pflugerville 39%, a new motion dialect family, measured and disclosed rather than fixed this round.
