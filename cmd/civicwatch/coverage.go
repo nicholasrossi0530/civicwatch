@@ -82,6 +82,42 @@ func cmdCoverage(args []string) error {
 	}
 	w("\n")
 
+	// Decision recall: how much of the vote-bearing record the extractor
+	// actually captured. The denominator is meetings whose minutes or
+	// packet text contains a vote verb; under-extraction shows here instead
+	// of hiding.
+	w("## Decision recall\n\n")
+	var voteMinutes, votePackets, voteEither, decidedMeetings int
+	db.QueryRow(`SELECT count(DISTINCT meeting_id) FROM minutes_fts
+		WHERE text LIKE '%motion%' AND (text LIKE '%carried%' OR text LIKE '%failed%'
+			OR text LIKE '%approved%' OR text LIKE '%aye%' OR text LIKE '%nay%')`).Scan(&voteMinutes)
+	db.QueryRow(`SELECT count(DISTINCT meeting_id) FROM packets_fts
+		WHERE text LIKE '%motion%' AND (text LIKE '%carried%' OR text LIKE '%failed%'
+			OR text LIKE '%aye%' OR text LIKE '%nay%')`).Scan(&votePackets)
+	db.QueryRow(`SELECT count(DISTINCT meeting_id) FROM decisions`).Scan(&decidedMeetings)
+	var decidedWithVoteMinutes, pastMeetings int
+	db.QueryRow(`SELECT count(DISTINCT d.meeting_id) FROM decisions d
+		WHERE d.meeting_id IN (SELECT meeting_id FROM minutes_fts
+			WHERE text LIKE '%motion%' AND (text LIKE '%carried%' OR text LIKE '%failed%'
+				OR text LIKE '%approved%' OR text LIKE '%aye%' OR text LIKE '%nay%'))`).Scan(&decidedWithVoteMinutes)
+	db.QueryRow(`SELECT count(*) FROM meetings WHERE start < datetime('now')`).Scan(&pastMeetings)
+	_ = voteEither
+	w("- Minutes docs bearing vote verbs: %d; packets bearing vote verbs: %d\n", voteMinutes, votePackets)
+	w("- Meetings with extracted decisions: %d of %d past meetings (%.0f%%)\n",
+		decidedMeetings, pastMeetings, 100*float64(decidedMeetings)/float64(max(pastMeetings, 1)))
+	if voteMinutes >= 20 {
+		// The city publishes real minutes, so recall is measurable directly:
+		// of the minutes documents that record votes, how many parsed.
+		w("- **Meeting-level decision recall: %.0f%%** (%d of %d vote-verb-bearing minutes docs parsed at least one decision). ",
+			100*float64(decidedWithVoteMinutes)/float64(voteMinutes), decidedWithVoteMinutes, voteMinutes)
+	} else {
+		// Votes only exist as minutes reproduced inside later packets; there
+		// is no per-meeting denominator, so the honest number is coverage.
+		w("- **Recall basis: packet-reproduced minutes** (the city publishes almost no standalone minutes), so the measurable number is outcome coverage: %.0f%% of past meetings have at least one recovered decision. ",
+			100*float64(decidedMeetings)/float64(max(pastMeetings, 1)))
+	}
+	w("Below 100%% means some vote-bearing text parses no decisions: unsupported motion phrasings or unresolvable meeting attribution, dropped for precision. Not evidence nothing passed.\n\n")
+
 	w("## Decisions by disposition\n\n")
 	rows, err := db.Query(`SELECT disposition, count(*) FROM decisions GROUP BY disposition ORDER BY 2 DESC`)
 	if err == nil {

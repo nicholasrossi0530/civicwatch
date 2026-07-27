@@ -317,3 +317,160 @@ func TestDecisionsDrippingSpringsDialect(t *testing.T) {
 		t.Errorf("votes = %d-%d, want 3-0", d.VoteFor, d.VoteAgainst)
 	}
 }
+
+// Verbatim from Dripping Springs P&Z minutes of 2026-03-24: the result
+// sentence carries the verb ("The motion to approve carried unanimously")
+// and the tally wraps to its own line ("6 to 0.").
+const fixtureDSWrappedTally = `
+MINUTES
+      1.    Consider approval of the February 24, 2026 Planning & Zoning Regular Meeting
+            Minutes.
+            A motion was made by Commissioner Strong and seconded by Vice Chair Williamson,
+            to approve the February 24, 2026 minutes. The motion to approve carried unanimously
+            6 to 0.
+`
+
+func TestDecisionsDSWrappedTally(t *testing.T) {
+	seed := time.Date(2026, 3, 24, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureDSWrappedTally, seed, "Planning & Zoning Commission Regular Meeting")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	d := got[0]
+	if d.Disposition != "approved" || d.VoteFor != 6 || d.VoteAgainst != 0 {
+		t.Errorf("got %+v", d)
+	}
+	if d.Seconder != "Vice Chair Williamson" {
+		t.Errorf("seconder = %q", d.Seconder)
+	}
+}
+
+// Verbatim from Dripping Springs Historic Preservation minutes of
+// 2026-04-02: verb-phrase result with the tally on the same line.
+const fixtureDSVerbPhrase = `
+MINUTES
+      1.    Consider approval of the March 5, 2026 Historic Preservation Commission Regular
+            Meeting Minutes.
+             A motion was made by Commissioner Bassett and seconded by Commissioner Mallett, to
+             approve the March 5, 2026 minutes. The motion to approve carried unanimously 4 to 0.
+`
+
+func TestDecisionsDSVerbPhraseResult(t *testing.T) {
+	seed := time.Date(2026, 4, 2, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureDSVerbPhrase, seed, "Historic Preservation Commission")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	if got[0].Disposition != "approved" || got[0].VoteFor != 4 || got[0].VoteAgainst != 0 {
+		t.Errorf("got %+v", got[0])
+	}
+}
+
+// Verbatim (fragment) from a Dripping Springs P&Z CUP discussion: the
+// seconder clause has no "and", and a roll-call tally appears as
+// "Vote was 3 ayes to 3 nays". A tie decides nothing; the fragment's only
+// countable outcome is the final carried motion.
+const fixtureDSNoAndSeconder = `
+MINUTES
+      4.    Conditional Use Permit extension request.
+            A motion was made by Commissioner Bourguinon seconded by Commissioner
+            Foster to recommend to council approval of a 2-year extension with condition that completed
+            building permit application be submitted by March 15, 2025. The motion carried 4 to 2.
+`
+
+func TestDecisionsDSNoAndSeconder(t *testing.T) {
+	seed := time.Date(2025, 2, 24, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureDSNoAndSeconder, seed, "Planning & Zoning Commission")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	d := got[0]
+	if d.Mover != "Commissioner Bourguinon" || d.Seconder != "Commissioner Foster" {
+		t.Errorf("mover/seconder: %q / %q", d.Mover, d.Seconder)
+	}
+	if d.Disposition != "approved" || d.VoteFor != 4 || d.VoteAgainst != 2 {
+		t.Errorf("got %+v", d)
+	}
+}
+
+// Verbatim from Dripping Springs TIRZ board minutes of 2021-05-10: the
+// seconder arrives in a later sentence and the result reads "the motion
+// which carried unanimously 5 to 0."
+const fixtureDSWhichCarried = `
+MINUTES
+      1.    Discuss and consider approval of the April 12, 2021, TIRZ No. 1 & No. 2 Board regular
+            meeting minutes.
+            A motion was made by Vice Chair Manassian to approve the April 12, 2021, TIRZ No. 1 &
+            No. 2 Board regular meeting minutes. Board Member Atwood seconded the motion which
+            carried unanimously 5 to 0.
+`
+
+func TestDecisionsDSWhichCarried(t *testing.T) {
+	seed := time.Date(2021, 5, 10, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureDSWhichCarried, seed, "TIRZ Board Regular Meeting")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	d := got[0]
+	if d.Disposition != "approved" || d.VoteFor != 5 || d.VoteAgainst != 0 {
+		t.Errorf("got %+v", d)
+	}
+	if d.Mover != "Vice Chair Manassian" || d.Seconder != "Board Member Atwood" {
+		t.Errorf("mover/seconder: %q / %q", d.Mover, d.Seconder)
+	}
+}
+
+// A seeded minutes document is one meeting's record; dates it references
+// ("the minutes from the April 28, 2026, Town Council Work Session", an OCR
+// wrap putting the date alone on a line) must not hijack the context. This
+// shape is verbatim from Prosper's 2026-05-12 minutes, whose references to
+// same-day sibling meetings previously caused tie-drops.
+const fixtureSeededLocked = `
+MINUTES
+Prosper Town Council Meeting
+Tuesday, May 12, 2026
+CONSENT AGENDA:
+     5.    Consider and act upon the minutes from the
+April 28, 2026
+           Town Council Work Session meeting. ( MLS)
+           Mayor Pro- Tem Bartley made a motion to approve consent agenda item 5.
+           Councilmember Kern seconded the item. Motion carried unanimously.
+`
+
+func TestDecisionsSeededContextLocked(t *testing.T) {
+	seed := time.Date(2026, 5, 12, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureSeededLocked, seed, "Town Council")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	if !got[0].MinutesDate.Equal(seed) {
+		t.Fatalf("context hijacked: date = %v, want the seed", got[0].MinutesDate)
+	}
+}
+
+// Verbatim from Prosper P&Z minutes of 2025-11-04 (OCR text layer):
+// "The motion was seconded by ... The motion was carried unanimously by a
+// vote of 6- 0." Optional "was" and a long gap before the tally.
+const fixtureProsperWasCarried = `
+MINUTES
+Prosper Planning & Zoning Commission Meeting
+Tuesday, November 4, 2025
+     3.    Consider and act upon requests on the consent agenda.
+           Commissioner Hamilton made a motion to approve Items 3a through 3g. The motion was
+           seconded by Commissioner Blanscet. The motion was carried unanimously by a vote of 6- 0.
+`
+
+func TestDecisionsProsperWasCarried(t *testing.T) {
+	seed := time.Date(2025, 11, 4, 0, 0, 0, 0, time.UTC)
+	got := DecisionsSeeded(fixtureProsperWasCarried, seed, "Planning & Zoning Commission Meeting")
+	if len(got) != 1 {
+		t.Fatalf("got %d decisions, want 1: %+v", len(got), got)
+	}
+	d := got[0]
+	if d.Disposition != "approved" || d.VoteFor != 6 || d.VoteAgainst != 0 {
+		t.Errorf("got %+v", d)
+	}
+	if d.Seconder != "Commissioner Blanscet" {
+		t.Errorf("seconder = %q", d.Seconder)
+	}
+}

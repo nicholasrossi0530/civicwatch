@@ -102,14 +102,18 @@ func cmdExtract(args []string) error {
 // caches each meeting's items for label matching.
 type resolver struct {
 	byDate    map[string][]store.Meeting
+	byID      map[string]store.Meeting
 	items     map[string][]store.ItemText
 	cityWords map[string]bool
 }
 
 func newResolver(meetings []store.Meeting, cityName string) *resolver {
-	r := &resolver{byDate: map[string][]store.Meeting{}, items: map[string][]store.ItemText{}, cityWords: map[string]bool{}}
+	r := &resolver{byDate: map[string][]store.Meeting{}, byID: map[string]store.Meeting{}, items: map[string][]store.ItemText{}, cityWords: map[string]bool{}}
 	for _, w := range strings.Fields(strings.ToLower(cityName)) {
 		r.cityWords[w] = true
+	}
+	for _, m := range meetings {
+		r.byID[m.ID] = m
 	}
 	for _, m := range meetings {
 		key := m.Start.Format("2006-01-02")
@@ -165,24 +169,57 @@ func (r *resolver) meetingFor(d extract.Decision) (store.Meeting, bool) {
 // thread key. The standalone parse is seeded with the meeting's own date
 // since the caller already knows whose minutes they are.
 func (a *app) resolveDecisions(res *resolver, m store.Meeting, packetText, minutesText string) ([]store.DecisionRow, int, error) {
-	var parsed []extract.Decision
+	type attributed struct {
+		d      extract.Decision
+		direct string // meeting id when attribution is already known
+	}
+	var parsed []attributed
 	if strings.TrimSpace(packetText) != "" {
-		parsed = append(parsed, extract.Decisions(packetText)...)
+		for _, d := range extract.Decisions(packetText) {
+			parsed = append(parsed, attributed{d: d})
+		}
 	}
 	if strings.TrimSpace(minutesText) != "" {
 		seed := time.Date(m.Start.Year(), m.Start.Month(), m.Start.Day(), 0, 0, 0, 0, time.UTC)
-		parsed = append(parsed, extract.DecisionsSeeded(minutesText, seed, m.Board+" "+m.Title)...)
+		for _, d := range extract.DecisionsSeeded(minutesText, seed, m.Board+" "+m.Title) {
+			a := attributed{d: d}
+			// The caller knows whose minutes these are; when the document
+			// still reads as its own meeting's date, attribute directly
+			// instead of tie-scoring against same-day siblings.
+			if d.MinutesDate.Equal(seed) {
+				a.direct = m.ID
+			}
+			parsed = append(parsed, a)
+		}
 	}
 	if len(parsed) == 0 {
 		return nil, 0, nil
 	}
 	var rows []store.DecisionRow
 	skipped := 0
-	for _, d := range parsed {
-		m, ok := res.meetingFor(d)
-		if !ok {
-			skipped++
-			continue
+	for _, ad := range parsed {
+		d := ad.d
+		var m store.Meeting
+		if ad.direct != "" {
+			var ok bool
+			if m, ok = res.byID[ad.direct]; !ok {
+				skipped++
+				continue
+			}
+		} else {
+			var ok bool
+			m, ok = res.meetingFor(d)
+			if !ok {
+				var derr error
+				m, ok, derr = a.disambiguateByItem(res, d)
+				if derr != nil {
+					return nil, 0, derr
+				}
+				if !ok {
+					skipped++
+					continue
+				}
+			}
 		}
 		items, ok := res.items[m.ID]
 		if !ok {
@@ -208,6 +245,49 @@ func (a *app) resolveDecisions(res *resolver, m store.Meeting, packetText, minut
 		})
 	}
 	return rows, skipped, nil
+}
+
+// disambiguateByItem breaks a same-day tie by matching the minutes'
+// restated item text against each candidate meeting's agenda items: the
+// meeting whose item with the same label carries the same normalized text
+// is the meeting the minutes describe. A tie or no match still drops.
+func (a *app) disambiguateByItem(res *resolver, d extract.Decision) (store.Meeting, bool, error) {
+	if d.ItemHint == "" || d.AgendaRef == "" {
+		return store.Meeting{}, false, nil
+	}
+	hintKey := extract.ThreadKey(d.ItemHint)
+	if len(hintKey) < 20 {
+		return store.Meeting{}, false, nil
+	}
+	cands := res.byDate[d.MinutesDate.Format("2006-01-02")]
+	var winner store.Meeting
+	matches := 0
+	for _, c := range cands {
+		items, ok := res.items[c.ID]
+		if !ok {
+			var err error
+			items, err = a.st.Items(c.ID)
+			if err != nil {
+				return store.Meeting{}, false, err
+			}
+			res.items[c.ID] = items
+		}
+		for _, it := range items {
+			if it.Kind != "item" || it.Label != d.AgendaRef {
+				continue
+			}
+			key := extract.ThreadKey(it.Text)
+			if key == hintKey || (len(key) > 40 && len(hintKey) > 40 && key[:40] == hintKey[:40]) {
+				winner = c
+				matches++
+			}
+			break
+		}
+	}
+	if matches == 1 {
+		return winner, true, nil
+	}
+	return store.Meeting{}, false, nil
 }
 
 func (a *app) extractor() *extract.Extractor { return extract.New(a.cfg.Name) }

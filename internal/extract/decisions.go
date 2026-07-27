@@ -14,6 +14,9 @@ import (
 type Decision struct {
 	MinutesDate time.Time
 	BodyHint    string
+	// ItemHint is the restated agenda item text preceding the motion, used
+	// to disambiguate same-day sibling meetings.
+	ItemHint    string
 	AgendaRef   string
 	Disposition string // approved, denied, tabled, postponed, withdrawn, no_action
 	VoteFor     int    // -1 when not stated
@@ -37,7 +40,7 @@ var (
 	reMotion     = regexp.MustCompile(`(?i)^\s*MOTION:`)
 	// Covers "Upon a motion made by X and seconded by Y, to Z" (Manor) and
 	// "A motion was made by X and seconded by Y, to Z" (Dripping Springs).
-	reMotionBody = regexp.MustCompile(`(?i)(?:upon )?a motion (?:was )?(?:made )?by\s+(.{2,60}?)\s+and\s+seconded by\s+(.{2,60}?),?\s+to\s+(.{2,400})`)
+	reMotionBody = regexp.MustCompile(`(?i)(?:upon )?a motion (?:was )?(?:made )?(?:and restated )?by\s+(.{2,60}?),?\s+(?:and\s+)?seconded by\s+(.{2,60}?),?\s+to\s+(.{2,400})`)
 	reMotionWas  = regexp.MustCompile(`(?i)^A motion was made by\s`)
 	// "Motion to Deny carried 5-0." / "Motion Failed 3-3." / "Motion to approve carried unanimously"
 	reResult   = regexp.MustCompile(`(?i)^\s*Motion(?:\s+to\s+([A-Za-z ]{2,40}?))?\s+(carried|failed)\s*(?:(\d{1,2})\s*-\s*(\d{1,2})|(unanimously))?`)
@@ -46,20 +49,25 @@ var (
 	// Councilmember Ray seconded the motion. Motion carried unanimously."
 	// Bay City: "Motion made by Councilman Flores to approve..., Seconded by
 	// Councilman Folse." then "Motion carried."
-	reNarrMotion   = regexp.MustCompile(`(?i)^(.{2,60}?)\s+made a motion to\s+(.+)$`)
+	reNarrMotion = regexp.MustCompile(`(?i)^(.{2,60}?)\s+made a motion to\s+(.+)$`)
+	// "A motion was made by X to approve ..." with the seconder in a later
+	// sentence ("Y seconded the motion which carried").
+	reWasMadeBy    = regexp.MustCompile(`(?i)^a motion was made by\s+(.{2,60}?)\s+to\s+(.+)$`)
 	reMadeByMotion = regexp.MustCompile(`(?i)^Motion (?:was )?made by\s+(.{2,60}?)\s+to\s+(.+)$`)
 	reSecondedBy   = regexp.MustCompile(`(?i)seconded by\s+([A-Z][A-Za-z '-]{2,50}?)[.,]`)
 	reSecondedThe  = regexp.MustCompile(`(?i)([A-Z][A-Za-z '-]{2,50}?)\s+seconded the\s+(?:motion|item)`)
 	// Narrative results ride mid-line after the seconder sentence, so this
 	// is searched anywhere in the line, not anchored.
-	reBareResult = regexp.MustCompile(`(?i)\bmotion\s+(carried|failed|passed)\b`)
+	reBareResult = regexp.MustCompile(`(?i)\bmotion(?:\s+to\s+[a-z][a-z ]{1,30}|\s+which)?(?:\s+was)?\s+(carried|failed|passed)\b`)
 	// "Tuesday, January 14, 2025 at 6:00 PM" / "Tuesday, May 12, 2026"
 	reWeekdayDate = regexp.MustCompile(`(?i)^(?:(?:sun|mon|tues|wednes|thurs|fri|satur)day,?\s+)?(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2}),\s+(\d{4})(?:\s+at\s+.*)?$`)
 	// "carried unanimously 3 to 0" / "carried 4-1" on a result line.
-	reInlineVotes = regexp.MustCompile(`(?i)(?:carried|failed|passed)\D{0,20}?(\d{1,2})\s*(?:-|to)\s*(\d{1,2})`)
-	rePageNum     = regexp.MustCompile(`^\s*\d{1,4}\s*$`)
-	reItemMark    = regexp.MustCompile(`^\s*Item \d{1,3}\.\s*$`)
-	reAllCaps     = regexp.MustCompile(`^[A-Z][A-Z &()/,'.-]{5,}$`)
+	reInlineVotes = regexp.MustCompile(`(?i)(?:carried|failed|passed|vote was)\D{0,32}?(\d{1,2})\s*(?:-|\s*to\s*)\s*(\d{1,2})(?:\s*nays?)?`)
+	// A wrapped tally on its own line right after a result: "6 to 0."
+	reLoneVotes = regexp.MustCompile(`^\s*(\d{1,2})\s*(?:-|to)\s*(\d{1,2})\.?\s*$`)
+	rePageNum   = regexp.MustCompile(`^\s*\d{1,4}\s*$`)
+	reItemMark  = regexp.MustCompile(`^\s*Item \d{1,3}\.\s*$`)
+	reAllCaps   = regexp.MustCompile(`^[A-Z][A-Z &()/,'.-]{5,}$`)
 
 	months = map[string]time.Month{
 		"january": 1, "february": 2, "march": 3, "april": 4, "may": 5,
@@ -76,7 +84,7 @@ func dispositionOf(action string) string {
 	switch {
 	case containsAny(a, "close", "open the", "adjourn", "convene", "reconvene", "recess", "excuse", "enter into executive", "amend the agenda"):
 		return ""
-	case containsAny(a, "deny", "disapprove", "reject"):
+	case containsAny(a, "deni", "deny", "disapprov", "reject"):
 		return "denied"
 	case containsAny(a, "table"):
 		return "tabled"
@@ -84,7 +92,7 @@ func dispositionOf(action string) string {
 		return "postponed"
 	case containsAny(a, "withdraw"):
 		return "withdrawn"
-	case containsAny(a, "approve", "adopt", "accept", "award", "authorize", "ratify", "confirm", "appoint"):
+	case containsAny(a, "approv", "adopt", "accept", "award", "authoriz", "ratif", "confirm", "appoint"):
 		return "approved"
 	default:
 		return ""
@@ -104,17 +112,18 @@ func containsAny(s string, subs ...string) bool {
 // one packet's text. Precision over recall: motions outside a resolvable
 // minutes context, and procedural motions, are dropped.
 func Decisions(text string) []Decision {
-	return decisions(text, time.Time{}, "")
+	return decisions(text, time.Time{}, "", false)
 }
 
 // DecisionsSeeded parses a standalone minutes document whose meeting is
-// already known (the meeting's own minutes PDF). The seed date and body
-// survive until the document itself states a different context.
+// already known (the meeting's own minutes PDF). The context is locked to
+// the seed: dates mentioned inside a single meeting's minutes ("approve the
+// April 28 minutes") are references, not context switches.
 func DecisionsSeeded(text string, date time.Time, bodyHint string) []Decision {
-	return decisions(text, date, bodyHint)
+	return decisions(text, date, bodyHint, true)
 }
 
-func decisions(text string, seedDate time.Time, seedHint string) []Decision {
+func decisions(text string, seedDate time.Time, seedHint string, locked bool) []Decision {
 	var out []Decision
 	curDate := seedDate
 	bodyHint := seedHint
@@ -127,13 +136,16 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 	motionOpen := false
 	motionLines := 0
 
+	votesPending := false
 	emit := func(d Decision) {
 		if curDate.IsZero() {
 			return
 		}
 		d.MinutesDate = curDate
 		d.BodyHint = bodyHint
+		d.ItemHint = strings.Join(strings.Fields(curItemText), " ")
 		out = append(out, d)
+		votesPending = d.VoteFor < 0 && d.Disposition != "no_action"
 	}
 
 	closeMotion := func(resultVerb string, forVotes, againstVotes int, resultLine string) {
@@ -143,6 +155,8 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 		if m := reMotionBody.FindStringSubmatch(collapsed); m != nil {
 			mover, seconder, action = strings.TrimSpace(m[1]), strings.TrimSpace(m[2]), strings.TrimSpace(m[3])
 		} else if m := reMadeByMotion.FindStringSubmatch(collapsed); m != nil {
+			mover, action = strings.TrimSpace(m[1]), strings.TrimSpace(m[2])
+		} else if m := reWasMadeBy.FindStringSubmatch(collapsed); m != nil {
 			mover, action = strings.TrimSpace(m[1]), strings.TrimSpace(m[2])
 		} else if m := reNarrMotion.FindStringSubmatch(collapsed); m != nil {
 			mover, action = strings.TrimSpace(m[1]), strings.TrimSpace(m[2])
@@ -201,7 +215,17 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 		if line == "" || rePageNum.MatchString(line) || reItemMark.MatchString(line) {
 			continue
 		}
-		if m := reMinFooter.FindStringSubmatch(line); m != nil {
+		// "The motion to approve carried unanimously" wraps with the tally
+		// ("6 to 0.") on the next line; patch the decision just emitted.
+		if votesPending {
+			votesPending = false
+			if v := reLoneVotes.FindStringSubmatch(line); v != nil && len(out) > 0 {
+				out[len(out)-1].VoteFor, _ = strconv.Atoi(v[1])
+				out[len(out)-1].VoteAgainst, _ = strconv.Atoi(v[2])
+				continue
+			}
+		}
+		if m := reMinFooter.FindStringSubmatch(line); m != nil && !locked {
 			if t, err := time.Parse("1/2/2006", m[2]); err == nil {
 				if !t.Equal(curDate) {
 					section, curRef, curItemText = "", "", ""
@@ -214,7 +238,7 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 			}
 			continue
 		}
-		if reAgendaFooter.MatchString(line) || line == "AGENDA" {
+		if (reAgendaFooter.MatchString(line) || line == "AGENDA") && !locked {
 			// A reproduced agenda document is not minutes; leave minutes
 			// context until a minutes marker re-establishes it.
 			curDate, section, curRef, curItemText = time.Time{}, "", "", ""
@@ -222,7 +246,7 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 			motionText, motionOpen, motionLines = "", false, 0
 			continue
 		}
-		if line == "MINUTES" {
+		if line == "MINUTES" && !locked {
 			// Standalone marker (Prosper, Bay City): the meeting date is a
 			// weekday-date line within a few lines on either side.
 			for off := -8; off <= 8; off++ {
@@ -258,7 +282,7 @@ func decisions(text string, seedDate time.Time, seedHint string) []Decision {
 			bodyHint = hint
 			continue
 		}
-		if m := reHeaderDate.FindStringSubmatch(line); m != nil {
+		if m := reHeaderDate.FindStringSubmatch(line); m != nil && !locked {
 			day, _ := strconv.Atoi(m[2])
 			year, _ := strconv.Atoi(m[3])
 			t := time.Date(year, months[strings.ToLower(m[1])], day, 0, 0, 0, 0, time.UTC)
