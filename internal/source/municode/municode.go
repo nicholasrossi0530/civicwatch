@@ -128,11 +128,16 @@ func (c *Client) Boards(ctx context.Context) ([]source.Board, error) {
 		seen[m[1]] = true
 		boards = append(boards, source.Board{Name: name, Ref: m[1]})
 	})
-	// Put the all-meetings view first when present.
+	// Put the all-meetings view first. Some portals (Prosper) publish a
+	// single page with no board navigation at all, so the configured
+	// all-meetings view must always be present even when nothing parsed.
 	for i, b := range boards {
 		if b.Ref == c.AllPPID && i != 0 {
 			boards[0], boards[i] = boards[i], boards[0]
 		}
+	}
+	if len(boards) == 0 || boards[0].Ref != c.AllPPID {
+		boards = append([]source.Board{{Name: "All Meetings", Ref: c.AllPPID}}, boards...)
 	}
 	return boards, nil
 }
