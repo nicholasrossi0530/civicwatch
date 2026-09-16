@@ -108,12 +108,53 @@ Six cities across two vendors. All section 1 through 6 boxes green; section 7 (p
 
 ## Round 3 note (2026-07-27): reconcile reported numbers to the artifact
 
-Round 3 closed the Dripping Springs recall gap (110 -> 1,103 decisions, ~97% meeting-level coverage) and added a real CivicPlus adapter (Elgin, Forney), so the two Round 1 flags are addressed. One pre-publish item: the handoff's headline counts overstated the committed DBs (claimed fleet decisions 7,172 vs actual 5,274; claimed DS 1,927 vs actual 1,103). Add a `stats` command that derives every published metric from the committed DB, and source all README/release numbers from it, so nothing in the public repo can drift from what a user downloads.
+Round 3 closed the Dripping Springs recall gap (110 -> 1,103 decisions, ~97% meeting-level coverage) and added a real CivicPlus adapter (Elgin, Forney), so the two Round 1 flags are addressed. One pre-publish item: the handoff's headline counts overstated the local DBs (claimed fleet decisions 7,172 vs actual 5,274; claimed DS 1,927 vs actual 1,103). Add a `stats` command that derives every published metric from the local DB, and source all README/release numbers from it, so nothing in the public repo can drift from what a user downloads.
 
 ## Round 4 results (2026-07-27)
 
-Numbers from STATS.md, which `civicwatch stats -fleet` derives from the committed databases; prose-carried totals are now a contributing violation. Eight cities, three vendors (Municode, CivicPlus, Legistar), 6,380 meetings, 5,797 decisions. Round Rock and Pflugerville cleared the section 1 bar (9 of 10 battery each, with their gaps disclosed: Round Rock has no denials to surface, Pflugerville's posting lead time is unmeasurable from available signals). Known recall floor: Pflugerville 39%, a new motion dialect family, measured and disclosed rather than fixed this round.
+Numbers from STATS.md, which `civicwatch stats -fleet` derives from the local databases; prose-carried totals are now a contributing violation. Eight cities, three vendors (Municode, CivicPlus, Legistar), 6,380 meetings, 5,797 decisions. Round Rock and Pflugerville cleared the section 1 bar (9 of 10 battery each, with their gaps disclosed: Round Rock has no denials to surface, Pflugerville's posting lead time is unmeasurable from available signals). Known recall floor: Pflugerville 39%, a new motion dialect family, measured and disclosed rather than fixed this round.
 
 ## Round 4 note (2026-07-27): drift resolved, third vendor added
 
-The number-drift item is closed. STATS.md now derives every headline metric from the committed DBs via `civicwatch stats -fleet`; independently verified, fleet = 6,380 meetings and 5,797 decisions, matching city by city. Three vendors now (Municode, CivicPlus, Legistar), eight cities. Remaining quality note, vendor-shaped: Legistar decision coverage needs structured VoteResult/EventItem ingestion rather than minutes-text parsing (Round Rock yields only 49 text-parsed decisions, all approved). Not a blocker for a soft launch; it is the next quality win.
+The number-drift item is closed. STATS.md now derives every headline metric from the local DBs (`/data/` is gitignored; STATS.md is the committed record) via `civicwatch stats -fleet`; independently verified, fleet = 6,380 meetings and 5,797 decisions, matching city by city. Three vendors now (Municode, CivicPlus, Legistar), eight cities. Remaining quality note, vendor-shaped: Legistar decision coverage needs structured VoteResult/EventItem ingestion rather than minutes-text parsing (Round Rock yields only 49 text-parsed decisions, all approved). Not a blocker for a soft launch; it is the next quality win.
+
+## Round 5 results (2026-09-16): the seven-week gap, and what it exposed
+
+The tool sat unrun from late July to mid September. Catching Manor up was
+itself a test of the honesty claims, and it moved three of them.
+
+- **Manor's minutes coverage changed under us.** In July the portal
+  published a minutes PDF for 1 of 446 meetings, which the README described
+  as "essentially absent." As of September it publishes 118 of 461 (26%):
+  the city posted its backlog. Manor's decision basis therefore moved off
+  the weak packet-reproduced footing onto real minutes, and its reported
+  figure moved from 57% coverage* to **94% meeting-level recall** (92 of 98
+  vote-verb-bearing minutes documents). Fleet decisions 5,797 to 5,883.
+  This is the argument for `stats` deriving every published number from the
+  DB rather than from prose: the prose was wrong within seven weeks, and
+  regenerating fixed it without anyone having to remember the claim.
+
+- **Section 6 was not actually green.** `reports/manor/watch-digest.md` was
+  tracked. It is per-user output of the personal watch set, and the copy in
+  the repo carried the home-anchor line naming the maintainer's own
+  subdivision, which is exactly the "no home coordinates in tracked
+  files" item that was checked off. Now gitignored
+  (`reports/*/watch-digest.md`) and untracked. The box was checked against
+  intent rather than against `git ls-files`; checking it against the index
+  is the lesson.
+
+- **The deploy path silently degraded the watch set.** The plist ran
+  `watch -config civicwatch.json`, the pre-`cities/` single-city config,
+  which has no `watch` block: no watched developments, no money threshold,
+  no home anchor, only the seven base keywords. Nobody caught it because
+  the loop was never actually loaded on the mini (it is still not in
+  `launchctl`). Plist and `deploy/README.md` now use `-city manor` and
+  document copying the gitignored `manor.local.json`.
+
+Also corrected in the README: the intro claimed Municode-only generalization
+(three vendors ship), `stats` was described as reading "committed
+databases" when `/data/` is gitignored and STATS.md is the committed record,
+and three report paths predated the per-city `reports/<city>/` layout.
+
+Sections 1 through 6 are green on re-inspection. Section 7 remains the open
+human call.
