@@ -113,3 +113,7 @@ Round 3 closed the Dripping Springs recall gap (110 -> 1,103 decisions, ~97% mee
 ## Round 4 results (2026-07-27)
 
 Numbers from STATS.md, which `civicwatch stats -fleet` derives from the committed databases; prose-carried totals are now a contributing violation. Eight cities, three vendors (Municode, CivicPlus, Legistar), 6,380 meetings, 5,797 decisions. Round Rock and Pflugerville cleared the section 1 bar (9 of 10 battery each, with their gaps disclosed: Round Rock has no denials to surface, Pflugerville's posting lead time is unmeasurable from available signals). Known recall floor: Pflugerville 39%, a new motion dialect family, measured and disclosed rather than fixed this round.
+
+## Round 4 note (2026-07-27): drift resolved, third vendor added
+
+The number-drift item is closed. STATS.md now derives every headline metric from the committed DBs via `civicwatch stats -fleet`; independently verified, fleet = 6,380 meetings and 5,797 decisions, matching city by city. Three vendors now (Municode, CivicPlus, Legistar), eight cities. Remaining quality note, vendor-shaped: Legistar decision coverage needs structured VoteResult/EventItem ingestion rather than minutes-text parsing (Round Rock yields only 49 text-parsed decisions, all approved). Not a blocker for a soft launch; it is the next quality win.
