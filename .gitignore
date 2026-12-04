@@ -3,3 +3,6 @@
 /civicwatch.json
 cities/*.local.json
 dist/
+
+# Per-user output of the personal watch set (names the home anchor). Never track.
+reports/*/watch-digest.md
