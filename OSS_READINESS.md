@@ -78,7 +78,7 @@ Check these against `git ls-files` and `git grep`, not against intent. Round 5 c
 ## 7. Release mechanics (the publish step)
 
 - [x] CI: `.github/workflows/ci.yml` runs `go vet ./...` and `go test ./...` on pushes to main and on pull requests. Tests are offline (fixtures under `testdata/`), so CI needs no databases or network.
-- [ ] Tag v0.1 and publish the release notes drafted below.
+- [x] Tag v0.1 and publish the release notes below (v0.1.0, 2026-12-04, on c887e3f; Go needs the three-part tag).
 - [x] Repo description and topics (set 2026-12-04, as suggested below).
 - [x] Commit author email: decided to keep the existing commits' address, which is already public.
 - [ ] Optional: a redacted demo database or a short screen recording so people see it work without running it first.
@@ -89,9 +89,9 @@ Description: "Search and alerts over small-city council agendas, packets, and mi
 
 Topics: `civic-tech`, `local-government`, `open-data`, `city-council`, `public-records`, `texas`, `municode`, `civicplus`, `legistar`, `go`, `sqlite`.
 
-### Draft v0.1 release notes (not published)
+### v0.1 release notes (published as v0.1.0)
 
-Every number below comes from STATS.md; regenerate it and re-check before tagging.
+Every number below comes from STATS.md, regenerated and re-checked unchanged before tagging.
 
 > **CivicWatch v0.1**
 >
