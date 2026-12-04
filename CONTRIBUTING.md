@@ -24,8 +24,8 @@ These are load-bearing; changes that break them will be asked to change.
 Every number in the README, docs, release notes, and reports of results
 must be sourced from `civicwatch stats` (per city) or the tracked
 `STATS.md` (`civicwatch stats -fleet`), which derive everything from the
-committed databases. Console output from `extract` and `backfill` reports
-work performed (including pre-dedupe parse counts), not stored state; it
+local databases (not committed; STATS.md is the committed record).
+Console output from `extract` and `backfill` reports work performed (including pre-dedupe parse counts), not stored state; it
 is never citable. This rule exists because hand-carried totals drifted
 from the artifact twice before it was made structural.
 
