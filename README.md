@@ -105,7 +105,7 @@ What is verified and what is not, stated up front:
   third of extracted address strings; the rest are out-of-town letterhead
   addresses, OCR noise, or partial street references, all cached and
   counted rather than dropped.
-- **Vote outcomes cover 265 of 460 past meetings (58%).** Where the city
+- **Vote outcomes cover 265 of 461 past meetings (57%).** Where the city
   publishes real minutes, meeting-level recall is 94% (92 of 98 vote-verb
   bearing minutes documents yield at least one decision); the rest are
   parsed from minutes reproduced inside later packets, so a meeting whose
