@@ -12,7 +12,7 @@ mirror the repo:
 /Users/rossi/civicwatch/
   civicwatch                 the binary
   cities/manor.json          committed config (keywords, developments, money rules)
-  cities/manor.local.json    personal config (ntfy topic, home anchor, db path)
+  cities/manor.local.json    personal config (ntfy topic, home anchor, personal watch entries, db path)
   data/civicwatch.db         the archive
 ```
 

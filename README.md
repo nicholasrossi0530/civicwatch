@@ -48,8 +48,10 @@ CivicPlus AgendaCenter (`<citysite>/AgendaCenter`), or Legistar
 ```
 
 `add-city` validates against the live portal before writing
-`cities/<slug>.json`. Personal values (ntfy topic, home address) go in
-`cities/<slug>.local.json`, which is gitignored. Each city gets its own
+`cities/<slug>.json`. Personal values (ntfy topic, home address, any
+watched development that would reveal where you live) go in
+`cities/<slug>.local.json`, which is gitignored; its watch lists add to the
+public ones rather than replacing them. Each city gets its own
 database under `data/` and reports under `reports/<slug>/`. Cities on other
 vendors (CivicClerk, PrimeGov, Granicus Meetings) need a source adapter
 first; see CONTRIBUTING.md for the four things an adapter ships.
