@@ -6,7 +6,10 @@ import (
 	"fmt"
 	"html/template"
 	"net/http"
+	"regexp"
 	"strings"
+
+	"github.com/nicholasrossi0530/civicwatch/internal/extract"
 )
 
 // cmdServe runs the minimal local search UI: one page, a search box, FTS5
@@ -16,7 +19,12 @@ func cmdServe(args []string) error {
 	fs := flag.NewFlagSet("serve", flag.ExitOnError)
 	city, configPath := cityFlags(fs)
 	addr := fs.String("addr", "127.0.0.1:8787", "listen address")
+	redact := fs.Bool("redact", false, "withhold private individuals' names in results, as the committed reports do (for demos, screenshots, and projecting at a meeting)")
 	fs.Parse(args)
+	show, showSnippet := func(s string) string { return s }, func(s string) string { return s }
+	if *redact {
+		show, showSnippet = extract.RedactPrivateNames, redactSnippet
+	}
 
 	a, err := newAppFor(*city, *configPath)
 	if err != nil {
@@ -38,10 +46,10 @@ func cmdServe(args []string) error {
 			for _, h := range hits {
 				data.Hits = append(data.Hits, hitView{
 					Date:    h.Meeting.Start.Format("2006-01-02"),
-					Title:   h.Meeting.Title,
+					Title:   show(h.Meeting.Title),
 					Board:   h.Meeting.Board,
 					Source:  h.Source,
-					Snippet: highlight(h.Snippet),
+					Snippet: highlight(showSnippet(h.Snippet)),
 					Agenda:  h.Meeting.AgendaHTML,
 					Minutes: h.Meeting.MinutesPDF,
 				})
@@ -55,7 +63,7 @@ func cmdServe(args []string) error {
 				for _, m := range recent {
 					data.Recent = append(data.Recent, hitView{
 						Date:   m.Start.Format("2006-01-02"),
-						Title:  m.Title,
+						Title:  show(m.Title),
 						Board:  m.Board,
 						Agenda: m.AgendaHTML,
 					})
@@ -92,6 +100,27 @@ type hitView struct {
 	Snippet template.HTML
 	Agenda  string
 	Minutes string
+}
+
+var reMatchMark = regexp.MustCompile(`>>(.*?)<<`)
+
+// redactSnippet withholds private names in an FTS5 snippet. The match
+// markers can sit inside a label ("<<Applicant>>: Jane Doe" when the query
+// is "applicant"), which would hide the label from the redactor, so the
+// markers come off first and the matched words are re-marked afterwards.
+func redactSnippet(s string) string {
+	terms := map[string]bool{}
+	for _, m := range reMatchMark.FindAllStringSubmatch(s, -1) {
+		if t := strings.TrimSpace(m[1]); t != "" {
+			terms[t] = true
+		}
+	}
+	plain := extract.RedactPrivateNames(reMatchMark.ReplaceAllString(s, "$1"))
+	for t := range terms {
+		re := regexp.MustCompile(`\b` + regexp.QuoteMeta(t) + `\b`)
+		plain = re.ReplaceAllString(plain, ">>$0<<")
+	}
+	return plain
 }
 
 // highlight escapes the snippet text, then converts the FTS5 match markers
