@@ -15,6 +15,27 @@ generalized across three portal vendors (Municode Meetings, CivicPlus
 AgendaCenter, Legistar): onboarding a new city is one command and a config
 file, no code. It runs locally, no accounts, no hosting.
 
+## See it
+
+![Searching Manor's meeting record, then the map of every geocoded agenda address](docs/demo/demo.gif)
+
+What a resident gets that the portal does not: on 2026-07-15 Manor's agenda
+listed a "notice of intention to issue certificates of obligation" with no
+dollar figure. The packet behind it said $20.3 million and named the
+2026-09-16 vote. CivicWatch searches the packets, so a watch on "certificates
+of obligation" or a money threshold flags it two months ahead, not the week
+of the vote.
+
+The map (`/map`) plots every geocoded address in the record, sized by how
+many meetings mention it:
+
+![Map of Manor agenda addresses](docs/demo/map.png)
+
+Screens above are from `civicwatch serve -city manor -redact`, which
+withholds private individuals' names the same way the committed reports do.
+Use `-redact` whenever the screen is shared, such as at a meeting or in a
+screenshot.
+
 ## Quickstart (reference city: Manor, TX)
 
 ```
@@ -129,7 +150,7 @@ What is verified and what is not, stated up front:
 civicwatch watch        one poll pass: ingest new agendas and packets, alert on matches
 civicwatch backfill     load every listed meeting: rows, agendas, minutes, packets
 civicwatch search <q>   full-text search (FTS5) over agendas, minutes, packets
-civicwatch serve        local search UI at :8787, map at :8787/map
+civicwatch serve        local search UI at :8787, map at :8787/map (-redact for shared screens)
 civicwatch digest       archive digest report
 civicwatch leadtime     agenda-posting lead time report
 civicwatch extract      rebuild entities, money tags, and decisions
