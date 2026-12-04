@@ -73,14 +73,14 @@ Check these against `git ls-files` and `git grep`, not against intent. Round 5 c
 - [x] No personal address, home coordinates, home subdivision, or private config in tracked files. The home anchor and any personal watch entry live in the gitignored `cities/<slug>.local.json`, whose watch lists merge with the public ones; `reports/*/watch-digest.md` is gitignored. Verified 2026-12-04: `git grep -i` for the subdivision returns only an unrelated Forney street address.
 - [x] No API keys (geocoder, etc.) committed.
 - [x] Private individuals' names withheld from committed reports. Applicants, owners, and agents who look like people become `[name withheld]` in `recurring-threads.md`, `archive-digest.md`, and `map.geojson` (`extract.RedactPrivateNames`); companies and staff stay. Heuristic, so free-text minutes snippets can still carry a name in a shape it does not recognize.
-- [ ] History scrub. No secret was ever committed, but the home subdivision (in `cities/manor.json` and the old watch digest) and applicant names (in older reports) are still in history. A `git filter-repo` plan and dry-run exist; rewriting and force-pushing waits on the maintainer's explicit go-ahead.
+- [x] History scrub (2026-12-04). No secret was ever committed. `git filter-repo` dropped `reports/` from every past commit and replaced the home subdivision in files and commit messages; the current, redacted reports were restored in one commit. The scrubbed history went to a fresh repo, so no pull-request refs keep the old commits reachable; the pre-scrub repo is archived and private.
 
 ## 7. Release mechanics (the publish step)
 
 - [x] CI: `.github/workflows/ci.yml` runs `go vet ./...` and `go test ./...` on pushes to main and on pull requests. Tests are offline (fixtures under `testdata/`), so CI needs no databases or network.
 - [ ] Tag v0.1 and publish the release notes drafted below.
-- [ ] Repo description and topics (suggested below; set them in the GitHub UI when flipping visibility).
-- [ ] Commit author email: switch to the GitHub noreply address before publishing, or accept that the existing commits show the personal one.
+- [x] Repo description and topics (set 2026-12-04, as suggested below).
+- [x] Commit author email: decided to keep the existing commits' address, which is already public.
 - [ ] Optional: a redacted demo database or a short screen recording so people see it work without running it first.
 
 ### Suggested repo description and topics
