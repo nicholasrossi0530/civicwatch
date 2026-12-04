@@ -1,0 +1,498 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.937445005691,
+     28.83186244655
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 7TH ST, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2023-08-08",
+    "mentions": 6,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.959953979416,
+     28.95862929241
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4511 STARLING DR, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": "Variance ~ Discuss, consider, and/or approve a variance to Chapter 98,100 building line requirement requirements at Meadowood S/D Phase 1, Lot 26, Block 2 (4512 Starling Dr.) Angela Thomas, Fusion Dev..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.959765433207,
+     28.958633602032
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4512 STARLING DR, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2021-04-13",
+    "mentions": 2,
+    "sample": "Variance ~ Discuss, consider, and/or approve a variance to Chapter 98,100 building line requirement requirements at Meadowood S/D Phase 1, Lot 26, Block 2 (4512 Starling Dr.) Angela Thomas, Fusion Dev..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.98649055105,
+     28.99362580398
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "314 SANTA MARIA ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-04-11",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.994048591518,
+     29.010780094794
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "34 BRAZOS ST, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2021-12-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.960676588461,
+     28.968722439518
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3404 MEADOW LN, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.952654256352,
+     29.001839616399
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3407 WENTLETRAP ST, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2021-06-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.938445258949,
+     28.83419402105
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 7TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2022-12-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.9296634772,
+     28.997873061001
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "485 OLD VAN VLECK RD, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2020-07-28",
+    "mentions": 1,
+    "sample": "Review, discuss, and/or approve preliminary or final plat of Bay City 35, LLC Sec. 1 development being a subdivision of 31.01 acres out of the John Duncan Survey No. 3, A-150 in Bay City, Matagorda Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.96146487121,
+     28.949763140223
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5103 CHATEAUX DR, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2022-10-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.97223972222,
+     28.980828257204
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1501 5TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2024-04-09",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.928867131723,
+     28.992657780042
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1508 NORTH DR, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 2,
+    "sample": "Variance ~ Discuss, consider and/or approve a variance to Section 114-70 and Section 114-111 of the Code of Ordinance and allowing variance and permitting of new septic system installation at 1508 Nor..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.928600489953,
+     28.992513902388
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1509 NORTH DR, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-02-09",
+    "mentions": 1,
+    "sample": "Bid ~ Discuss, consider, and/or approve the construction bid for the North Drive Drainage Improvements Project and authorize the Mayor and/or City Manager to execute a contract approved to form by the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.969936224147,
+     28.982945171315
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1700 7TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2024-03-26",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.977288834026,
+     28.986920840335
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1705 MOORE AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2022-04-21",
+    "mentions": 2,
+    "sample": "Discuss, consider, and/or approve a variance to City Code of Ordinance, Chapter 98 \"Subdivisions\", Section 98-128 \"Lots\", to replat according to actual existing structures located at 1703 \u0026 1705 Moore..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.952059129387,
+     28.985571035591
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1900 MARY AVE, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 2,
+    "sample": "Variance ~ Discuss, consider, and/or approve a variance to Chapter 22 set back requirements at Meadowlawn S/D, Lot 5 \u0026 N 1/2 Lot 6, Block 9 (1900 Mary Street). (Maria Monroy)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.967411421982,
+     28.980954418489
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1901 5TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 47,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.967411421982,
+     28.980954418489
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1901 5TH ST, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2024-07-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.978331495972,
+     28.984560493873
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1915 PARK AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2022-09-15",
+    "mentions": 2,
+    "sample": "Discuss, consider, and/or approve a variance to City Code of Ordinance, Chapter 98 \"Subdivisions\", Section 98-100 \"Building Lines\" of a proposed re-plat of Lots 3-6 of Block 67 of Layton Moore's Subdi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.966251105441,
+     28.980981966685
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2001 5TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-05-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.965866942264,
+     28.982027850901
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2001 6TH ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-05-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.962384943869,
+     28.974783426251
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2306 MATTHEWS ST, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.957876702922,
+     28.949904144156
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2500 HAMMAN RD, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2024-05-14",
+    "mentions": 5,
+    "sample": "Report ~ Discuss report received on 2500 Hamman Road and take any action deemed necessary. Anne Marie Odefey, City Attorney"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.957876702922,
+     28.949904144156
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2500 HAMMAN RD, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2022-07-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.940799152783,
+     28.971851045871
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4121 HEATHERGLEN ST, BAY CITY, TX, 77414",
+    "exact": false,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.958316996635,
+     28.997073552355
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2724 ENCINO AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2021-12-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.958366651988,
+     28.974287409337
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2914 LIVE OAK AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2023-05-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.952885993227,
+     28.97253462407
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3017 NICHOLS AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": "Agreement ~ Discuss, consider, and/or approve Work Authorization 1 with Urban Engineering for engineering design and construction management services related to the drainage project at the Del Norte s..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.980552171593,
+     28.971585641865
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3020 LE TULLE AVE, BAY CITY, TX, 77414",
+    "exact": true,
+    "last": "2024-03-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  }
+ ]
+}

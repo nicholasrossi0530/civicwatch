@@ -1,0 +1,685 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.561638901448,
+     30.448185179472
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4644 TIDDLE LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2017-03-14",
+    "mentions": 1,
+    "sample": "Other Actions December 31, 2016. Agreement to dedicate a public access easement at the Weiss Lane lift station located at 4644 Tiddle Lane for improvements associated with the Weiss Lane Roadway Proje..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.608312629722,
+     30.440674716332
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "508 OLD AUSTIN HUTTO RD, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2019-02-26",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.611192540343,
+     30.431028244418
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "515 OAT MEADOW DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-01-27",
+    "mentions": 1,
+    "sample": "Regular Agenda Corporation (PCDC) FY26 First Quarter Financial Reports. Section 551.071 of the Texas Government Code for discussion regarding the Central Wastewater Treatment Plant Expansion project. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.607723132087,
+     30.447502050419
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "604 KAY LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-01-27",
+    "mentions": 2,
+    "sample": "Other Actions ordinance of the City of Pflugerville, Texas, amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by rezoning Lot 2C of the Lot 2 Pflugerville Industrial..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.613476720045,
+     30.430221682135
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "701 IMMANUEL RD, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-11-12",
+    "mentions": 2,
+    "sample": "Regular Agenda Construction of Texas, Ltd. in the amount of $1,268,889.51 for work associated with the Secondary Colorado River Raw Water Line Bid Package 3 (WA2201), and authorize the City Manager to..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.641921661062,
+     30.455703908354
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "800 RAMBLE CREEK DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2011-03-08",
+    "mentions": 1,
+    "sample": "2010-0445 Discuss and consider action on noise concerns regarding McMurtrie Farms Event Center, 16611 Edgemere Drive and 800 Ramble Creek Drive."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.607370321689,
+     30.442694908343
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "901 OLD AUSTIN HUTTO RD, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-05-26",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.648231479633,
+     30.447688306327
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15913 WINDERMERE DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2019-03-12",
+    "mentions": 2,
+    "sample": "Ordinances Second Reading Ordinance of the City of Pflugerville, Texas, Amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by approving a specific use permit for a bo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.608198367435,
+     30.452272883946
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1611 E PFENNIG LN, PFLUGERVILLE, TX, 78660",
+    "exact": false,
+    "last": "2025-11-17",
+    "mentions": 2,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.608198367435,
+     30.452272883946
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1611 E PFENNIG LN, PFLUGERVILLE, TX, 78660",
+    "exact": false,
+    "last": "2024-02-13",
+    "mentions": 2,
+    "sample": "This notice has been posted to notify the public that a quorum of the Pflugerville Community Development Corporation Board Members may be in attendance and participate in discussions at the following ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.563414476475,
+     30.410994712953
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16430 CAMERON RD, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-12-09",
+    "mentions": 4,
+    "sample": "Other Actions ordinance of the City of Pflugerville, Texas, amending the City of Pflugerville Code of Ordinances Title III Administration, Chapter 31 Departments, Boards and Commissions, to amend Sect..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.641727391103,
+     30.455775430618
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16611 EDGEMERE DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2011-03-08",
+    "mentions": 2,
+    "sample": "2010-0445 Discuss and consider action on noise concerns regarding McMurtrie Farms Event Center, 16611 Edgemere Drive and 800 Ramble Creek Drive."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.574517358164,
+     30.426745269116
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16805 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2017-02-28",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.571460980562,
+     30.431818174014
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "17314 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2023-02-28",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.620349965412,
+     30.440787229979
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 E MAIN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 123,
+    "sample": "Other Actions City of Pflugerville, Texas, granting a franchise agreement for the collection, hauling, recycling, and disposal of municipal solid waste and recyclable materials to Waste Connections Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.620469159874,
+     30.440844023618
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 W MAIN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-03-24",
+    "mentions": 2,
+    "sample": "Other Actions City of Pflugerville, Texas, granting a franchise agreement for the collection, hauling, recycling, and disposal of municipal solid waste and recyclable materials to Waste Connections Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.620939289457,
+     30.44000763842
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 W PECAN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": "Other Actions amount of $75,792.50 and authorizing the City Manager to execute the same. Tymco in the amount of $353,216.10, and authorizing the City Manager to execute the same. City Council Meeting ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.620889247561,
+     30.439851438449
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 E PECAN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-04-14",
+    "mentions": 5,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.629186505319,
+     30.443723977612
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1101 W PECAN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2019-03-12",
+    "mentions": 2,
+    "sample": "Other Actions amount of $75,792.50 and authorizing the City Manager to execute the same. Tymco in the amount of $353,216.10, and authorizing the City Manager to execute the same. City Council Meeting ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.616824193075,
+     30.455985262154
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1500 N RAILROAD AVE, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2021-05-25",
+    "mentions": 1,
+    "sample": "Ordinances First Reading ordinance of the City of Pflugerville, Texas, amending the City's Code of Ordinances, Chapter 33 Finance and Taxation by adding a new Section 32.23, Telecommunication Services..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.600275220339,
+     30.466446324262
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1501 TOWN CENTER DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-09-09",
+    "mentions": 2,
+    "sample": "Other Actions Ordinance of the City of Pflugerville, Texas, Amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by approving a Specific Use Permit for a Commercial Rec..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.578511678429,
+     30.489536358725
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1741 ROWE LOOP, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": "Public Hearing Ordinance of the City of Pflugerville, Texas, amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by changing the zoning designation of approximately 13..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.568173392852,
+     30.436696518905
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "17705 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2021-02-23",
+    "mentions": 4,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.639609268236,
+     30.474576760642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18100 SCHULTZ LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2022-04-04",
+    "mentions": 1,
+    "sample": "Other Actions ordinance authorizing the first amendment to the ground lease of city property to Griffin/Swinerton, LLC; providing cumulative, repealer and severability clauses; providing for open meet..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.564096245368,
+     30.443357508236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18216 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-11-17",
+    "mentions": 2,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.561072511405,
+     30.447837157288
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18601 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2017-02-28",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.560428562314,
+     30.448844083482
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18801 WEISS LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-05-13",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.642502267618,
+     30.446953903645
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1908 PECAN ST W, PFLUGERVILLE, TX, 78660",
+    "exact": false,
+    "last": "2010-10-26",
+    "mentions": 1,
+    "sample": "Other Actions of the City of Pflugerville, Texas, adopting a third amendment to the Fiscal Year 2026 Budget for the City; and providing an effective date. the City of Pflugerville approving the 2026 A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.642502267618,
+     30.446953903645
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1908 PECAN ST W, PFLUGERVILLE, TX, 78660",
+    "exact": false,
+    "last": "2011-02-08",
+    "mentions": 1,
+    "sample": "Pflugerville Parkway, west of Pfluger Farm Lane, and south of Town Center Drive, to be known as the Pflugerville Farms PUD amendment (2022-6-PUD). Use Permit for the proposed use of Body Art Studio wi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.610010409958,
+     30.481082210344
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19241 WILKE LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-07-08",
+    "mentions": 1,
+    "sample": "Other Actions ordinance of the City of Pflugerville, Texas, amending Ordinance No. City Council Meeting Agenda - Final July 8, 2025 approximately 50.455 acres from Agriculture/Development Reserve (A) ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.602549835532,
+     30.477890358379
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19365 WILKE LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2022-02-08",
+    "mentions": 1,
+    "sample": "Other Actions ordinance of the City of Pflugerville, Texas, amending Ordinance No. City Council Meeting Agenda - Final July 8, 2025 approximately 50.455 acres from Agriculture/Development Reserve (A) ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.58238249895,
+     30.471680218613
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19425 KENNEMER DR, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-11-17",
+    "mentions": 1,
+    "sample": "Regular Agenda Lane at 11:30am. 3B. 2025-0907 Clean up at Lake Pflugerville Park 18216 Weiss Lane at 12:00pm. 19425 Kennemer Drive at 12:45pm. 3D. 2025-0909 Clean Pflugerville Animal Welfare Shelter a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.626571166291,
+     30.444050469744
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 MEADOW LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2017-02-28",
+    "mentions": 2,
+    "sample": "Resolutions request for 2017 Competitive 9% Housing Tax Credits with the Texas Department of Housing and Community Affairs for Pflugerville Meadows Apartments located at 201 Meadow Lane. Foundation to..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.576419910751,
+     30.489352155838
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2016 ROWE LOOP, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2022-05-24",
+    "mentions": 1,
+    "sample": "Public Hearing Ordinance of the City of Pflugerville, Texas, amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by changing the zoning designation of approximately 13..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.575944868933,
+     30.488292106601
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2118 ROWE LOOP, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2022-02-08",
+    "mentions": 2,
+    "sample": "Public Hearing Ordinance of the City of Pflugerville, Texas, amending Ordinance No. 1203-15-02-24 of the City of Pflugerville, Texas, as amended, by changing the zoning designation of approximately 13..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.584972951331,
+     30.467643859769
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2301 KELLY LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2011-02-22",
+    "mentions": 1,
+    "sample": "Regular Agenda Corporation (PCDC) FY26 Second Quarter Financial Reports. Years 2027-2031 with emphasis of the projects and priorities to be considered for FY2027. Government Code, deliberations regard..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.645364941363,
+     30.446489686365
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2512 PECAN ST W, PFLUGERVILLE, TX, 78660",
+    "exact": false,
+    "last": "2023-04-03",
+    "mentions": 1,
+    "sample": "Pflugerville Parkway, west of Pfluger Farm Lane, and south of Town Center Drive, to be known as the Pflugerville Farms PUD amendment (2022-6-PUD). Use Permit for the proposed use of Body Art Studio wi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.579655395718,
+     30.465273524415
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2714 KELLY LN, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2026-05-26",
+    "mentions": 1,
+    "sample": "Regular Agenda Corporation (PCDC) FY26 Second Quarter Financial Reports. Years 2027-2031 with emphasis of the projects and priorities to be considered for FY2027. Government Code, deliberations regard..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.585423062687,
+     30.422335436438
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3315 E PECAN ST, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-06-24",
+    "mentions": 3,
+    "sample": "Regular Agenda Tex. Loc. Gov’t Code § 212.904 for an approximately 85.497-acre tract situated in the Peter Conrad Survey, Section No. 17, Abstract No. 200, in Travis County, Texas, known as the Dec..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.579109322826,
+     30.441280019921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3615 E PFLUGERVILLE PKWY, PFLUGERVILLE, TX, 78660",
+    "exact": true,
+    "last": "2025-01-28",
+    "mentions": 2,
+    "sample": "Other Actions City Council Meeting Agenda - Final June 9, 2026 of the City of Pflugerville, Texas authorizing the granting of three easements on city property for the purpose of providing electric ser..."
+   }
+  }
+ ]
+}

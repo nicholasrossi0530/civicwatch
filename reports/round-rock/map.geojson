@@ -1,0 +1,2011 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.713739666325,
+     30.522736773727
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2301 HAIRY MAN RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2022-10-13",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: F.1 Consider a resolution authorizing the Mayor to execute Supplemental Contract No. 2 with American Structurepoint, Inc. for the Sam Bass at Hairy Man Road Intersection Improvements Proj..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.676833949031,
+     30.513583244302
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "408 FANNIN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-11-12",
+    "mentions": 4,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.682432657786,
+     30.508532923845
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "409 W LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2013-11-14",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Adjustment/Change Order No. 4 with Patin Construction, LLC for the Southwest Downtown Infrastructure Improvements - San Saba Street and West Liberty Avenue Project. Aaron Concrete Contrac..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.682137808678,
+     30.507698086502
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "410 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 302 W. Main Street, HP24-000008. G.2 Consider a presentation and action regarding ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.682095098579,
+     30.507589564111
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "411 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2017-09-14",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.682095098579,
+     30.507589564111
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "411 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 302 W. Main Street, HP24-000008. G.2 Consider a presentation and action regarding ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679896284163,
+     30.51120903336
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "420 N MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2017-08-24",
+    "mentions": 2,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance annexing 42.538 acres of land being a portion of Sauls Ranch East, located south of Creek Bend Blvd and east of Wyoming Springs Dr..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.744979526085,
+     30.536692718811
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4400 SAM BASS RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2025-03-13",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: F.1 Consider a resolution approving an amendment to the Transportation Capital Improvements Program (TCIP) to increase funding for the following projects: CR 118 Widening, Gattis School R..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.714089472195,
+     30.523144731299
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2401 CREEK BEND CIR, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 3,
+    "sample": "ORDINANCES: I.1 Consider an ordinance annexing 52.59 acres of right-of way, collectively known as the \"Northeast Loop,\" comprised of Chandler Road, CR 100, CR 118, and CR 119. (First Reading)* I.2 Con..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.680211051931,
+     30.511889193871
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 N MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-10-08",
+    "mentions": 2,
+    "sample": "RESOLUTIONS: G.1 Consider a resolution authorizing the Mayor to delegate authorization to the City Manager to timely execute one or more electric power supply contracts with Retail Electric Provider(s..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.706341574811,
+     30.53253851793
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2601 W OLD SETTLER'S BLVD, ROUND ROCK, TX, 78681",
+    "exact": false,
+    "last": "2017-10-26",
+    "mentions": 1,
+    "sample": "ORDINANCES: I.1 Consider an ordinance amending the land use assumptions and capital improvements plans and the amendment of water and wastewater impact fees. (First Reading)(Requires Two Readings) I.2..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.665242109154,
+     30.485596853599
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 DELL WAY, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2025-08-28",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute a Guaranteed Price Amendment to the Construction Manager at Risk Standard Form of Agreement between the City and Hensel Phelps C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.688245918596,
+     30.537492244395
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2701 N MAYS ST, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2021-03-25",
+    "mentions": 3,
+    "sample": "RESOLUTIONS: G.1 Consider a resolution authorizing the Mayor to delegate authorization to the City Manager to timely execute one or more electric power supply contracts with Retail Electric Provider(s..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.642934959679,
+     30.496393928407
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2760 GATTIS SCHOOL RD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2025-07-10",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute Quantity Adjustment/Change Order No. 1 with Braun \u0026 Butler Construction, Inc. for the Fire Station No. 10 Project. H.2 Consider ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678143748564,
+     30.491317377924
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 OLD WEST DR, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2014-07-24",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Contract with Cia Lara and Crelyn Warner for the purchase of Lot 1 Block B of Creek Bend Phase 1, located at 2401 Creek Bend Circle for the extension of Creek Bend Dr. Fazzone Constructio..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.674807633734,
+     30.507457851544
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 S BURNET ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-04-11",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: G.1 Consider a resolution naming \"The Bluff\" field in Memorial Park the \"Big Boy Hester Family Field\" in honor of Gail \"Big Boy\" Hester. G.2 Consider a resolution authorizing the Mayor to..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679029515819,
+     30.508995956513
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 N MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2018-09-13",
+    "mentions": 1,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance annexing 42.538 acres of land being a portion of Sauls Ranch East, located south of Creek Bend Blvd and east of Wyoming Springs Dr..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.645843454761,
+     30.519960790801
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3004 PALM VALLEY RD, ROUND ROCK, TX, 78665",
+    "exact": false,
+    "last": "2014-03-27",
+    "mentions": 1,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance annexing 42.538 acres of land being a portion of Sauls Ranch East, located south of Creek Bend Blvd and east of Wyoming Springs Dr..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.67870817909,
+     30.508549307509
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-11-18",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.681027603421,
+     30.50801040031
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "302 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-05-21",
+    "mentions": 3,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 302 W. Main Street, HP24-000008. G.2 Consider a presentation and action regarding ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679225610791,
+     30.509457109898
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 W LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2018-09-13",
+    "mentions": 1,
+    "sample": "EXECUTIVE SESSION: related to the purchase of real property to wit: 102 N. Mays St., 105 W. Liberty Ave., 106 N. Mays St., and 103 W. Liberty., all in Round Rock, Texas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.671444469362,
+     30.51054282085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 S GEORGETOWN ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2019-10-15",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: for 104 S. Georgetown Avenue. E.2 TMP-0880 Consider an action regarding a Certificate of Appropriateness application for 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.671444469362,
+     30.51054282085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 S GEORGETOWN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2018-08-21",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: for an addition and garage at 104 S. Georgetown Street. E.2 HP-2018-037 Consider an action regarding a Certificate of Appropriateness for relocation of the servant's co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679044306994,
+     30.509508636019
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 E LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2013-10-24",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Plan Consultant Agreement and Work Made for Hire with Arsenal Brand, Inc. Application, and License Agreement. LLC for the 105 East Liberty Street Parking Lot Project. LLC for the Bowman R..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678689339398,
+     30.508554399317
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-10-21",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679244445686,
+     30.509451451346
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 W LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2018-09-13",
+    "mentions": 1,
+    "sample": "EXECUTIVE SESSION: related to the purchase of real property to wit: 102 N. Mays St., 105 W. Liberty Ave., 106 N. Mays St., and 103 W. Liberty., all in Round Rock, Texas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.67907286367,
+     30.509111743289
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 N MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2019-04-16",
+    "mentions": 2,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance annexing 42.538 acres of land being a portion of Sauls Ranch East, located south of Creek Bend Blvd and east of Wyoming Springs Dr..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.683151082267,
+     30.507477462069
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 N SAN SABA ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2022-05-17",
+    "mentions": 1,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance granting a partial tax exemption from ad valorem taxes for certain qualified historically significant properties. (First Reading)*..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677992695242,
+     30.506619610623
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 S MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2015-11-24",
+    "mentions": 1,
+    "sample": "ORDINANCES: J.1 Consider an ordinance adopting Amendment No. 1 to the FY 2021-2022 Operating Budget. (First Reading) (Requires Two Readings) J.2 Consider public testimony regarding, and an ordinance a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.690002350933,
+     30.515398831034
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10 CHISHOLM TRL, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2019-02-19",
+    "mentions": 2,
+    "sample": "ZONING: F.1 Consider public testimony regarding, and a recommendation concerning the request filed by the property Owner, [name withheld], for amendment No. 1 to Planned Unit Development No. 32 (Volge..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677931089792,
+     30.512455202522
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 N SHEPPARD ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2024-12-05",
+    "mentions": 2,
+    "sample": "EXECUTIVE SESSION: K.1 Consider Executive Session as authorized by §551.072 Government Code, related to the sale, and/or value of real property to wit: 1004 East Rock Cove, Round Rock, Texas. K.2 Con..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.690002350933,
+     30.515398831034
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10 CHISHOLM TRAIL RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2026-04-21",
+    "mentions": 1,
+    "sample": "ZONING: F.1 Consider public testimony regarding, and a recommendation concerning the request filed by the property Owner, [name withheld], for amendment No. 1 to Planned Unit Development No. 32 (Volge..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677214958926,
+     30.512574675204
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "512 N BURNET ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2024-12-05",
+    "mentions": 2,
+    "sample": "EXECUTIVE SESSION: K.1 Consider Executive Session as authorized by §551.072 Government Code, related to the sale, and/or value of real property to wit: 1004 East Rock Cove, Round Rock, Texas. K.2 Con..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678766829901,
+     30.508653553486
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-01-28",
+    "mentions": 6,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.604533136398,
+     30.562079328906
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "60 LIMMER LOOP, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2021-01-28",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution nominating a representative to fill a vacancy on the Williamson Central Appraisal District Board of Directors. H.2 Consider a resolution establishing a Council B..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.669493448243,
+     30.511246911325
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 COLLEGE ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2014-09-11",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Economic Development Corporation in amending the Transportation Capital Improvement Program (TCIP). Funding Agreement with the Texas Department of Transportation for the Railroad Crossing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.684646695551,
+     30.487151537556
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 BROKEN BOW DR, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2026-02-04",
+    "mentions": 1,
+    "sample": "ADMINISTRATIVE APPEAL: F.1 Consider an administrative appeal to the Zoning Administrator's interpretation of Section 2-26 of the Zoning and Development Code regarding building setbacks. The site is lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.675588613583,
+     30.492263995011
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 TOWER DR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-06-13",
+    "mentions": 10,
+    "sample": "EXECUTIVE SESSION: L.1 Consider Executive Session as authorized by §551.072, Government Code, related to the sale and/or value of real property to wit: 100 Tower Drive, Round Rock, Texas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.689077277851,
+     30.511156107399
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 CHISHOLM TRL, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2017-10-17",
+    "mentions": 1,
+    "sample": "ZONING: F.1 Consider public testimony regarding, and a recommendation concerning the request filed by the property Owner, [name withheld], for amendment No. 1 to Planned Unit Development No. 32 (Volge..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.613779229946,
+     30.525410588311
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 RED BUD LN, ROUND ROCK, TX, 78665",
+    "exact": false,
+    "last": "2019-01-10",
+    "mentions": 3,
+    "sample": "ORDINANCES: H.1 Consider public testimony regarding, and an ordinance zoning 25.053 acres located south of E. Old Settlers Boulevard on the east side of N. Red Bud Lane to the Planned Unit Development..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.689077277851,
+     30.511156107399
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 CHISHOLM TRAIL RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2020-03-17",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute a Memorandum of Understanding with RRTX Lake Creek Hotel, L.P. related to economic development incentives. H.2 Consider a resolu..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.667866904443,
+     30.566209903958
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 UNIVERSITY BLVD, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2019-05-23",
+    "mentions": 1,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.673765964633,
+     30.510944720388
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 E LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2026-04-21",
+    "mentions": 1,
+    "sample": "Liberty Avenue. F.2 Consider a presentation and action regarding a Certificate of Appropriateness HP26-004 at 2500"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.658336968225,
+     30.497279475126
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1004 EASTROCK COVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-12-05",
+    "mentions": 3,
+    "sample": "EXECUTIVE SESSION: K.1 Consider Executive Session as authorized by §551.072 Government Code, related to the sale, and/or value of real property to wit: 1004 East Rock Cove, Round Rock, Texas. K.2 Con..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.673389274758,
+     30.510045391023
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "607 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2026-07-21",
+    "mentions": 3,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.680354301282,
+     30.512472940069
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 FANNIN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-01-27",
+    "mentions": 1,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.67370757801,
+     30.510961263263
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "609 E LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2026-02-10",
+    "mentions": 3,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding proposed amendments to Certificate of Appropriateness HP25-010 at 609 E. Liberty Avenue."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.602474393776,
+     30.562185952763
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 LIMMER LOOP, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2023-12-07",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution nominating a representative to fill a vacancy on the Williamson Central Appraisal District Board of Directors. H.2 Consider a resolution establishing a Council B..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678651660013,
+     30.508564582934
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2019-04-16",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.676588982148,
+     30.509062422098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 S SHEPPARD ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2016-05-17",
+    "mentions": 1,
+    "sample": "PRESENTATIONS: Appropriateness for changes to the exterior, including foundation skirting, at 109 S. Sheppard Street. E.2 2016-3454 Consider a presentation and recommendation regarding applications fo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.668121952471,
+     30.511317710596
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1099 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-09-03",
+    "mentions": 1,
+    "sample": "ZONING: “Downtown is defined geographically beginning with the eastern edge of the northbound frontage road of Interstate Highway 35 where it crosses the approximate centerline of Brushy Creek, then..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679595490575,
+     30.511120240514
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 E ANDERSON AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-30",
+    "mentions": 1,
+    "sample": "SPECIAL EXCEPTION - PUBLIC HEARING/DISPOSITION: special exception to Chapter 46, Section 46-155.2 (b)(2), Code of Ordinances (2010 Edition), to allow for outdoor entertainment at 110 E. Anderson Avenu..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.682003145539,
+     30.507576165582
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 S HARRIS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 1,
+    "sample": "SPECIAL EXCEPTIONS: special exception in accordance with Part III - Zoning and Development Code, Section 10-53 of the City of Round Rock Code of Ordinances, for the purpose of allowing outdoor enterta..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.612888165038,
+     30.549551673996
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1104 JILLIAN CT, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2018-03-13",
+    "mentions": 1,
+    "sample": "ACTION ITEMS: 07 variance to allow a building encroachment in the rear setback of a single-family home in accordance with Section 46-100, Chapter 46 of the City of Round Rock Code of Ordinances, 2010 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.668032845977,
+     30.513669260672
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1116 E AUSTIN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2025-09-03",
+    "mentions": 1,
+    "sample": "ZONING: “Downtown is defined geographically beginning with the eastern edge of the northbound frontage road of Interstate Highway 35 where it crosses the approximate centerline of Brushy Creek, then..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678653791746,
+     30.508684104336
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2016-04-19",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678613980628,
+     30.50857476655
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2016-12-13",
+    "mentions": 4,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.675033273265,
+     30.518826425052
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "615 PALM VALLEY BLVD, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Lease/Purchase Agreement with Frost National Bank to lease/purchase various equipment. for strength equipment from Texas Marathon Fitness, Inc. for the Clay Madsen Recreation Center. Cons..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.675033273265,
+     30.518826425052
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "615 PALM VALLEY BLVD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2015-05-28",
+    "mentions": 3,
+    "sample": "Palm Valley Blvd. F.3 Consider a presentation and action regarding a Certificate of Appropriateness HP26-002 at 10 Chisholm Trail Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.672560872565,
+     30.514651029179
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 PECAN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2022-05-12",
+    "mentions": 2,
+    "sample": "RESOLUTIONS: I.1 Consider a resolution authorizing the Mayor to execute a Lease Estoppel Certificate and Agreement with Zions Bancorporation, N.A. DBA Amegy Bank and Round Rock Baseball Club LP. I.2 C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.672384228046,
+     30.510439704686
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "702 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2018-10-15",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.672372109039,
+     30.510443188901
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "704 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2018-12-05",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.592398530255,
+     30.56212687607
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "705 LIMMER LOOP, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2024-06-13",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution nominating a representative to fill a vacancy on the Williamson Central Appraisal District Board of Directors. H.2 Consider a resolution establishing a Council B..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.671699977443,
+     30.511665882757
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "802 E LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2021-08-17",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding proposed amendments to Certificate of Appropriateness HP25-010 at 609 E. Liberty Avenue."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.671818956364,
+     30.518568154324
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "802 PALM VALLEY BLVD, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-06-26",
+    "mentions": 1,
+    "sample": "ORDINANCES: G.1 Consider public testimony regarding, and an ordinance approving an amendment to the Comprehensive Plan 2030 to modify the Future Land Use Map to allow commercial development on 3.86 ac..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.671656546938,
+     30.51155757203
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "803 E LIBERTY AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-02-20",
+    "mentions": 4,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding proposed amendments to Certificate of Appropriateness HP25-010 at 609 E. Liberty Avenue."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.691589763885,
+     30.542096303315
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "811 PALOMA DR, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2023-12-07",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute an Onsite Service Agreement with CareATC, Inc. for the operation of the City's medical clinic. H.2 Consider a resolution authori..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678634952054,
+     30.508689196144
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2015-07-09",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678616112362,
+     30.508694287952
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2024-05-21",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678597272669,
+     30.508699379761
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2016-10-18",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678557461551,
+     30.508590041975
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2017-02-21",
+    "mentions": 4,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.666711028417,
+     30.511770322823
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1201 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-09-03",
+    "mentions": 1,
+    "sample": "ZONING: “Downtown is defined geographically beginning with the eastern edge of the northbound frontage road of Interstate Highway 35 where it crosses the approximate centerline of Brushy Creek, then..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.693463157255,
+     30.511666207307
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1205 ROUND ROCK AVE, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2025-08-14",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: I.1 Consider a resolution authorizing the Mayor to execute a Purchase and Sale Agreement with Ascension Seton for property to construct Fire Station No. 11. I.2 Consider a request from [n..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.66515275438,
+     30.512342300482
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1280 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-09-03",
+    "mentions": 1,
+    "sample": "ZONING: “Downtown is defined geographically beginning with the eastern edge of the northbound frontage road of Interstate Highway 35 where it crosses the approximate centerline of Brushy Creek, then..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.689513007016,
+     30.511188228644
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "901 ROUND ROCK AVE, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2016-03-15",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: I.1 Consider a resolution authorizing the Mayor to execute a Purchase and Sale Agreement with Ascension Seton for property to construct Fire Station No. 11. I.2 Consider a request from [n..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.676081606838,
+     30.516913507756
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "910 HERITAGE CENTER CIR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2019-05-23",
+    "mentions": 4,
+    "sample": "EXECUTIVE SESSION: Code, related to the sale and/or value of real property to wit: 900 and 910 Heritage Center Circle, 100 Tower Drive, and 209-211 Brown Street, Round Rock, Texas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.66872202787,
+     30.538730862152
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1499 E OLD SETTLERS BLVD, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2018-12-19",
+    "mentions": 1,
+    "sample": "ZONING: F.1 Consider public testimony regarding, and a recommendation concerning the request filed by Armbrust \u0026 Brown PLLC on behalf of the property owner, Performance Services Real Estate 7 LLC, for..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.676932645054,
+     30.500188222938
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "150 MAYS CROSSING DR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-01-23",
+    "mentions": 1,
+    "sample": "PUBLIC HEARINGS: multi-family housing development located at 150 Mays Crossing Drive."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.64518365112,
+     30.497997616006
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1501 LISA RAE DR, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2025-06-12",
+    "mentions": 1,
+    "sample": "ORDINANCES: I.1 Consider public testimony regarding, and an ordinance annexing 2.673 acres of land being a portion of Nelson tract, generally located south of Westinghouse Road and west of CR 110. (Fi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.701483320778,
+     30.519129942517
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1525 SAM BASS RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2019-07-11",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: F.1 Consider a resolution approving an amendment to the Transportation Capital Improvements Program (TCIP) to increase funding for the following projects: CR 118 Widening, Gattis School R..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.613277897447,
+     30.500756005071
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1551 RED BUD LN, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-04-23",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute Quantity Adjustment/Change Order No. 1 with Braun \u0026 Butler Construction, Inc. for the Fire Station No. 10 Project. H.2 Consider ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.635996098753,
+     30.542951401427
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16 BRENDA LN, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2023-09-28",
+    "mentions": 2,
+    "sample": "EXECUTIVE SESSION: L.1 Consider Executive Session as authorized by §551.072, Government Code, related to the purchase and/or value of real property to wit: 16 Brenda Lane, Round Rock, Texas. L.2 Cons..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.613465139999,
+     30.504116882554
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1612 RED BUD LN, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2015-11-12",
+    "mentions": 3,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute Quantity Adjustment/Change Order No. 1 with Braun \u0026 Butler Construction, Inc. for the Fire Station No. 10 Project. H.2 Consider ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.702918808336,
+     30.520815295899
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1651 SAM BASS RD, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2020-03-12",
+    "mentions": 2,
+    "sample": "RESOLUTIONS: F.1 Consider a resolution approving an amendment to the Transportation Capital Improvements Program (TCIP) to increase funding for the following projects: CR 118 Widening, Gattis School R..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.660289389054,
+     30.496327032307
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1700 GATTIS SCHOOL RD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute Quantity Adjustment/Change Order No. 1 with Braun \u0026 Butler Construction, Inc. for the Fire Station No. 10 Project. H.2 Consider ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.674166457001,
+     30.494155460826
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1710 CUSHING PARK DR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-01-23",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Inc. for the Reuse Water Transmission Main - Phase 2 Project. Clinic Services with Healthstat, Inc. and an accompanying Business Associate Agreement. Order No.1 with Patin Construction, L..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.674891420452,
+     30.494494364841
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1711 CUSHING DR, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2014-12-04",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Municipal Code Corporation for periodic codification, maintenance, publication, and update services related to the City's Code of Ordinances. \"Open House\" signs in certain city-owned righ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.675684794851,
+     30.494268226061
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1717 S MAYS ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2016-01-28",
+    "mentions": 1,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.658331751832,
+     30.4962662093
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1800 GATTIS SCHOOL RD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-12-18",
+    "mentions": 2,
+    "sample": "RESOLUTIONS: H.1 Consider a resolution authorizing the Mayor to execute Quantity Adjustment/Change Order No. 1 with Braun \u0026 Butler Construction, Inc. for the Fire Station No. 10 Project. H.2 Consider ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.681271560203,
+     30.490920528897
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1991 RAWHIDE DR, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2021-12-16",
+    "mentions": 3,
+    "sample": "ORDINANCES: I.1 Consider public testimony regarding, and an ordinance amending the Zoning and Development Code, Chapter 4, Article I, Section 4-14 of the Code of Ordinances (2018 edition), regarding i..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.678394580262,
+     30.5107781061
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 E AUSTIN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-04-09",
+    "mentions": 1,
+    "sample": "ORDINANCES: Operating Budget. (First Reading)(Requires Two Readings) of land located on the west side of N. Nelson St. between E. Austin Ave. and E. Liberty Ave. from the SF-2 (Single Family - Standar..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.680103357656,
+     30.508854163391
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 ROUND ROCK AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2024-11-19",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: I.1 Consider a resolution authorizing the Mayor to execute a Purchase and Sale Agreement with Ascension Seton for property to construct Fire Station No. 11. I.2 Consider a request from [n..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.684986528061,
+     30.530022089874
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2004 ENTERPRISE DR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "ORDINANCES: Round Rock. (Second Reading) the City of Round Rock. (Second Reading) of land located at 212 Commerce Boulevard and 217 Commerce Cove from zoning district LI (Light Industrial) to zoning d..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.685024406643,
+     30.530108177578
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2008 ENTERPRISE DR, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "ORDINANCES: Round Rock. (Second Reading) the City of Round Rock. (Second Reading) of land located at 212 Commerce Boulevard and 217 Commerce Cove from zoning district LI (Light Industrial) to zoning d..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.681250957877,
+     30.48312746469
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 SUNDANCE PKWY, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2018-05-10",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Contract with Suzanne Shepard LLC and Frontera Pads Ltd for 2.00-acres of land located at 201 Sundance Parkway. Amendment to the Development Agreement with NNP -Teravista LLC. Agreement w..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.652753804284,
+     30.571822869061
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2017 UNIVERSITY BLVD, ROUND ROCK, TX, 78665",
+    "exact": false,
+    "last": "2019-06-13",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Order to Safeware, Inc. for the purchase of ballistic helmets and helmet bags. Consulting Services Agreement with Avenu Insights and Analytics for Hotel Occupancy Tax analysis and audit s..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.673958927805,
+     30.511029503285
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 N STONE ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2022-05-17",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 405 E. Main Street, HP25-007. G.2 Consider a presentation and action regarding a C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.686882993547,
+     30.531729388314
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 COMMERCE BLVD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "ORDINANCES: Round Rock. (Second Reading) the City of Round Rock. (Second Reading) of land located at 212 Commerce Boulevard and 217 Commerce Cove from zoning district LI (Light Industrial) to zoning d..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677659000316,
+     30.508838267098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2015-10-20",
+    "mentions": 3,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679928826802,
+     30.508191380504
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2015-07-21",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677680973454,
+     30.50895259949
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "204 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2014-03-18",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677661881789,
+     30.508957938684
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "206 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2024-02-20",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.673844251311,
+     30.511097056687
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "207 N STONE ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2025-04-21",
+    "mentions": 2,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 405 E. Main Street, HP25-007. G.2 Consider a presentation and action regarding a C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679417752852,
+     30.512912412218
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 FANNIN AVE, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2022-09-22",
+    "mentions": 2,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.685570266535,
+     30.560021421368
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "325 UNIVERSITY BLVD, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2015-09-24",
+    "mentions": 1,
+    "sample": "CONSENT AGENDA: All items listed under the Consent Agenda are considered to be routine by the City Council and will be enacted by one motion. There will be no separate discussion of these items unless..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.634304862285,
+     30.524344956032
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3260 E PALM VALLEY BLVD, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2026-01-22",
+    "mentions": 1,
+    "sample": "ORDINANCES: G.1 Consider public testimony regarding, and an ordinance approving an amendment to the Comprehensive Plan 2030 to modify the Future Land Use Map to allow commercial development on 3.86 ac..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.679141768051,
+     30.491254227755
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "330 OLD WEST DR, ROUND ROCK, TX, 78681",
+    "exact": true,
+    "last": "2014-07-24",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: Contract with Cia Lara and Crelyn Warner for the purchase of Lot 1 Block B of Creek Bend Phase 1, located at 2401 Creek Bend Circle for the extension of Creek Bend Dr. Fazzone Constructio..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.633293911619,
+     30.524768387784
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3300 E PALM VALLEY BLVD, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2025-04-21",
+    "mentions": 3,
+    "sample": "ORDINANCES: G.1 Consider public testimony regarding, and an ordinance approving an amendment to the Comprehensive Plan 2030 to modify the Future Land Use Map to allow commercial development on 3.86 ac..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.634921548591,
+     30.547062430059
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3481 E OLD SETTLERS BLVD, ROUND ROCK, TX, 78665",
+    "exact": true,
+    "last": "2023-04-27",
+    "mentions": 1,
+    "sample": "RESOLUTIONS: G.1 Consider a resolution authorizing the Mayor to execute a Commercial Contract with Michael Scott and Martha Turner Smith for the purchase of a 1.0 acre tract of land located at 3481 Ea..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.68045112382,
+     30.506916159877
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 S BROWN ST, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2019-06-27",
+    "mentions": 5,
+    "sample": "EXECUTIVE SESSION: Code, related to the sale and/or value of real property to wit: 100 Tower Drive, and 209-211 Brown Street, Round Rock, Texas."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.680004083137,
+     30.508168803605
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2017-10-12",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 302 W. Main Street, HP24-000008. G.2 Consider a presentation and action regarding ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.67559515717,
+     30.509544920973
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2021-10-19",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.68576433143,
+     30.532203192816
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 COMMERCE BLVD, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2014-09-25",
+    "mentions": 1,
+    "sample": "ORDINANCES: Round Rock. (Second Reading) the City of Round Rock. (Second Reading) of land located at 212 Commerce Boulevard and 217 Commerce Cove from zoning district LI (Light Industrial) to zoning d..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.675515908583,
+     30.509446606219
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "405 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2025-04-21",
+    "mentions": 11,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677604606795,
+     30.508973956266
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2023-12-12",
+    "mentions": 7,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.680066634808,
+     30.508271377799
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 W MAIN ST, ROUND ROCK, TX, 78664",
+    "exact": true,
+    "last": "2020-12-08",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: G.1 Consider a presentation and action regarding a Certificate of Appropriateness for 302 W. Main Street, HP24-000008. G.2 Consider a presentation and action regarding ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.677566423466,
+     30.508984634653
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "216 E MAIN AVE, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2023-08-15",
+    "mentions": 1,
+    "sample": "CERTIFICATE OF APPROPRIATENESS: F.1 Consider a presentation and action regarding Certificate of Appropriateness application HP26-007 at 607 E. Main Street."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.685681519596,
+     30.532107217192
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "217 COMMERCE BLVD, ROUND ROCK, TX, 78664",
+    "exact": false,
+    "last": "2020-12-17",
+    "mentions": 3,
+    "sample": "RESOLUTIONS: G.1 Consider a resolution authorizing the Mayor to execute the Second Amendment to Economic Development Agreement with Stonemill Hospitality, LLC. G.2 Consider a resolution authorizing th..."
+   }
+  }
+ ]
+}

@@ -1,0 +1,5598 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.375798654859,
+     30.353443407115
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "902 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-02-28",
+    "mentions": 1,
+    "sample": "CALL TO ORDER – ROLL CALL: The Chair called the meeting to order at 6:30 P.M. at the Library Annex (Civic Center) located at 404 N. Main St., Elgin, TX. Dorothy McCarther, David Lanford and Scott Ma..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.3743558442,
+     30.355564522262
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "905 MARVINS COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-01-04",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.355867581827,
+     30.342563425579
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "928 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-06-28",
+    "mentions": 1,
+    "sample": "E. Brenham St./Old McDade Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364278269767,
+     30.340652066646
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "510 MATIN LUTHER KING, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-08-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364022377051,
+     30.339462576372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 MARTIN LUTHER KING BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-05-05",
+    "mentions": 1,
+    "sample": "400 Blk E. Brenham St./Old McDade Rd. (to Allison Cv.) 6 speed cushions (2 hump areas) in the locations as recommended in Letter 5 400 Blk E. Brenham St./Old McDade Rd. (to Allison Cv.) and 2 Stop sig..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364473342414,
+     30.346398841232
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "515 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-05-01",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370839071421,
+     30.348515491372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "98 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-09-06",
+    "mentions": 2,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.404417237821,
+     30.317607793186
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "523 UPPER ELGIN RIVER RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.362383798288,
+     30.345632351994
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "534 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 4,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371479408007,
+     30.350044808659
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 135,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.372028225157,
+     30.351689318455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-12-04",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369267905954,
+     30.344968992795
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "311 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-09-27",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.362447781231,
+     30.345531941283
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367439876589,
+     30.340012387466
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-21",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371357868033,
+     30.350092266741
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "313 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-11-03",
+    "mentions": 2,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.362989652871,
+     30.338752956356
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "605 MADISON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-06-15",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West West Cleveland Street Central Avenue Lexington Road CC 3/7/17 - Page 99 Texas State Highway 95 North Taylor Road Removed fallen limb 100 block of West Cleveland Street Tri..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.385645073293,
+     30.357159125485
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "317 MCCLENDON DR, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-06-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367398087196,
+     30.339895494036
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "611 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-11-03",
+    "mentions": 2,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.385645073293,
+     30.357159125485
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "317 MCCLENDON DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-08-16",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.361663481779,
+     30.345290506819
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "614 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-09-06",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.392986148687,
+     30.356836426402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "319 GETTYSBURG LOOP, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.363056688585,
+     30.338564208532
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "618 MADISON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 4,
+    "sample": "S. Highway 290 East and West West Cleveland Street Central Avenue Lexington Road CC 3/7/17 - Page 99 Texas State Highway 95 North Taylor Road Removed fallen limb 100 block of West Cleveland Street Tri..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366175789298,
+     30.345733772591
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "319 MARTIN LUTHER KING BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.375509032237,
+     30.359882995744
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "618 MOGONYE LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.375445395497,
+     30.359983574656
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "619 MOGONYE LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-04-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370582144483,
+     30.347896656481
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "32 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-27",
+    "mentions": 2,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368450877337,
+     30.356899920467
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "621 LEXINGTON RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-05-03",
+    "mentions": 1,
+    "sample": "Case #20230185: Designation of Unsafe Buildings under Chapter 6-57, City Code for property owned by [name withheld] (W \u0026 O, Block 1, Lot 1 C (FR) a.k.a. 112 Lexington Road) and action to be taken by t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.423744162307,
+     30.329264182656
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "644 MONKEY RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-01",
+    "mentions": 1,
+    "sample": "The City Council hereby finds and declares that written notice of the date, CHRIS CANNON, Mayor City of Elgin, Texas Amelia Sanchez, City Secretary Date: October 2, 2017 To: Mayor and City Council Com..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371243144038,
+     30.346481684992
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-08-07",
+    "mentions": 6,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.328062620978,
+     30.31796755462
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 CHRISTENSEN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-10-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.374842416335,
+     30.354218960402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 TAYLOR RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-02-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370589930147,
+     30.347915409053
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "34 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-01-26",
+    "mentions": 2,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.323077903987,
+     30.390931099843
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "682 PLEASANT GROVE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371277026189,
+     30.34953312623
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-23",
+    "mentions": 5,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.379708038347,
+     30.34346935042
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 BULL RUN RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2023-07-24",
+    "mentions": 5,
+    "sample": "Project #202300004: An ordinance granting a specific use for expansion of a day care center on a neighboring lot \u0026 modification of an existing specific use for a day care center (Ordinance 2019- 04-02..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.379708038347,
+     30.34346935042
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 BULL RUN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-15",
+    "mentions": 3,
+    "sample": "Discussion – David Lanford asked how many students would be added with the new building. Andrea Navarro, responded that the new building would house 180 students and the existing building houses 81 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371278603997,
+     30.346470892831
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "215 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-06-05",
+    "mentions": 5,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367013653151,
+     30.338517205539
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "710 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-09",
+    "mentions": 1,
+    "sample": "Suggestions for Texas Main Street Center (list suggestions on services or training topics; new resources; questions):"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.374765312868,
+     30.362341932088
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "712 TAYLOR RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-10-01",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369976050518,
+     30.347797760637
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "22 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-07-06",
+    "mentions": 1,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.397949210727,
+     30.327130185719
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "367 UPPER ELGIN RIVER RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2015-07-07",
+    "mentions": 1,
+    "sample": "Proposed annexation by the City of Elgin, Texas and the proposed service plans the city will provide in the area upon annexation. Gary Cooke, Planning and Development Director attending: Neil Stone, P..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.374075156503,
+     30.337689200795
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "720 W CLEVELAND ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-08-06",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.375997148879,
+     30.344440963074
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "222 KENNEDY ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-06-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.315189053463,
+     30.393419821644
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "223 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2020-09-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.329781445628,
+     30.302433466913
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 ARBORS CIR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-02-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.396637415484,
+     30.342531780394
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "228 LITTIG RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-12-06",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.344577087639,
+     30.278729500721
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "229 HICKORY DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-12-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365084568375,
+     30.322207123457
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "167 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37166526886,
+     30.350514721093
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-07-07",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370400148428,
+     30.347798038576
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "17 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "Discussion and possible action to appoint/re-appoint members to Committees/Commissions with expiring terms. Elgin Main Street Board Historic Review Board Board of Adjustments Building Standards Commis..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.373265230707,
+     30.346128278239
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "403 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-08-22",
+    "mentions": 2,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.372160941886,
+     30.318110500935
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "231 MCVAY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371673529343,
+     30.350535606091
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "404 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 65,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370370411923,
+     30.32209667569
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "170 MCVAY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365941865224,
+     30.319054966576
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "231 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369745985851,
+     30.351731359926
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "405 N AVE E, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2019-03-05",
+    "mentions": 1,
+    "sample": "Open Public Hearing – The public hearing was opened at 6:58 PM and Linnelle Wilson of 1200 North Avenue C stated that she heard from some church members that they were going to build a school on the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366800766052,
+     30.347330628974
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "405 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-09-03",
+    "mentions": 1,
+    "sample": "E. Brenham St./Old McDade Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.372396176994,
+     30.317698655883
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "232 MCVAY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365543806856,
+     30.344414781078
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "408 E ALAMO ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "Project #202300082: Zoning Variance to Sec 46-265 to reduce the minimum depth of the front yard along East Alamo Street to zero over the existing driveway and the side yard adjacent to 102 East Alamo ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.450637791783,
+     30.289940170657
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "23203 INGRAM DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369882894223,
+     30.351723734494
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "408 N AVE E, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2016-05-03",
+    "mentions": 1,
+    "sample": "Open Public Hearing – The public hearing was opened at 6:58 PM and Linnelle Wilson of 1200 North Avenue C stated that she heard from some church members that they were going to build a school on the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37317281664,
+     30.354610353974
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "802 N AVE E, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-09-15",
+    "mentions": 2,
+    "sample": "Open Public Hearing – The public hearing was opened at 6:58 PM and Linnelle Wilson of 1200 North Avenue C stated that she heard from some church members that they were going to build a school on the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370551001823,
+     30.347821646191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "24 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 2,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.398123228115,
+     30.324196734185
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "409 UPPER ELGIN RIVER RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2015-07-07",
+    "mentions": 1,
+    "sample": "Proposed annexation by the City of Elgin, Texas and the proposed service plans the city will provide in the area upon annexation. Gary Cooke, Planning and Development Director attending: Neil Stone, P..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365188199583,
+     30.321984796115
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "171 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366556511508,
+     30.327808350583
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "172 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364430435113,
+     30.343233508076
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "410 MADISON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-11-15",
+    "mentions": 2,
+    "sample": "S. Highway 290 East and West West Cleveland Street Central Avenue Lexington Road CC 3/7/17 - Page 99 Texas State Highway 95 North Taylor Road Removed fallen limb 100 block of West Cleveland Street Tri..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37088285985,
+     30.360901493064
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "804 SAVANNAH COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.330623950666,
+     30.356290052393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "174 BLISARD RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-01-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365264807204,
+     30.321743197158
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "175 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364305699746,
+     30.343272783704
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "411 MADISON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-01",
+    "mentions": 3,
+    "sample": "S. Highway 290 East and West West Cleveland Street Central Avenue Lexington Road CC 3/7/17 - Page 99 Texas State Highway 95 North Taylor Road Removed fallen limb 100 block of West Cleveland Street Tri..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366167815251,
+     30.333297174319
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "176 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370374036154,
+     30.321899241724
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "176 MCVAY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.402711394711,
+     30.319254624541
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "242 MONKEY RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2017-10-10",
+    "mentions": 1,
+    "sample": "The City Council hereby finds and declares that written notice of the date, CHRIS CANNON, Mayor City of Elgin, Texas Amelia Sanchez, City Secretary Date: October 2, 2017 To: Mayor and City Council Com..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366133130532,
+     30.346082685843
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "415 E BRENHAM ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West West Cleveland Street Central Avenue Lexington Road CC 3/7/17 - Page 99 Texas State Highway 95 North Taylor Road Removed fallen limb 100 block of West Cleveland Street Tri..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366430946707,
+     30.327758030055
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "176 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-11-05",
+    "mentions": 3,
+    "sample": "Proposed annexation by the City of Elgin, Texas and the proposed service plans the city will provide in the area upon annexation. Gary Cooke, Planning and Development Director and David McMurray, Gene..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.302581968213,
+     30.317184692564
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "178 MONROE LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.374975022038,
+     30.35305682196
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "806 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-10-01",
+    "mentions": 1,
+    "sample": "Discussion and possible action to appoint/re-appoint members to Committees/Commissions with expiring terms. Elgin Main Street Board Historic Review Board Board of Adjustments Building Standards Commis..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366133130532,
+     30.346082685843
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "415 E BRENHAM ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367155469183,
+     30.335676975789
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "808 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-07-07",
+    "mentions": 1,
+    "sample": "Suggestions for Texas Main Street Center (list suggestions on services or training topics; new resources; questions):"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.340841403917,
+     30.364208982466
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "244 PLEASANT GROVE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.393274031107,
+     30.357578340359
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "415 GETTYSBURG LOOP, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-12-01",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.373217677794,
+     30.35463157209
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "810 N AVE E, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-07-03",
+    "mentions": 1,
+    "sample": "Open Public Hearing – The public hearing was opened at 6:58 PM and Linnelle Wilson of 1200 North Avenue C stated that she heard from some church members that they were going to build a school on the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370527644829,
+     30.347765388474
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-07-28",
+    "mentions": 1,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369939454657,
+     30.34768642946
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "25 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-06-04",
+    "mentions": 2,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370527644829,
+     30.347765388474
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-23",
+    "mentions": 10,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.393274031107,
+     30.357578340359
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "415 GETTYSBURG LOOP, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388890531431,
+     30.356674788616
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "127 VICKSBURG COVE, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-07-03",
+    "mentions": 1,
+    "sample": "Consideration of a request to authorize the City Manager to negotiate a contract for engineering services with the highest ranked firm and/or consecutively ranked firms for engineering services for Te..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370430045381,
+     30.347870048455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "25 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-11-17",
+    "mentions": 6,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366626728268,
+     30.359745065742
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "813 LEXINGTON RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2019-05-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.359884767971,
+     30.344314971091
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "813 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-06-06",
+    "mentions": 5,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.345517850283,
+     30.282425349727
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "128 FOREST DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365429143673,
+     30.321251617525
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "183 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36861582653,
+     30.34284539836
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "422 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368152078138,
+     30.32859304387
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "128 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.419147429213,
+     30.359087180944
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18304 WILLOW SAGE LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-05-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.359663323386,
+     30.344340229624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "820 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.436693885471,
+     30.346121931175
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12812 WOOD LILY TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-11-16",
+    "mentions": 3,
+    "sample": "The City Council hereby finds and declares that written notice of the date, CHRIS CANNON, Mayor City of Elgin, Texas Amelia Sanchez, City Secretary Date: October 2, 2017 To: Mayor and City Council Com..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.420080287076,
+     30.356057828644
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18316 CRESTWIND LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.372896077,
+     30.344042047778
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "423 W BRENHAM ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-04-07",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370546942752,
+     30.361223162532
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "823 SAVANNAH COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358767817578,
+     30.345678463177
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "129 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370558787488,
+     30.347840398764
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "26 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-04-04",
+    "mentions": 5,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.326282797529,
+     30.301544352957
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "129 KINGWOOD DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.330863930033,
+     30.355915579113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "184 BLISARD RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-01-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370506538277,
+     30.361290503321
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "827 SAVANNAH COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.384108079054,
+     30.344387574085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "839 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-09-27",
+    "mentions": 3,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.421168340662,
+     30.384586350661
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18401 CARLSON LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-03-27",
+    "mentions": 1,
+    "sample": "Avenue F: Two (2) repairs Four (4) asphalt level-ups County Line Road: Multiple asphalt level-ups from Raymond Johnson Road to Carlson Lane Trees and Brush: Trimmed brush on Fisher Street Trimmed low ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.418493723133,
+     30.355172143017
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18413 CRESTWIND COVE, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-07-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370628858471,
+     30.348009171916
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "44 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-04-19",
+    "mentions": 1,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370385199952,
+     30.347762033637
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.42061568054,
+     30.384326032208
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18501 CARLSON LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-08-22",
+    "mentions": 1,
+    "sample": "Avenue F: Two (2) repairs Four (4) asphalt level-ups County Line Road: Multiple asphalt level-ups from Raymond Johnson Road to Carlson Lane Trees and Brush: Trimmed brush on Fisher Street Trimmed low ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364976852267,
+     30.317775829421
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "273 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.403577917251,
+     30.376520587219
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18512 CARLSON LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-06-06",
+    "mentions": 4,
+    "sample": "Avenue F: Two (2) repairs Four (4) asphalt level-ups County Line Road: Multiple asphalt level-ups from Raymond Johnson Road to Carlson Lane Trees and Brush: Trimmed brush on Fisher Street Trimmed low ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370566573153,
+     30.347859151336
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "28 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-04",
+    "mentions": 8,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.345548662239,
+     30.379087895074
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "446 ROEMER RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.378737717059,
+     30.358662099443
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1305 MEADOW COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370407622666,
+     30.347816041046
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-06-16",
+    "mentions": 12,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.423258266794,
+     30.353002485787
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13211 KLAUS LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-01-24",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.428749228719,
+     30.322530381834
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19025 LITTIG RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.326906146334,
+     30.298979565318
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "286 ARBORS CIR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-07-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.395835773274,
+     30.360288824085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "133 BLUE RIDGE TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36709756483,
+     30.329907641473
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "133 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.328497077496,
+     30.311426414306
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "136 SPENCE LN, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370535430494,
+     30.347784141046
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "20 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-07-28",
+    "mentions": 1,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370444993857,
+     30.347906053394
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "29 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-05-03",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.328497077496,
+     30.311426414306
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "136 SPENCE LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370535430494,
+     30.347784141046
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "20 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-05",
+    "mentions": 3,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.406672130311,
+     30.360645570531
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13704 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-23",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371470653728,
+     30.34729592992
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 DEPOT ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2023-09-19",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.336708059637,
+     30.298130783558
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "499 ARBORS CIR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.406655134155,
+     30.360672231165
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13708 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-06-06",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371589115086,
+     30.34649789832
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-01",
+    "mentions": 4,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370290353661,
+     30.342147621931
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 EL PASO ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-04-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.375992363042,
+     30.357403992829
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1109 ROBIN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-10-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.329505815219,
+     30.357781717201
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "139 BLISARD RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371470653728,
+     30.34729592992
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 10,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.363149681048,
+     30.356143261818
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 BUTLER LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-02-06",
+    "mentions": 1,
+    "sample": "REVIEW AND MAKE POSSIBLE RECOMMENDATIONS TO THE ELGN CITY COUNCIL ON A ZONING CHANGE SUBMITTED BY [name withheld], OWNER OF THE PROPERTY LOCATED IN ABS A20 THOMAS CHRISTIAN, 0.647 ACRES, 832 EAST 2ND ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369937045442,
+     30.34781264807
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-01-03",
+    "mentions": 2,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367625470564,
+     30.343819442159
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 E ALAMO ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "Project #202300082: Zoning Variance to Sec 46-265 to reduce the minimum depth of the front yard along East Alamo Street to zero over the existing driveway and the side yard adjacent to 102 East Alamo ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.391395322029,
+     30.34642866324
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 CATES COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388941085581,
+     30.348540459974
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 JIM DANDY DR, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.393346095295,
+     30.350933395077
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 ROY RIVERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-10-15",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.394212526874,
+     30.348612991073
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 ROY RIVERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.39511187562,
+     30.344085511695
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 SARANAC DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-02-28",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A FINAL PLAT SUBMITTED BY CARLSON, BRIGANCE AND DOERING, INC. FOR SF DEVELOPMENT INC., OWNER OF THE PROPERTY LOCATED IN ABS A59 ELIZABETH STANDIFER, TRACT 1FR, AND OUT OF 53...."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370787065651,
+     30.348724124458
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-08-06",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370512073499,
+     30.347727883329
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-05",
+    "mentions": 5,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371154494141,
+     30.346508665393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-04",
+    "mentions": 6,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.40259082575,
+     30.358778964648
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "506 BLANCO WOODS BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-07-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369829297021,
+     30.346386485003
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-05-26",
+    "mentions": 1,
+    "sample": "Suggestions for Texas Main Street Center (list suggestions on services or training topics; new resources; questions):"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366907580827,
+     30.330971078759
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "140 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371126574527,
+     30.349507486823
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-07",
+    "mentions": 11,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.31752147946,
+     30.306082325444
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "292 SPENCE LN, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2017-10-10",
+    "mentions": 1,
+    "sample": "The City Council hereby finds and declares that written notice of the date, CHRIS CANNON, Mayor City of Elgin, Texas Amelia Sanchez, City Secretary Date: October 2, 2017 To: Mayor and City Council Com..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36927155355,
+     30.355861737182
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "506 LEXINGTON RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-21",
+    "mentions": 6,
+    "sample": "Case #20230185: Designation of Unsafe Buildings under Chapter 6-57, City Code for property owned by [name withheld] (W \u0026 O, Block 1, Lot 1 C (FR) a.k.a. 112 Lexington Road) and action to be taken by t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.403913764062,
+     30.365190536531
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14000 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-03-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367688632353,
+     30.328224273131
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 3,
+    "sample": "Proposed annexation by the City of Elgin, Texas and the proposed service plans the city will provide in the area upon annexation. Gary Cooke, Planning and Development Director and David McMurray, Gene..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364024020009,
+     30.339477489381
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 MARTIN LUTHER KING BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-06-02",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.378663637574,
+     30.354802046804
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1112 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-05-02",
+    "mentions": 2,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364024020009,
+     30.339477489381
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 MARTIN LUTHER KING BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-06-02",
+    "mentions": 2,
+    "sample": "400 Blk E. Brenham St./Old McDade Rd. (to Allison Cv.) 6 speed cushions (2 hump areas) in the locations as recommended in Letter 5 400 Blk E. Brenham St./Old McDade Rd. (to Allison Cv.) and 2 Stop sig..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.376156349829,
+     30.357638184246
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1116 ROBIN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 10,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.373896808821,
+     30.341799449777
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 W ALAMO ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-11-03",
+    "mentions": 2,
+    "sample": "Proposed zoning change request from [name withheld] for Elgin New Life Baptist Fellowship, the owners of the property located at 509 W Alamo Street, A18 Jonathan Burleson, Tract 1 \u0026 2, Acres 2.670, Ci..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370574045836,
+     30.347579673193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-23",
+    "mentions": 8,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.397124702698,
+     30.331017186999
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "298 UPPER ELGIN RIVER RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-08-01",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36523597123,
+     30.335018021336
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388924260117,
+     30.34626135814
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 INSIDER LOOP, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.403120964419,
+     30.360177197541
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 KENDALL COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.372814234247,
+     30.350604904389
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 LEXINGTON RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-05",
+    "mentions": 3,
+    "sample": "Case #20230185: Designation of Unsafe Buildings under Chapter 6-57, City Code for property owned by [name withheld] (W \u0026 O, Block 1, Lot 1 C (FR) a.k.a. 112 Lexington Road) and action to be taken by t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.344120660736,
+     30.390041138869
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1410 RED TOWN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371598876535,
+     30.346494927444
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370574358818,
+     30.347877903908
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "30 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 5,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370923945249,
+     30.3487126539
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-23",
+    "mentions": 3,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.405990448507,
+     30.372962528282
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14105 BOOMTOWN WAY, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371488713204,
+     30.347291435117
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-06-20",
+    "mentions": 21,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369529965672,
+     30.350899243172
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 N AVE E, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": "Open Public Hearing – The public hearing was opened at 6:58 PM and Linnelle Wilson of 1200 North Avenue C stated that she heard from some church members that they were going to build a school on the..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.379876977916,
+     30.34261546736
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1126 SWENSON BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": "Project #: 202200167: A final plat for “Trinity Ranch Phase 2, Section 1” located on parcels of land known by the Bastrop County Appraisal District as Parcels 872871 \u0026 11949, located adjacent to t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.402487869739,
+     30.367195552328
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14121 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.378009188993,
+     30.344483159981
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 JOE SAYERS ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-02-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.411799079351,
+     30.296951880574
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 YOUNGS PRAIRIE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.378525069649,
+     30.354867461414
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1127 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-03-21",
+    "mentions": 6,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368257162119,
+     30.349287498079
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 E 1ST ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-10-11",
+    "mentions": 1,
+    "sample": "Discussion and action to consider authorizing the Mayor to sign a Quit Claim Deed for the alleys platted through 301 E First Street, Elgin, Texas, Bastrop County. Gary N. Cooke, Planning and Developme..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.376064384152,
+     30.357959584483
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1127 ROBIN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371333086586,
+     30.35002961175
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 7,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370243133902,
+     30.346781971001
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2017-02-07",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.409515947221,
+     30.34225891264
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "143 GINSEL RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369333637879,
+     30.345141255804
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-09-27",
+    "mentions": 5,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.35880836714,
+     30.34571842507
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.403073010663,
+     30.366513888391
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14300 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 3,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368052473068,
+     30.338484986239
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 REYNA ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-04-07",
+    "mentions": 2,
+    "sample": "Conduct a public hearing to consider whether the property located at 111-113 Reyna Street, Elgin, Texas 78621 is an unsafe building in violation of the City of Elgin's Code of Ordinances and whether s..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.379339758187,
+     30.355119332504
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1130 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-23",
+    "mentions": 3,
+    "sample": "CALL TO ORDER – ROLL CALL: The Chair called the meeting to order at 6:30 P.M. at the Library Annex (Civic Center) located at 404 N. Main St., Elgin, TX. Dorothy McCarther, David Lanford and Scott Ma..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.380405653267,
+     30.341749635639
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1135 SWENSON BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-21",
+    "mentions": 9,
+    "sample": "Discussion – David Lanford asked how many students would be added with the new building. Andrea Navarro, responded that the new building would house 180 students and the existing building houses 81 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370465854213,
+     30.347614449069
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 4,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368705406584,
+     30.343452206185
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 E ALAMO ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-14",
+    "mentions": 1,
+    "sample": "Project #202300082: Zoning Variance to Sec 46-265 to reduce the minimum depth of the front yard along East Alamo Street to zero over the existing driveway and the side yard adjacent to 102 East Alamo ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.377368788096,
+     30.357664138569
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 PARK ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-10-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.357659644151,
+     30.369252788924
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1005 RED TOWN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370133412608,
+     30.346814839051
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-01-03",
+    "mentions": 4,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369433464431,
+     30.345036508447
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "304 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-09-27",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367341961299,
+     30.345847521009
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 E BRENHAM ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366828231441,
+     30.331232321323
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "144 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.454723361958,
+     30.237063188685
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2020 UPPER ELGIN RIVER RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364133528947,
+     30.316897234145
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "307 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.380373660011,
+     30.341792756982
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1137 SWENSON BLVD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-09-21",
+    "mentions": 1,
+    "sample": "Project #: 202200167: A final plat for “Trinity Ranch Phase 2, Section 1” located on parcels of land known by the Bastrop County Appraisal District as Parcels 872871 \u0026 11949, located adjacent to t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.344414375062,
+     30.393981442494
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "144 RATTLESNAKE HILL RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37087388963,
+     30.346714321098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-07",
+    "mentions": 5,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370592077773,
+     30.347573877214
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-05-17",
+    "mentions": 12,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.401640668093,
+     30.359082778507
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "146 SHENANDOAH TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": "Suggestions for Texas Main Street Center (list suggestions on services or training topics; new resources; questions): Memorandum To: Kerry Lacy, City Manager From: Amy Miller, Community Development Di..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369388559639,
+     30.33914770366
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "308 HARRIS ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-05-05",
+    "mentions": 2,
+    "sample": "Proposed zoning change request from [name withheld] for property located at 308 Harris Street from R-3 residential to S-P specific use permit for five (5) years. Gary N. Cooke, Planning and Developmen..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370654844282,
+     30.3486907906
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 E 1ST ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-08-07",
+    "mentions": 1,
+    "sample": "Main Street in the News. If your programs or its activities have been spotlighted in press coverage during the month, please provide a link here. If there is a newsworthy event or announcement that wo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.39812755861,
+     30.373992212942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14601 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366883607866,
+     30.330598138348
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "147 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37087388963,
+     30.346714321098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-08-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370452468096,
+     30.347924055863
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "31 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-04-04",
+    "mentions": 4,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370930521217,
+     30.348727730512
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 12,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37117222412,
+     30.346503269313
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-08-25",
+    "mentions": 3,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.355457292098,
+     30.343211908732
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 PISTOL HILL LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-23",
+    "mentions": 2,
+    "sample": "Project #: 202300083: A subdivision variance from Sec. 36-202 to allow for the creation of a 1- acre flag lot out of A20 Christian, Thomas, aka 114 Pistol Hill Lane, Bastrop County, Texas for a future..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366747720441,
+     30.335713749123
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-09-06",
+    "mentions": 1,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358838779312,
+     30.34574839649
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370714066433,
+     30.348554142298
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 9,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369842010476,
+     30.346419471271
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-27",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388385506765,
+     30.346467394221
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 WHITNEY DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-09-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.351754673348,
+     30.338563781512
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1011 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-04-24",
+    "mentions": 2,
+    "sample": "E. Brenham St./Old McDade Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.351362961844,
+     30.338480866913
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1017 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-02-02",
+    "mentions": 3,
+    "sample": "E. Brenham St./Old McDade Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.35123306877,
+     30.338455521917
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1019 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-04-24",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37150677268,
+     30.347286940315
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "204 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-07-11",
+    "mentions": 3,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370261420784,
+     30.346776492993
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 3,
+    "sample": "CALL TO ORDER – ROLL CALL: The Chair called the meeting to order at 6:00 P.M. at the Chamber of Commerce, Board Room located at 114 Central Ave., Elgin, TX U.S.A. COMMISSION PRESENT: Chair Regan Dum..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37039267419,
+     30.347780036107
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 2,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371469976292,
+     30.347176836455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 DEPOT ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2023-10-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371469976292,
+     30.347176836455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 1,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388854566322,
+     30.34853038078
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 JIM DANDY DR, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-04-17",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371524832156,
+     30.347282445513
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "206 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-05-17",
+    "mentions": 10,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36781814211,
+     30.334578738008
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 MONTERREY ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-09-06",
+    "mentions": 1,
+    "sample": "Discussion and action to consider traffic calming devices in six residential locations on Martin Luther King Junior Boulevard, Maple Lane, Fisher Street, South Avenue D, 400 block East Brenham Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.39317450537,
+     30.345623812999
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "206 LAKE PLACID RUN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-02-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370800491586,
+     30.348754905875
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-09-04",
+    "mentions": 1,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.371207684079,
+     30.346492477152
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "207 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2018-12-04",
+    "mentions": 2,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367251614787,
+     30.328134448467
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "150 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.313656042468,
+     30.326318361435
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "207 PUMP STATION RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-04-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.344948626935,
+     30.284142479947
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 WEDGEWOOD LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-01-08",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365805270347,
+     30.319795004737
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "209 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.360783388193,
+     30.337614860786
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 CARVER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 2,
+    "sample": "Discussion and action to consider authorizing the Mayor to sign a Quitclaim Deed for the road platted through 116 Carver Street, Elgin, Texas, Bastrop County. Kerry Lacy, City Manager Gary N. Cooke, P..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369217327254,
+     30.33359157833
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 DUMBECK DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368694056074,
+     30.34345611497
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 E ALAMO ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-14",
+    "mentions": 1,
+    "sample": "Project #202300082: Zoning Variance to Sec 46-265 to reduce the minimum depth of the front yard along East Alamo Street to zero over the existing driveway and the side yard adjacent to 102 East Alamo ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370891065409,
+     30.348637270838
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-06-29",
+    "mentions": 2,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.389308085453,
+     30.347910504737
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 TRAVERS STAKE TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370682405681,
+     30.348561994775
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 E 1ST ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-10-15",
+    "mentions": 1,
+    "sample": "Main Street in the News. If your programs or its activities have been spotlighted in press coverage during the month, please provide a link here. If there is a newsworthy event or announcement that wo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370760213782,
+     30.348662561624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 7,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370501918087,
+     30.347602857111
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-01-03",
+    "mentions": 3,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.37061010971,
+     30.347568081234
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-12-17",
+    "mentions": 5,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366823690983,
+     30.330795403141
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "151 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370640240708,
+     30.348695007674
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 E 1ST ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 2,
+    "sample": "Main Street in the News. If your programs or its activities have been spotlighted in press coverage during the month, please provide a link here. If there is a newsworthy event or announcement that wo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364428893251,
+     30.323056387098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "151 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36992035013,
+     30.347693721264
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "21 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-07-06",
+    "mentions": 1,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370937097186,
+     30.348742807124
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 3,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370515504856,
+     30.322728945432
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "153 MCVAY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.314871768516,
+     30.32321225653
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1542 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-12-06",
+    "mentions": 1,
+    "sample": "E. Brenham St./Old McDade Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366681906891,
+     30.34659925391
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 MARTIN LUTHER KING BLVD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2023-02-21",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370279707666,
+     30.346771014984
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-08-16",
+    "mentions": 8,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369753472025,
+     30.329210123014
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "155 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367938454047,
+     30.358665100498
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 LOUISE ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-05-14",
+    "mentions": 1,
+    "sample": "Water Service The City of Elgin serves this area with water services. There is a six inch (6”) water line along Louise Street and Lexington Road. All new installations will be made in accordance wit..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367396103708,
+     30.336784130602
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 RAMIREZ RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-09-06",
+    "mentions": 1,
+    "sample": "Discussion and action to consider and Ordinance 2016-10-11-28 amending Chapter 16, Article III Noise in the Code of Ordinances, City of Elgin, Texas 2013. Chris Bratton, Chief of Police Juan Gonzalez,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366274743047,
+     30.335419572562
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370897641377,
+     30.34865234745
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 4,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.380448526451,
+     30.348036131735
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 ROBIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-10-26",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.383748120709,
+     30.356968788824
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 STUBBLEFIELD DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368770421131,
+     30.332474524422
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 TERRA DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-09-06",
+    "mentions": 1,
+    "sample": "Discussion and possible action to approve an Ordinance amending Chapter 16, Article III Noise in the Code of Ordinances, City of Elgin, Texas 2013. Kenneth Reneau, Interim City Manager Chris Bratton, ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.389281142608,
+     30.34790866249
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 TRAVERS STAKE TRL, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-07-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358065376169,
+     30.343326442845
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 ALLISON COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": "The length of E. Brenham St. and Old McDade Rd., between M.L.K. Blvd. and Allison Cove, is approximately 2,940 feet. Given the criteria, TRC determined four speed hump locations for these segments of ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364783678085,
+     30.322800433412
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "156 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.360995476381,
+     30.336653358862
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 WASHINGTON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 2,
+    "sample": "Discussion and action to consider authorizing the Mayor to sign a Quitclaim Deed for the road platted through 117 Washington Street, Elgin, Texas, Bastrop County. Kerry Lacy, City Manager Gary N. Cook..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.312814637333,
+     30.321937727867
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1572 OLD MCDADE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "REVIEW AND TAKE ACTION ON A PRELIMINARY PLAT SUBMITTED BY PAYNE INDUSTRIES, LLC FOR OLD MCDADE LLC, OWNER OF THE PROPERTY LOCATED IN ABSTRACT 178, THOMAS GARRETSON AND BEING APPROXIMATELY 63.984 ACRES..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366547503521,
+     30.332147367916
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "158 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.352089629089,
+     30.375559757987
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1171 RED TOWN RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-11-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.386887544051,
+     30.392126913719
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15820 COUNTY LINE RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.395752034948,
+     30.360653132813
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 BLUE RIDGE TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366703857216,
+     30.331189932728
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "159 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364458921693,
+     30.334712296878
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-09-27",
+    "mentions": 1,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370519859164,
+     30.347746635901
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-01-08",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.363257691994,
+     30.324823578553
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-21",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.363257691994,
+     30.324823578553
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 OLD SAYERS RD, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-09-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.345906756987,
+     30.28242126114
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 BRIARWOOD LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358828641921,
+     30.345738406017
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370766926749,
+     30.348677952332
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 1,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.38929163083,
+     30.347794429105
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 TRAVERS STAKE TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.38929163083,
+     30.347794429105
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 TRAVERS STAKE TRL, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-02-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370904217345,
+     30.348667424062
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-03-23",
+    "mentions": 5,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.389254199763,
+     30.347906820243
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 TRAVERS STAKE TRL, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2022-02-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370297994548,
+     30.346765536976
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "CALL TO ORDER – ROLL CALL: The Chair called the meeting to order at 6:00 P.M. at the Chamber of Commerce, Board Room located at 114 Central Ave., Elgin, TX U.S.A. COMMISSION PRESENT: Chair Regan Dum..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.363538103514,
+     30.334465698809
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "161 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370813917521,
+     30.348785687292
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-06-29",
+    "mentions": 3,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.345383889382,
+     30.281988821867
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "162 FOREST DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-12-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.367444795122,
+     30.336795686155
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 RAMIREZ RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-12-06",
+    "mentions": 2,
+    "sample": "Discussion and action to consider and Ordinance 2016-10-11-28 amending Chapter 16, Article III Noise in the Code of Ordinances, City of Elgin, Texas 2013. Chris Bratton, Chief of Police Juan Gonzalez,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.345383889382,
+     30.281988821867
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "162 FOREST DR, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-12-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.360990981727,
+     30.336527786894
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 WASHINGTON ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 2,
+    "sample": "Discussion and action to consider authorizing the Mayor to sign a Quitclaim Deed for the road platted through 117 Washington Street, Elgin, Texas, Bastrop County. Kerry Lacy, City Manager Gary N. Cook..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366417732063,
+     30.332536682247
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "164 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 3,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.376514705058,
+     30.393764143345
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "164 LUND RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.366613981891,
+     30.331485829917
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "165 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382123208002,
+     30.356076264007
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1202 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-22",
+    "mentions": 1,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370188273255,
+     30.346798405026
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 2,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370773639717,
+     30.348693343041
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 4,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369834382403,
+     30.34639967951
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-07",
+    "mentions": 2,
+    "sample": "REVIEW AND TAKE ACTION ON A VARIANCE REQUEST FILED BY ROBERT H. AND CAROLYN STIRLING FOR THEIR PROPERTY LOCATED AT 400 S. MAIN STREET, IN THE HAVERLAND SUBDIVISION, LOT 3, CITY OF ELGIN, COUNTY OF BAS..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370537981962,
+     30.347591265152
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-04",
+    "mentions": 4,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.365755154488,
+     30.33521872317
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 4,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370910793313,
+     30.348682500675
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 1,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.393080161792,
+     30.347581765879
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 SCHUYLERVILLE DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.393067068349,
+     30.359655658382
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 WILDERNESS TRL, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-08-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382373424246,
+     30.356052333338
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1208 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Discussion and possible action to appoint/re-appoint members to Committees/Commissions with expiring terms. Elgin Main Street Board Historic Review Board Board of Adjustments Building Standards Commis..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.384244693999,
+     30.351461913622
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 ANDERSON DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2015-04-07",
+    "mentions": 2,
+    "sample": "Cleveland Anderson Drive Lexington Road: From N. Avenue C to Larson Street Seven (7) repairs Several asphalt level – ups"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358788092359,
+     30.345698444124
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382535232928,
+     30.356025312642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1212 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-03-23",
+    "mentions": 2,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382535232928,
+     30.356025312642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1212 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-07",
+    "mentions": 8,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382615431774,
+     30.35600954942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1214 N MAIN ST, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2021-03-23",
+    "mentions": 2,
+    "sample": "MAIN STREET 20'- SURFACE WIDTH: 24' (PER TxDOT) ROW: 100' (PER TxDOT) EXISTING SIDEWALK 21'- 0\" \u0026 STEPS 59 SQFT 0\""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.382615431774,
+     30.35600954942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1214 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-03-23",
+    "mentions": 3,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364080672034,
+     30.33456236299
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "122 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-11-16",
+    "mentions": 8,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.391410693268,
+     30.346435001896
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 CATES COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370206560137,
+     30.346792927018
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 CENTRAL AVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 9,
+    "sample": "S. Highway 290 East and West Taylor Road Central Avenue Main Street Lee Dildy Boulevard Roy Rivers Road Trees and Brush: Limb North Avenue F Brush and low limbs covering stop sign West Brenham Street ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370491634477,
+     30.347483880477
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 7,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.358818504531,
+     30.345728415544
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 HICKORY LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-04-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370780352684,
+     30.348708733749
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-07-27",
+    "mentions": 6,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370305899955,
+     30.32945996483
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-07-02",
+    "mentions": 1,
+    "sample": "Proposed annexation by the City of Elgin, Texas and the proposed service plans the city will provide in the area upon annexation. Gary Cooke, Planning and Development Director and David McMurray, Gene..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.389040030936,
+     30.356759288348
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "123 VICKSBURG COVE, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": "Consideration of a request to authorize the City Manager to negotiate a contract for engineering services with the highest ranked firm and/or consecutively ranked firms for engineering services for Te..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.364056128808,
+     30.334552245934
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "124 FISHER ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2021-11-16",
+    "mentions": 6,
+    "sample": "Receive public comments on the proposed zoning change request submitted by [name withheld] of Santa Anita LLC, owner of the property located at 124 Fisher Street in the A178 Thomas Garretson Survey, A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.36718643427,
+     30.330058061889
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 ELLA LN, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": "Capital Improvements Required Approximately 3,700 Linear feet of wastewater collection pipe will need to be constructed via crossing the railroad track, easements in private property, Ella lane, and C..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.368267563661,
+     30.328650955963
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 VFW RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2020-03-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388828747461,
+     30.356502881197
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 VICKSBURG COVE, ELGIN, TX, 78621",
+    "exact": false,
+    "last": "2018-07-03",
+    "mentions": 1,
+    "sample": "Consideration of a request to authorize the City Manager to negotiate a contract for engineering services with the highest ranked firm and/or consecutively ranked firms for engineering services for Te..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.347774496683,
+     30.332408445128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "127 ROY DAVIS RD, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-02-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370377725713,
+     30.347744031168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11 N MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 2,
+    "sample": "Discussion and Possible Action to approve payment of a Building Maintenance Grant to [name withheld] for improvement to 18 N. Main Street, for $5,000. VI. Discussion and Possible Action to approve pay..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.370556013899,
+     30.347585469172
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 DEPOT ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2019-12-03",
+    "mentions": 1,
+    "sample": "Consider waiver of the City's Open Container Ordinance on Main Street from Lexington Road to Brenham Street; and on Second Street, First Street, Depot Street, Central Avenue, Austin Street, Brenham St..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.388920962622,
+     30.346283113777
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 INSIDER LOOP, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-07-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.40460850054,
+     30.359207897198
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 JEFFERSON COVE, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-09-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.306220273942,
+     30.363997634221
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 NIGHT HAWK DR, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2017-10-10",
+    "mentions": 1,
+    "sample": "The City Council hereby finds and declares that written notice of the date, CHRIS CANNON, Mayor City of Elgin, Texas Amelia Sanchez, City Secretary Date: October 2, 2017 To: Mayor and City Council Com..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -97.369955294422,
+     30.346350318749
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 S MAIN ST, ELGIN, TX, 78621",
+    "exact": true,
+    "last": "2022-04-27",
+    "mentions": 12,
+    "sample": "S. Highway 290 and State Highway 95 North West Alamo Street at South Avenue A Trash pickup on U. S. Highway 290 Picked up dumped debris at South Main Street Cleaned brush and debris on South Avenue B ..."
+   }
+  }
+ ]
+}

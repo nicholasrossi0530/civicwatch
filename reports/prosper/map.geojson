@@ -1,0 +1,7264 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.869314622075,
+     33.237651148015
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4220 MILL BRANCH DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance abandoning a portion of Good Hope Road prescriptive right-of-way, located north of Windsong Parkway, beginning at a point approximately 300 feet north of Mill Branch..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767563837863,
+     33.232661565461
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "422 S COIT RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-04-22",
+    "mentions": 1,
+    "sample": "Consider and act upon approving Change Order Number 04 for Bid 2020-75-B to Mario Sinacola \u0026 Sons Excavating, Inc., related to construction services for the Prosper Trail – Coit Rd to Custer Rd 2-La..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.86945343829,
+     33.232215285938
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4210 BRAZORIA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.739861975681,
+     33.218619473325
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4201 E UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.736342205724,
+     33.218601473173
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4301 E UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.734724253736,
+     33.245279967707
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4271 FISHER RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-01-26",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872387338664,
+     33.238155744108
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4360 MILL BRANCH DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 4,
+    "sample": "Consider and act upon an ordinance abandoning a portion of Good Hope Road prescriptive right-of-way, located north of Windsong Parkway, beginning at a point approximately 300 feet north of Mill Branch..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872331406084,
+     33.226739957433
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4360 BRISTLELEAF LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872076500206,
+     33.231102542624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4340 WOODBINE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872122045372,
+     33.235441080178
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4340 LIBERTY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87200571189,
+     33.237284541694
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4340 COTTON BELT LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.733629215261,
+     33.247697516609
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4331 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-07-27",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.733629215261,
+     33.247697516609
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4331 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Professional Engineering Services Agreement between Kimley-Horn and Associates, Inc., and the Town of Prosper, Texas, related to the des..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.734221131181,
+     33.234266927736
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4320 VALENCIA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.734573067729,
+     33.244298725173
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4311 WHITLEY PLACE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-07-27",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance renaming a north-south segment of First Street to Wildcat Way and renaming an east-west segment to Wear Cemetery Lane located west of Whitley Place Drive. (HW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873121459241,
+     33.232806996267
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4401 JASMINE WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872972504661,
+     33.238074136086
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4400 MILL BRANCH DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 2,
+    "sample": "Consider and act upon an ordinance abandoning a portion of Good Hope Road prescriptive right-of-way, located north of Windsong Parkway, beginning at a point approximately 300 feet north of Mill Branch..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.76397258354,
+     33.244350452371
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2600 LAKEVIEW DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-10-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.736997145687,
+     33.23774506792
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "260 YOSEMITE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-06-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798756032986,
+     33.247509037978
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "260 STEPHANIE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.746574183326,
+     33.237365834965
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "260 BURNET CT, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-10-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87323124982,
+     33.227127135255
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4421 BRISTLELEAF LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.746574183326,
+     33.237365834965
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "260 BURNET CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872732675382,
+     33.236138648402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4411 MUELLER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-10-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873084223663,
+     33.237934893607
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4411 MILL BRANCH DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.762920955969,
+     33.239499470428
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2657 GREENSPOINT LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-04-23",
+    "mentions": 2,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.762993693417,
+     33.226116132772
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2630 OLD SHIRE PATH RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.757074072197,
+     33.26127287469
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2620 WINDING CREEK RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-05-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789005015927,
+     33.237409055012
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "150 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-01-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.783643158451,
+     33.233453296156
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1500 E FIRST ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-02-10",
+    "mentions": 9,
+    "sample": "Consider and act upon an ordinance granting a Specific Use Permit for a Wireless Communications and Support Structure, on Lakewood Preserve, Block A, Lot 1, on 0.1± acre, located south of East First ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.763425375512,
+     33.252418717354
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2700 GENTLE CREEK TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-09-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.790690457251,
+     33.23435824935
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "270 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-12-10",
+    "mentions": 3,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.775065430183,
+     33.261713875404
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1500 HIGHLAND MEADOWS CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.874746630542,
+     33.253714330117
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15080 PARVIN RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-12-09",
+    "mentions": 6,
+    "sample": "Consider and act upon an Ordinance to rezone 54.2± acres from Agricultural (A) to Planned Development-139 (PD-139) on Parvin 1385 Addition, Block A, Lot 1 and a portion of Lot 2, located on the south..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803090143089,
+     33.234812592851
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "151 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.782120123716,
+     33.257904234213
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1511 WINCHESTER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.843234293128,
+     33.22678189806
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2720 WOOD VALE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-02-17",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.782702137025,
+     33.253248302164
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1521 ST PETER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-04-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.770906214393,
+     33.218815397059
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1530 E UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-03-26",
+    "mentions": 2,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 4200 W. University Drive, regarding two (2) wall signs for Cook Children’s Medical Center on the northeast corner of..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793804084017,
+     33.254107336168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1540 KINGSBRIDGE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-08-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.855236853273,
+     33.233851841988
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1550 ARTESIA BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.760922626518,
+     33.227422074893
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2761 CLARENDON CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.761510908843,
+     33.227969006721
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2760 KINGSTON ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.77371396257,
+     33.256285640145
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1560 BLUE FOREST DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-03-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.846242166709,
+     33.227252885014
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2861 CANNON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-11-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.855298547978,
+     33.237663256372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16009 ALVARADO DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-05-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.780373987565,
+     33.254897232045
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1601 DUBLIN RIDGE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-04-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.780617707405,
+     33.261890857459
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1601 SANTA FE LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-09-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.83070555239,
+     33.268245590755
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2908 DRIFTWOOD CREEK TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-10",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.80115582663,
+     33.236112276797
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "162 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-10-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777059362993,
+     33.237602974099
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1620 HIDDEN GLEN CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-06-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.77984235794,
+     33.258903463214
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1621 CHISHOLM TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.825180257232,
+     33.244559880839
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1621 QUAIL CREEK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-07-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.759027951792,
+     33.226069651502
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2870 MEADOW DELL DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.851539594872,
+     33.23933928533
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16320 BENBROOK BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.755516263462,
+     33.257395497533
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1640 GENTLE WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-02-14",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.825118807775,
+     33.246206880528
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1651 BIRDSONG LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-05-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779148188426,
+     33.261879390139
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1651 SANTA FE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-04-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.847493003428,
+     33.240144936219
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16621 SPENCE PARK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.757623759062,
+     33.246566945196
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2940 VISTA VIEW LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-09-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.733993945912,
+     33.255564466135
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1700 ASPEN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-06-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779578955392,
+     33.230940813051
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1710 MOUNTAIN CREEK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.825892270342,
+     33.247148594997
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1710 WHITETAIL DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-02-19",
+    "mentions": 3,
+    "sample": "Conduct a Public Hearing, and consider and act upon a request for a Variance to the Zoning Ordinance, to allow a pool to encroach upon the required 3’ minimum backyard setback, located in the Star T..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779603869977,
+     33.251445775158
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1711 LAKEFRONT DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-04-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798462716799,
+     33.223531443191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802126674518,
+     33.240919955329
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-19",
+    "mentions": 4,
+    "sample": "Consider and act upon an Ordinance creating Tax Increment Reinvestment Zone No. 3 located along the Dallas North Tollway generally bound by Frontier Parkway, US Highway 380, North Coleman Street, and ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.874763571328,
+     33.229396661094
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "701 ALMEDA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873673200009,
+     33.229259455783
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "711 ALTON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873536220268,
+     33.229260953368
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "710 ALTON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.7937354678,
+     33.219696377716
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "97 LOVERS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.740784023977,
+     33.24137808916
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "720 COLUMBIA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.874878275694,
+     33.228695451061
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "720 ALMEDA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.843714262636,
+     33.229248753693
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "721 VILLAGE PARK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.771772594224,
+     33.227317130679
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "721 TEXANA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-07-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862281500242,
+     33.225375511702
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1000 FOXGLOVE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785696561459,
+     33.244512979778
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1000 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-09-08",
+    "mentions": 2,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a License, Maintenance and Hold Harmless Agreement between 1000 N. Preston, LLC, and the Town of Prosper, Texas, related to the installati..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785696561459,
+     33.244512979778
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1000 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789728763962,
+     33.224445362621
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "730 CAMDEN WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-06-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.763071017295,
+     33.243214451029
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "741 BROADMOOR LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-09-24",
+    "mentions": 2,
+    "sample": "Consider and act upon a request to permit open fencing in the front yard of Block A, Lot 21, Whispering Farms, Phase 2, located at 741 Broadmoor Lane. (V19-0002). (JW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.755920647096,
+     33.243414368993
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "741 WHISPERING WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-03-10",
+    "mentions": 2,
+    "sample": "Consider and act upon an Ordinance for a Specific Use Permit for an Accessory Building/Guest House on Whispering Farms, Phase 2, Block G, Lot 9, on 5.1± acres, located on the south side of Whispering..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.787521065792,
+     33.245601799027
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "741 SALT LAKE CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-05-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796287746719,
+     33.222273602874
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "750 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-28",
+    "mentions": 4,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.76656710084,
+     33.227099940184
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "750 FOXFIELD CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-10-22",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance establishing a no parking zone on Foxfield Court. (HW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880405069432,
+     33.22118825987
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "753 GEE RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-05-23",
+    "mentions": 1,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. 4a. Consider and act upon t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873122837047,
+     33.237104191737
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4430 COTTON BELT LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87334698458,
+     33.227283466743
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4430 BRISTLELEAF LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.842360076065,
+     33.243747885009
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "770 SAVANNAH RIDGE, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.820291529444,
+     33.22567780655
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "770 DALLAS PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-01-12",
+    "mentions": 2,
+    "sample": "Consider and act upon a request for a Preliminary Site Plan for Office, Restaurant, and Retail Buildings on Frontier Gateway, Block A, Lots 1-12, on 34.6± acres, located on the southwest corner of Da..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.874065939017,
+     33.234655488395
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4451 LIBERTY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873683351795,
+     33.231918989414
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4451 HONEYVINE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87365553399,
+     33.231126726151
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4450 WOODBINE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.786217013322,
+     33.243297443814
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "772 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-02-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873541441797,
+     33.237945416055
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4440 MILL BRANCH DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance abandoning a portion of Good Hope Road prescriptive right-of-way, located north of Windsong Parkway, beginning at a point approximately 300 feet north of Mill Branch..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793740709776,
+     33.219312370433
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "45 LOVERS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-08-25",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.875384521525,
+     33.226741999595
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4531 DESERT WILLOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.872716060477,
+     33.242588423969
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4500 WALNUT GROVE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873394376128,
+     33.223921985104
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4500 BLUESTEM DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873394376128,
+     33.223921985104
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4500 BLUESTEM DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.875344608859,
+     33.22685161908
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4530 DESERT WILLOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.875532991011,
+     33.227670839837
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4561 BRISTLELEAF LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.876090187795,
+     33.225710245246
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4561 ACACIA PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-26",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Construction Agreement awarding CSP No. 2024-32-B to WG Engineering \u0026 Construction, LLC, related to the Traffic Signal at Gee Road and A..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.792577978203,
+     33.230930537532
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "454 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-10-24",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87615547325,
+     33.22874061259
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4610 AUTUMN SAGE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.877863345042,
+     33.22809002523
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4750 DESERT WILLOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.878375954533,
+     33.225354120339
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4741 CROSSVINE DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-01-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.877158482342,
+     33.228891607102
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4721 BRISTLELEAF LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-05-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.877943222874,
+     33.225277131039
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4701 CROSSVINE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.877545485916,
+     33.227666425229
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4700 DESERT WILLOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.877911369423,
+     33.225388581299
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4700 CROSSVINE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880682808035,
+     33.226161430641
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4840 VERBENA WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.881335136092,
+     33.225379949967
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4890 ROCKCRESS CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.881559718122,
+     33.223645051657
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4890 MILBY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-12-12",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.881307270046,
+     33.225252646376
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4881 ROCKCRESS CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803223945363,
+     33.234056881835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793580446595,
+     33.233543881504
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777037631119,
+     33.249088488473
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1811 NEWPARK WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "Consider authorizing the Town Manager to execute a lease agreement with New Cingular Wireless PCS, LLC, for the installation of an AT\u0026T wireless service antenna on the Town water tower at 1880 Newpark..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777339331664,
+     33.261878246468
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1811 SANTA FE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-04-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801457550672,
+     33.233781362414
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 S COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-04-01",
+    "mentions": 4,
+    "sample": "Consider and act upon an ordinance to rezone 0.4± acres from Single Family-15 (SF- 15) to Planned Development-124 (PD-124), for Bryant’s Addition, Block 11, Lots 1, 11, and 12, located on the north..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777106712976,
+     33.232853259881
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1821 CYPRESS LAKE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.776023921279,
+     33.248049469405
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1851 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-06-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803764076863,
+     33.248231319912
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "186 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-11-09",
+    "mentions": 7,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.756299867567,
+     33.25067464715
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3050 GENTLE CREEK TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795272007375,
+     33.227416016837
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "781 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797041387555,
+     33.238256731163
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "302 N PARVIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 2,
+    "sample": "Consider and act upon purchasing a sanitary sewer easement at 302 N Parvin Street from property owner, [name withheld]; and authorize the Town Manager to execute documents for same. (FJ)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777424519706,
+     33.248989084961
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1880 NEWPARK WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-04-28",
+    "mentions": 4,
+    "sample": "Consider authorizing the Town Manager to execute a lease agreement with New Cingular Wireless PCS, LLC, for the installation of an AT\u0026T wireless service antenna on the Town water tower at 1880 Newpark..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.7885071605,
+     33.238427009934
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "190 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795443484078,
+     33.227204855409
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "791 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.763255405722,
+     33.24442128113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "791 BROADMOOR LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-09-24",
+    "mentions": 2,
+    "sample": "Consider and act upon a request to permit open fencing in the front yard of Block A, Lot 21, Whispering Farms, Phase 2, located at 741 Broadmoor Lane. (V19-0002). (JW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880261936399,
+     33.221562021759
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "788 GEE RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 1,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. 4a. Consider and act upon t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.786179514039,
+     33.2433785132
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "782 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.829499452181,
+     33.252405470958
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1910 WYNNE AVE, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.790008812175,
+     33.246410965779
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "781 TABLE ROCK DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.775604207206,
+     33.232837547334
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1911 CYPRESS LAKE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.771126827779,
+     33.261103101171
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1920 BLUE FOREST DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-02-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784607651375,
+     33.257882654147
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1921 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-09",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.775806572802,
+     33.224275152624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "800 SOMERVILLE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803185942964,
+     33.238429029572
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "318 MAIN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.866133925511,
+     33.228269885704
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "800 COPPER CANYON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767571179364,
+     33.226911499328
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "800 S COIT RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-09-12",
+    "mentions": 4,
+    "sample": "Receive an update regarding the Coit Road Construction project. (HW/AG/LH)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.82994358096,
+     33.254106470659
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1930 SHENANDOAH ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.829964659607,
+     33.252290879603
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1931 WYNNE AVE, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802293037411,
+     33.238411217966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "313 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-11-14",
+    "mentions": 6,
+    "sample": "Consider and act upon an Ordinance creating Tax Increment Reinvestment Zone No. 3 located along the Dallas North Tollway generally bound by Frontier Parkway, US Highway 380, North Coleman Street, and ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802293037411,
+     33.238411217966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "313 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-09-26",
+    "mentions": 1,
+    "sample": "Conduct a public hearing and consider and act upon a request to rezone 0.2± acres from Single Family-15 (SF-15) to Downtown Retail (DTR), for Mitchell Addition, Block 3, Lot 3D, located on the southw..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.765417454166,
+     33.236403634568
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "196 SPRINGBROOK DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-10-08",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.834785712718,
+     33.219406189041
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1970 W UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-28",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.76212454431,
+     33.236440982607
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "198 TOWNLAKE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-02-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811108836417,
+     33.240997944517
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "807 SAFETY WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-12-03",
+    "mentions": 1,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission regular meeting...."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803185942963,
+     33.238445091476
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "320 MAIN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-05-07",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.810865488172,
+     33.240996335593
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "801 SAFETY WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-05-19",
+    "mentions": 25,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission regular meeting...."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.804629015965,
+     33.248113997457
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "333 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-06-08",
+    "mentions": 2,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.865583715436,
+     33.234629921835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "331 PROVIDENCE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.771372357843,
+     33.243101698683
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "810 WRIGHT LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-02-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789230035502,
+     33.236890069625
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "330 PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-02-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.81131380521,
+     33.251504199586
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "810 LONG VALLEY CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-11-25",
+    "mentions": 6,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795992966251,
+     33.226735612304
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "808 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-05-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.87594652805,
+     33.228476225284
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "821 ROCKROSE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796311199007,
+     33.22631805966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "820 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.810783961468,
+     33.25869646895
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "830 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.76926801535,
+     33.270207540218
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "8287 FALCON CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-05-14",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767580044325,
+     33.226220035632
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "828 S COIT RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-09-14",
+    "mentions": 2,
+    "sample": "Consider and act upon approving Change Order Number 04 for Bid 2020-75-B to Mario Sinacola \u0026 Sons Excavating, Inc., related to construction services for the Prosper Trail – Coit Rd to Custer Rd 2-La..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811424033639,
+     33.248124797114
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-03-29",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767420128452,
+     33.230391613953
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 S COIT RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.834841562854,
+     33.24542440177
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 STAR MEADOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work session mee..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811424033639,
+     33.248124797114
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 3,
+    "sample": "Consider a resolution setting a public hearing under Section 311.003 of the Texas Tax Code for the creation of a Tax Increment Reinvestment Zone containing approximately 684.88 acres of land generally..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785158072159,
+     33.232849811289
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 WILLOWGATE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.873432091525,
+     33.225136936181
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 WINDSONG PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.869047935005,
+     33.227880197168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "841 GREENBRIAR LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796854931747,
+     33.225637823048
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "840 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-02-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802184452617,
+     33.24336909321
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "833 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-03-24",
+    "mentions": 13,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.80322817229,
+     33.235028653898
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-12-12",
+    "mentions": 27,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 4 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.875591465182,
+     33.236893206256
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 BUNTON BRANCH LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801758164455,
+     33.262349395853
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 DYLAN DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-09",
+    "mentions": 2,
+    "sample": "Consider and act upon approving a new Lease Agreement for Dylan Drive property housing Park Operations and authorizing the Town Manager to execute documents for same. (DB)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801837537713,
+     33.236215774608
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-11-23",
+    "mentions": 2,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803091174111,
+     33.23502911031
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-09-23",
+    "mentions": 12,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 4 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880562888691,
+     33.225246589876
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1011 YELLOWCRESS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801812482187,
+     33.236101634791
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 2,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793558676001,
+     33.236031105886
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811037701984,
+     33.258581877586
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "851 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.79580366525,
+     33.262733926687
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "866 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-06-23",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797473453409,
+     33.224897205186
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "862 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-04-22",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811231738837,
+     33.25869646897
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "860 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797416742496,
+     33.224964282606
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "860 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862843761693,
+     33.227277548464
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "860 BANDERA CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.774244618421,
+     33.246338472581
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1020 CARIBOU DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-08-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.766637723716,
+     33.251614302748
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1021 CRYSTAL FALLS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-26",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.765665424133,
+     33.251098065942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1021 HARVEST HILL DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793556315726,
+     33.236174894191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785580918514,
+     33.244854353797
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1030 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801793724849,
+     33.236216617162
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-12-14",
+    "mentions": 1,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801969791301,
+     33.236252670804
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 2,
+    "sample": "Conduct a public hearing to consider and act upon a Town request for a Sign Waiver on behalf of 102 E. Broadway Street (Famous in Oregon), regarding a banner sign to be located at 105 N. Coleman St. (..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793556205862,
+     33.236179069017
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801835945077,
+     33.236061211659
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 S COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 6,
+    "sample": "Consider and act upon an ordinance to rezone 0.4± acres from Single Family-15 (SF- 15) to Planned Development-124 (PD-124), for Bryant’s Addition, Block 11, Lots 1, 11, and 12, located on the north..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784772401917,
+     33.231077881577
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1050 HIGH WILLOW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-11-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785504112158,
+     33.245082124339
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1050 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-08-22",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802076456234,
+     33.248444690603
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1061 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-11-05",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793556095998,
+     33.236183243844
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803091050389,
+     33.235003128215
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-05-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785435834175,
+     33.245314606839
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1070 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-23",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793419016957,
+     33.236184897001
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.79708043444,
+     33.236282055004
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 N PARVIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-07-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803234550961,
+     33.236049850789
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-05-19",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 4 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803091009148,
+     33.234994467517
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-12-09",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 4 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.882797553843,
+     33.224695166157
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1091 CASSIANO LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797186455747,
+     33.225038212818
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1091 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-05-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784942939277,
+     33.248121469786
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1100 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-01-24",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797362331361,
+     33.224830187907
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1101 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-01-28",
+    "mentions": 1,
+    "sample": "Consider and act upon a Façade Plan for a Restaurant, on 1.7± acres, located south of Lovers Lane and west of South Preston Road. The property is zoned Planned Development-67 (PD-67) Gates of Prospe..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784942183933,
+     33.248238988445
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1110 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-23",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797538206975,
+     33.224622162996
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1111 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-01-28",
+    "mentions": 1,
+    "sample": "Consider and act upon a Façade Plan for a Restaurant, on 1.7± acres, located south of Lovers Lane and west of South Preston Road. The property is zoned Planned Development-67 (PD-67) Gates of Prospe..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.737125741167,
+     33.2595397902
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 COLLIN CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-11-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.882694656084,
+     33.224791748051
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4950 DOLOROSA LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.819983385726,
+     33.233739436123
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 DALLAS PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 1,
+    "sample": "Consider and act upon approving an agreement with URETEK USA for repairs to the westbound lanes of Prosper Trail from Mike Howard Way to Dallas Pkwy for $283,500. (CJ)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798462716799,
+     33.223531443191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 3,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796980717799,
+     33.236192442942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 4,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796980717799,
+     33.236192442942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2020-07-14",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.772714914356,
+     33.231505239009
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "520 MARBELLA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-04-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796665634637,
+     33.249430997158
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "520 KOMRON CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-09-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.79650892187,
+     33.246510193538
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "520 MICHELLE CT, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-06-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798762293642,
+     33.252164878244
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "340 KINGSBURY LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-08-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.749617945416,
+     33.238511232735
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3410 BEECHWOOD DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-05-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797954334886,
+     33.247620226563
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "341 STEPHANIE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798734144074,
+     33.254911213674
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "341 GODSTONE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.77405307111,
+     33.230560436484
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "541 TRAVIS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-10-14",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.890003591027,
+     33.230069750852
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5400 MUSTANG LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803331947879,
+     33.237231472642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-02-08",
+    "mentions": 3,
+    "sample": "Main Street America Membership. (RB)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801537399124,
+     33.224378143035
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803089112068,
+     33.234596075393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-08-13",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 4 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.849820016729,
+     33.239735834783
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2013 LONG PARK AVE, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-07-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805055878609,
+     33.236366257211
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "350 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-10-08",
+    "mentions": 1,
+    "sample": "Site tour of Black Hawk Brewing located at 390 West Broadway Street, Prosper TX 75078."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793741982373,
+     33.219238560086
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "35 LOVERS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 4,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797230991138,
+     33.234209300156
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 S PARVIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-19",
+    "mentions": 7,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797984479699,
+     33.224294006784
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "880 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767596809178,
+     33.22483024679
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "880 S COIT RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.776072177298,
+     33.224954951887
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "871 WHITE RIVER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-07-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.811545183003,
+     33.258581877608
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "871 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.830711558126,
+     33.248292006384
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2020 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2019-12-10",
+    "mentions": 3,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798382445055,
+     33.223825053034
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "894 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-09-26",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793161960527,
+     33.230258943939
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "893 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-11-11",
+    "mentions": 1,
+    "sample": "Discuss proposed logo designs for the Craig Street elevated storage tank rehabiltation. (HW) as authorized by the Texas Open Meetings Act, to deliberate regarding: incident and related thereto. proper..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.760823738915,
+     33.226502131893
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "891 MOORLAND PASS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.869189146161,
+     33.226887720029
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "891 GREENBRIAR LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793258258038,
+     33.230177082686
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "890 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-07-28",
+    "mentions": 3,
+    "sample": "Discuss proposed logo designs for the Craig Street elevated storage tank rehabiltation. (HW) as authorized by the Texas Open Meetings Act, to deliberate regarding: incident and related thereto. proper..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.804998780046,
+     33.248107481806
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "357 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-02-11",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.863539576175,
+     33.2271245153
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "881 MOUNTAIN LAUREL DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784748032443,
+     33.243762294917
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "9008 PRESTONVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-02-25",
+    "mentions": 3,
+    "sample": "Consider and act upon a request to permit open fencing in the front yard of Lot 14, Prestonview Estates, Phase 1, located at 8967 Prestonview Drive. (V19-0003). (JW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.786070137927,
+     33.243614554492
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "900 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-02-10",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805295418438,
+     33.236406583796
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "370 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-06-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805123485286,
+     33.248105879286
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "365 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767346167797,
+     33.25652605516
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2025 N COIT RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-01-14",
+    "mentions": 4,
+    "sample": "Receive an update regarding the Coit Road Construction project. (HW/AG/LH)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.782451747974,
+     33.244055879041
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "8967 PRESTONVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-11-26",
+    "mentions": 2,
+    "sample": "Consider and act upon a request to permit open fencing in the front yard of Lot 14, Prestonview Estates, Phase 1, located at 8967 Prestonview Drive. (V19-0003). (JW)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805339228851,
+     33.248105879296
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "379 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-11-09",
+    "mentions": 7,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862132570272,
+     33.234657431498
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3781 PEPPER GRASS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-12-13",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing, and consider and act upon an ordinance amending Planned Development-40 (PD-40), to modify the Development Standards for The Lagoon, on 25.3± acres, located on the north side..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.861729503869,
+     33.230255272034
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3770 DUNLAVY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.760130768861,
+     33.242192094598
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "901 WOODVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-02-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798245799728,
+     33.235020079707
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 S CHURCH ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-01-12",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803089029586,
+     33.234578753996
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 S MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-02-14",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797081366027,
+     33.235024405644
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 S PARVIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-03-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.80332574525,
+     33.236247808635
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "206 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-06-11",
+    "mentions": 1,
+    "sample": "Site tour of Black Hawk Brewing located at 390 West Broadway Street, Prosper TX 75078."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.815326872653,
+     33.241025832549
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "911 SAFETY WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-04-22",
+    "mentions": 28,
+    "sample": "America 250. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission regular meeting...."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802061053546,
+     33.23727119572
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "207 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-06-09",
+    "mentions": 3,
+    "sample": "Consider and act upon an Ordinance creating Tax Increment Reinvestment Zone No. 3 located along the Dallas North Tollway generally bound by Frontier Parkway, US Highway 380, North Coleman Street, and ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.868656283639,
+     33.226239161645
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "910 REDSTEM DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793413523751,
+     33.236393638311
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "208 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.81243981473,
+     33.258694325885
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "920 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.78599597875,
+     33.243772441758
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "920 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-08-22",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.792569902563,
+     33.249905883164
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "920 CIRCLE J TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802116809875,
+     33.236111394943
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-02-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880901948164,
+     33.223463052639
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1131 BELKNAP WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-12-12",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.782270491386,
+     33.222361389329
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 AMISTAD DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.8822307523,
+     33.223355160766
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 PIANZOLA WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784922901714,
+     33.248598922813
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-01-24",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.860750774909,
+     33.221982624376
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 S TEEL PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-02-10",
+    "mentions": 9,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. Page 1 of 3 3a. Co..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.860750774909,
+     33.221982624376
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 S TEEL PKWY, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-06-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784931916412,
+     33.262561303709
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 W FRONTIER PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-03-25",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785958899162,
+     33.24385138539
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "930 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-01-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.800491287399,
+     33.236113456338
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-02-25",
+    "mentions": 1,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.83445742985,
+     33.224667869853
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2151 PRAIRIE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "Consider and act upon an ordinance for a Specific Use Permit for a Full- Service/Extended-Stay Hotel on MSW Prosper 380 Addition, Block A, Lot 1, on 5.9± acres, located on the east side of Mahard Par..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798067086111,
+     33.22399870824
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1141 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-01-28",
+    "mentions": 1,
+    "sample": "Consider and act upon a Façade Plan for a Restaurant, on 1.7± acres, located south of Lovers Lane and west of South Preston Road. The property is zoned Planned Development-67 (PD-67) Gates of Prospe..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779801829227,
+     33.248576000848
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1141 VISTA RUN DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.80333194787,
+     33.237384687767
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "217 MAIN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-03-25",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to approve a Proposal for Electrical Services between Trinity Lighting and Electrical Services and the Town of Prosper, Texas, to run electrical serv..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789774743986,
+     33.235859538375
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-09",
+    "mentions": 2,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.782100365729,
+     33.22232687107
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1150 AMISTAD DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784916474307,
+     33.248718900936
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1150 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-01-28",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798243399877,
+     33.223790943921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1151 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 2,
+    "sample": "Consider and act upon a Façade Plan for a Restaurant, on 1.7± acres, located south of Lovers Lane and west of South Preston Road. The property is zoned Planned Development-67 (PD-67) Gates of Prospe..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785891290673,
+     33.244013822547
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "950 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785891290673,
+     33.244013822547
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "950 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 3,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802154364219,
+     33.236228289736
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-04-08",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a contract with Groves Electrical Service, Inc., in the amount of $98,700 for the installation of lighted bollards and pole lights between..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798463218786,
+     33.223531368467
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1161 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-01-28",
+    "mentions": 1,
+    "sample": "Consider and act upon a Façade Plan for a Restaurant, on 1.7± acres, located south of Lovers Lane and west of South Preston Road. The property is zoned Planned Development-67 (PD-67) Gates of Prospe..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803245912739,
+     33.236976406278
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 MAIN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-02-08",
+    "mentions": 2,
+    "sample": "Main Street America Membership. (RB)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.813279446191,
+     33.256832303852
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "941 RUSTIC LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785924433375,
+     33.243933663463
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "940 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784153098795,
+     33.220625324168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1185 LA CIMA BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.896439042132,
+     33.226345254995
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "951 ENGLISH IVY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-03-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.880285427162,
+     33.226525501277
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "951 YELLOWCRESS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-12-12",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.813455281944,
+     33.255953878185
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "951 SAGEBRUSH DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838233351877,
+     33.249337705041
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1185 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Professional Engineering Services Agreement between Teague Nall and Perkins, Inc., and the Town of Prosper, Texas, related to the design..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838233351877,
+     33.249337705041
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1185 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to approve the purchase of traffic signal related items for the traffic signal on Legacy Drive at First Street, from Consolidated Traffic Controls, I..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802076456682,
+     33.248938436018
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1193 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-02-08",
+    "mentions": 3,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.787842301512,
+     33.249657130006
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1201 CLIPSTON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838219051279,
+     33.249607616553
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1201 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Professional Engineering Services Agreement between Teague Nall and Perkins, Inc., and the Town of Prosper, Texas, related to the design..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838219051279,
+     33.249607616553
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1201 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 2,
+    "sample": "Consider and act upon approving the emergency repair of North Legacy Drive north of Prosper Trail for $44,870. (CE)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.78440470383,
+     33.247261739953
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1205 CHANDLER CIR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-03-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802209830485,
+     33.236116491967
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-11-08",
+    "mentions": 4,
+    "sample": "Site tour of Black Hawk Brewing located at 390 West Broadway Street, Prosper TX 75078."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.780952274695,
+     33.223129891883
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1210 MILLERS CREEK DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.787443222613,
+     33.251372361975
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1230 PACKSADDLE TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802555334257,
+     33.248215117498
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "124 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-11-11",
+    "mentions": 7,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802817228618,
+     33.262764467835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1240 W FRONTIER PKWY, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-02-14",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.787319053681,
+     33.251369677235
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1240 PACKSADDLE TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-11-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.764237719573,
+     33.234606702289
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "125 SPRINGBROOK DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-10-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784852200242,
+     33.249918682163
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1250 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-01-13",
+    "mentions": 7,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a License, Maintenance and Hold Harmless Agreement between 1000 N. Preston, LLC, and the Town of Prosper, Texas, related to the installati..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838179976802,
+     33.251226412193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1251 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-04-25",
+    "mentions": 3,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Professional Engineering Services Agreement between Teague Nall and Perkins, Inc., and the Town of Prosper, Texas, related to the design..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838179976802,
+     33.251226412193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1251 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-07-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785638710345,
+     33.26269124969
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "128 W FRONTIER PKWY, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-03-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789230035502,
+     33.236890069625
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "130 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-10-21",
+    "mentions": 8,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission meeting..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.860511917692,
+     33.23186170554
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "543 S TEEL PKWY, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-04-22",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.891338636768,
+     33.223500484399
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5451 EXETER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-03-14",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.79361898197,
+     33.223546072036
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "553 LOVERS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.804967966373,
+     33.248108024777
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "555 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-02-10",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795819358059,
+     33.222051860261
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "560 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-10-12",
+    "mentions": 2,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.89315355005,
+     33.224944319998
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5590 MANITOU DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-03-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.892542029605,
+     33.223835245517
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5561 EXETER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-03-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805154305795,
+     33.248105879288
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "567 W PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-11-11",
+    "mentions": 7,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.894684414632,
+     33.230079131006
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5651 COVENTRY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-02-14",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.819662439503,
+     33.231315178775
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "570 S DALLAS PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-09",
+    "mentions": 3,
+    "sample": "Consider and act upon an ordinance to rezone for a Specific Use Permit (SUP) for a Concrete Batching Plant, on 5.0± acres, located south of West First Street and west of South Dallas Parkway. (S20-00..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.792719846878,
+     33.22511121658
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "570 ABBEY LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-12-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.895332342915,
+     33.228498715597
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5731 COLCHESTER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-05-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.794773675627,
+     33.221922176103
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "581 RICHLAND BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-01-28",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793426331424,
+     33.237209131277
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "592 N CRAIG RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-01-23",
+    "mentions": 1,
+    "sample": "Discuss proposed logo designs for the Craig Street elevated storage tank rehabiltation. (HW) as authorized by the Texas Open Meetings Act, to deliberate regarding: incident and related thereto. proper..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795891854826,
+     33.236169472511
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-03-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795891854826,
+     33.236169472511
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-10-21",
+    "mentions": 7,
+    "sample": "Conduct a public hearing and consider and act upon a request for a Sign Waiver at 511 E. Broadway Street, regarding downtown signs for Lifelong Insurance, located on the north side of Broadway Street,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795891854826,
+     33.236169472511
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2020-04-14",
+    "mentions": 3,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or Staff. Commission work se..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.787692836655,
+     33.262701467176
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 W FRONTIER PKWY, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-02-27",
+    "mentions": 2,
+    "sample": "Consider and act upon a request for a Preliminary Site Plan for Office, Restaurant, and Retail Buildings on Frontier Gateway, Block A, Lots 1-12, on 34.6± acres, located on the southwest corner of Da..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797024070586,
+     33.238915808908
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 N PARVIN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-08-12",
+    "mentions": 2,
+    "sample": "Consider and act upon an Ordinance to rezone 54.2± acres from Agricultural (A) to Planned Development-139 (PD-139) on Parvin 1385 Addition, Block A, Lot 1 and a portion of Lot 2, located on the south..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.788633924289,
+     33.238174424718
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.788633924289,
+     33.238174424718
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-02-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.788633924289,
+     33.238174424718
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805415188353,
+     33.236426747088
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-11-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.863647912541,
+     33.24191369512
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3830 PORTER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862652902723,
+     33.234741289033
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3811 PEPPER GRASS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing, and consider and act upon an ordinance amending Planned Development-40 (PD-40), to modify the Development Standards for The Lagoon, on 25.3± acres, located on the north side..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.856007104525,
+     33.241822934239
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2204 COMMONS WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-07-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.850485667208,
+     33.24170995897
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2204 GEORGETOWN BLVD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-07-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.799681981443,
+     33.244819093696
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "221 WILSON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-05-13",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance establishing a no-parking zone on Bryan Street from Coleman Street to Trail Drive, Dave Trail from Gray Lane to Trail Drive, Gray Lane from Dave Trail to Trail Drive..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.769998842018,
+     33.249759468818
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2211 WHETSTONE WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-02-20",
+    "mentions": 3,
+    "sample": "Conduct a Public Hearing, and consider and act upon a request for a Variance to the Zoning Ordinance, to allow a structure to encroach a rear yard setback, located in the Falls of Prosper subdivision,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862271402024,
+     33.229151385559
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3821 MAXDALE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.805534958267,
+     33.23644691038
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "390 W BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-02-21",
+    "mentions": 1,
+    "sample": "Site tour of Black Hawk Brewing located at 390 West Broadway Street, Prosper TX 75078."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.791869098199,
+     33.231984795797
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "390 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862376390636,
+     33.224507530293
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3890 MARIGOLD DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute an Interlocal Agreement between the City of Celina and the Town of Prosper, Texas, related to cost participation in the reconstruction of ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862376390636,
+     33.224507530293
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3890 MARIGOLD DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.863836881404,
+     33.22588315128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3864 WHITE CLOVER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.788558921149,
+     33.23832731572
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "386 PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-06-24",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.769900413736,
+     33.23061244102
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2250 LEWIS CANYON DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-07-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.792206941911,
+     33.223395050093
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "961 WHISTLER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-06-28",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.865688574593,
+     33.229248975425
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3980 SWEET CLOVER DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-05-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.864609400083,
+     33.225142878533
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3961 MARIGOLD LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "Consider and act upon authorizing the Town Manager to execute an Interlocal Agreement between the City of Celina and the Town of Prosper, Texas, related to cost participation in the reconstruction of ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.828635448143,
+     33.246376952049
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "961 GRASSY SHORE LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-06-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.775538199714,
+     33.245607110315
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "961 DEER RUN LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-10-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.864999389048,
+     33.22838447703
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3940 PRAIRIE CLOVER LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.894163245256,
+     33.226271737338
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "960 WESTMORELAND DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-03-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.86454087315,
+     33.234038514816
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3931 BLUE SAGE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785858147972,
+     33.244093981631
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "960 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-02-10",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.856132225007,
+     33.242770225738
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2313 COMMONS WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-07-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.828635448143,
+     33.246376952049
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "961 GRASSY SHORE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-05-13",
+    "mentions": 7,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785414890982,
+     33.231917540563
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "970 WILLOWMIST DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793874390176,
+     33.219552999026
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "40 LOVERS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 5,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767327776423,
+     33.245943391849
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "970 N COIT RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-10-28",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.856131563719,
+     33.242805368314
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2317 COMMONS WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785791862568,
+     33.244254299798
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "980 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.767627278802,
+     33.222259731934
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "980 S COIT RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.896566702396,
+     33.22617565165
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "980 ENGLISH IVY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-11-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.79197184555,
+     33.231814795645
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-08",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785306242084,
+     33.232847717021
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "991 WILLOWGATE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.814016640125,
+     33.25857382771
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "991 WATERVIEW DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.82306631381,
+     33.221206504478
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1300 CHILDRENS WAY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-23",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.829372373446,
+     33.251606730105
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1300 EUCLID DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.862343807078,
+     33.252133702604
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1300 N TEEL PKWY, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-01-09",
+    "mentions": 2,
+    "sample": "Consider and act upon approving the purchase of traffic signal-related items for the traffic signals on First Street at Artesia Boulevard and on Teel Parkway at Prairie Drive, from Consolidated Traffi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.803191565181,
+     33.237709736172
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "250 MAIN ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-05-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.76734997172,
+     33.257625467226
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2501 N COIT RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-02-14",
+    "mentions": 3,
+    "sample": "Receive an update regarding the Coit Road Construction project. (HW/AG/LH)"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.778544079503,
+     33.234593962489
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "131 CHALKSTONE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-08-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.765233362894,
+     33.258822735767
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2501 FAIR OAKS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-05-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.786446329554,
+     33.251465437119
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1311 PACKSADDLE TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.750029810796,
+     33.253791482753
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1320 WINDING CREEK RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-08-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779292894241,
+     33.228230839604
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1340 CEDAR SPRINGS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-12-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.779291484549,
+     33.228345424894
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1341 CEDAR SPRINGS DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-07-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.784796249691,
+     33.251118338528
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1350 PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-11-26",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.789163807877,
+     33.237054257824
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "136 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-04-22",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.838075257205,
+     33.255564784508
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1385 N LEGACY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2025-08-12",
+    "mentions": 2,
+    "sample": "Consider and act upon authorizing the Town Manager to execute a Professional Engineering Services Agreement between Teague Nall and Perkins, Inc., and the Town of Prosper, Texas, related to the design..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.785118472497,
+     33.218910659302
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1385 E UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-11-28",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request for a rezoning from Planned Development-27 to a Planned Development for Cottage Logistics, Office/Warehouse, and Retail uses on Edward Brad..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.742952254301,
+     33.255066991171
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1400 HARVEST RIDGE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-04-16",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.750561840069,
+     33.254775436551
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1400 WINDING CREEK RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-10-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801247866064,
+     33.252288961543
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1401 RAMSBURY LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2022-01-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801247866064,
+     33.252288961543
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1401 RAMSBURY LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.774911825129,
+     33.254897952564
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1401 WOODHAVEN DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-02-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801286142122,
+     33.2443589096
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "141 DAVE TRL, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-01-14",
+    "mentions": 1,
+    "sample": "Consider and act upon an ordinance establishing a no-parking zone on Bryan Street from Coleman Street to Trail Drive, Dave Trail from Gray Lane to Trail Drive, Gray Lane from Dave Trail to Trail Drive..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.826940014642,
+     33.252755628304
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1410 BEVERLY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.824105849503,
+     33.252754527366
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1410 BINKLEY AVE, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.783964216176,
+     33.234899605341
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1425 CRESCENT VALLEY DR, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2019-08-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777681910555,
+     33.222275204605
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1430 AMISTAD DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.827012624863,
+     33.252932697704
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1430 BEVERLY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.777577902742,
+     33.222273940067
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1440 AMISTAD DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.808754331715,
+     33.252958119611
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1440 HAVENBROOK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-01-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.825013110512,
+     33.23391293829
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1454 W FIRST ST, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2026-04-28",
+    "mentions": 5,
+    "sample": "Consider and act upon an ordinance granting a Specific Use Permit for a Wireless Communications and Support Structure, on Lakewood Preserve, Block A, Lot 1, on 0.1± acre, located south of East First ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.746793939993,
+     33.240208035127
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "610 GENTRY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797327877717,
+     33.244268796588
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "620 SONDRA CIR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2024-08-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.807644789092,
+     33.25648508286
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "620 EVENING SUN DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-08-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.797464865459,
+     33.244271114756
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "621 SONDRA CIR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801488823105,
+     33.248102118169
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "640 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.795258681011,
+     33.248731852408
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "641 DARIAN DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.796749536209,
+     33.245628243364
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "660 SIBYL LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2020-06-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.866590672984,
+     33.224222658471
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4001 PAVONIA LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.739861975681,
+     33.218619473325
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4001 E UNIVERSITY DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.8009595962,
+     33.248098351406
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "686 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-05-23",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.801028625796,
+     33.248098842722
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "680 E PROSPER TRL, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2024-12-10",
+    "mentions": 10,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.802306930193,
+     33.239201640123
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 N COLEMAN ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": "Conduct a public hearing and consider and act upon an ordinance amending the Thoroughfare Plan to realign segments of Teel Parkway, McKinley Street, Gorgeous Road, Coleman Street, and the DNT Collecto..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.798241329741,
+     33.236220279085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 E BROADWAY ST, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-02-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.866129820995,
+     33.224226752203
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4031 PAVONIA LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793583968944,
+     33.232017577601
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "402 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.786534173991,
+     33.242674539475
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "694 N PRESTON RD, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing and consider and act upon a request to TABLE a request to amend a portion of Planned Development-31 to create a new Planned Development on Saddle Creek Commercial, Block A, Lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.866036792927,
+     33.234786579362
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4011 PEPPER GRASS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-06-28",
+    "mentions": 1,
+    "sample": "Conduct a Public Hearing, and consider and act upon an ordinance amending Planned Development-40 (PD-40), to modify the Development Standards for The Lagoon, on 25.3± acres, located on the north side..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793443450558,
+     33.233543881498
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2026-04-28",
+    "mentions": 3,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. 3a. Consider and a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.866845273947,
+     33.225494972232
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4061 MARIGOLD LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-10-10",
+    "mentions": 1,
+    "sample": "Consider and act upon authorizing the Town Manager to execute an Interlocal Agreement between the City of Celina and the Town of Prosper, Texas, related to cost participation in the reconstruction of ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.867089683637,
+     33.233786884713
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4061 BLUE SAGE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.868388564952,
+     33.233791428214
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4141 BLUE SAGE DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.793443450581,
+     33.233180442873
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "413 S CRAIG RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2025-03-04",
+    "mentions": 1,
+    "sample": "Pledge of Allegiance. controversial. The Consent Agenda can be acted upon in one motion. Items may be removed from the Consent Agenda by the request of a Commission Member or staff. 3a. Consider and a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.868519103253,
+     33.231238193233
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4121 WOODBINE LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.870586306412,
+     33.229239477117
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4140 PADDOCK LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.868459327051,
+     33.232206095342
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4140 BRAZORIA DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.86963938882,
+     33.234503759948
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4191 PEPPER GRASS LN, PROSPER, TX, 75078",
+    "exact": false,
+    "last": "2019-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.86963938882,
+     33.234503759948
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4191 PEPPER GRASS LN, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2022-05-10",
+    "mentions": 2,
+    "sample": "Conduct a Public Hearing, and consider and act upon an ordinance amending Planned Development-40 (PD-40), to modify the Development Standards for The Lagoon, on 25.3± acres, located on the north side..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.868625703969,
+     33.243780285626
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4141 SILVER SPUR DR, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.792179778187,
+     33.231478803784
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "420 S PRESTON RD, PROSPER, TX, 75078",
+    "exact": true,
+    "last": "2023-01-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  }
+ ]
+}

@@ -1,0 +1,7927 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466219103757,
+     32.745043555757
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "688 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-05-07",
+    "mentions": 3,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468228427762,
+     32.7556847399
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "688 PINSON RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-03-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46269439645,
+     32.75143179457
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "688 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-03-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.413480695801,
+     32.768895246876
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "6800 FALCON WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.460112455604,
+     32.774495932697
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "680 INNOVATION BLVD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-03-03",
+    "mentions": 9,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.478952350263,
+     32.759265525103
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "701 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-09-20",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475978567365,
+     32.756447928538
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-05-13",
+    "mentions": 21,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479241388764,
+     32.759547837155
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "707 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-02-06",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469300593664,
+     32.764834958235
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "707 BOWIE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance amending the City of Forney Comprehensive Plan, specifically to amend the future land use map designation from Commercial to Res..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479140773499,
+     32.759449978456
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "705 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-08-05",
+    "mentions": 4,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.459766097906,
+     32.746659397606
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "704 CENTRAL AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-01-07",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.461122946682,
+     32.762347243459
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "703 WOODCREST WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-04-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479040158234,
+     32.759352119757
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "703 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-07-20",
+    "mentions": 14,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467778708845,
+     32.743691896198
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "702 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2020-05-19",
+    "mentions": 2,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467778708845,
+     32.743691896198
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "702 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-12-07",
+    "mentions": 5,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479543234561,
+     32.759841413253
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "713 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-09-01",
+    "mentions": 4,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.460256913436,
+     32.747187977715
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "711 PARK CREEK AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-05-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462111363413,
+     32.764515122443
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "710 YORK ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-02-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.460161592813,
+     32.747106100743
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "710 PARK CREEK AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-05-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467663708575,
+     32.767350411866
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "34 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-10-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47934200403,
+     32.759645695854
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "709 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-11-05",
+    "mentions": 4,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.480414085959,
+     32.754174044904
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "341 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-04-06",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.459720657798,
+     32.746854338516
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "715 CENTRAL AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-05-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.45626534706,
+     32.759872771958
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "198 REDBUD DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-02-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467751097262,
+     32.769150987488
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "20 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-12-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473698387962,
+     32.749698894698
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 BORDER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-11-01",
+    "mentions": 1,
+    "sample": "Consider approval of a request for alternative exterior materials to be used for the construction of a single-family home at 324 Border Street, City of Forney, Texas and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470558826969,
+     32.746476457642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-05-12",
+    "mentions": 26,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.448500857561,
+     32.748956864718
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 KROGER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 3,
+    "sample": "Consider approval of a preliminary plat for Kroger Drive North Addition, Lots 1 \u0026 2, Block A, generally located west of FM 548 and north of Kroger Drive within the Forney Marketplace Planned Developme..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466489890889,
+     32.738672791464
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 PURDUE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-09-13",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473197436194,
+     32.749381349693
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471002272566,
+     32.749850982562
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-07-21",
+    "mentions": 4,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479749901632,
+     32.743753729925
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 W SHANDS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-03-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469656842649,
+     32.748330645028
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-01-17",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.447193890578,
+     32.733147702106
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 MEG LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-10-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471491098532,
+     32.750206756529
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-05-05",
+    "mentions": 2,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473625731933,
+     32.740968344892
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.451707007164,
+     32.693189710071
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2014 CARRIAGE RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-18",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472696639245,
+     32.804504945253
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2014 CROSBY DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-09-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472201081791,
+     32.744183920966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "396 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-04-21",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472028777981,
+     32.752425276128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-07-21",
+    "mentions": 27,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472028777981,
+     32.752425276128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 PINSON RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-03-24",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472028777981,
+     32.752425276128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 PINSON RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-10-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46635597659,
+     32.748243348496
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-31",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467274533117,
+     32.747574504442
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 E AIMEE ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2020-08-27",
+    "mentions": 3,
+    "sample": "Consider approval of the authorization to allow staff to seek bids for the improvements on sanitary sewer services along Aimee Street, and all related issues. Meeting 12.04.2018.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.454309125741,
+     32.692760743246
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4002 AUTUMNWOOD LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-02-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470556322857,
+     32.746474006808
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "Future Agenda Items Community Engagement Insurance for 203 E Main St, Clock Tower and 103 Elm St. Discuss participation in holiday event with Food Pantry"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.482834732607,
+     32.740267672198
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 JESSICA CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-03-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475118560824,
+     32.740554544415
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 SHANDS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472210876716,
+     32.742491041805
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "403 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474055705128,
+     32.745776142771
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "402 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-10-14",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474872475539,
+     32.738908451436
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "402 MULBERRY CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-06-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472910253443,
+     32.744670789869
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "402 LOWRANCE AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-11-28",
+    "mentions": 6,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466446942121,
+     32.748156619888
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "402 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-05-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475879493704,
+     32.743244230489
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "202 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-12-04",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a site plan for Forney Community Ministries, located at 202 W. College Avenue. Exhibits-Forney Community Ministries Building.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472186732887,
+     32.744002399421
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "401 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 5,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470392285675,
+     32.746489278499
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-11-20",
+    "mentions": 20,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.482737185928,
+     32.740187678078
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 JESSICA CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-03-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470392285675,
+     32.746489278499
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2023-09-19",
+    "mentions": 3,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470841100449,
+     32.772507574919
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "204 HILLSIDE CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470391046266,
+     32.74648806546
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2015-11-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469256603216,
+     32.749725988732
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 E AIMEE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-11-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471507308477,
+     32.750226760294
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-06-03",
+    "mentions": 4,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473830023919,
+     32.74562449009
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-11-23",
+    "mentions": 1,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.463356253236,
+     32.740594843788
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "209 DARTMOUTH DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.44784418683,
+     32.734176863009
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "209 FOX HOLLOW BLVD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455015286031,
+     32.750732321311
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 INDUSTRIAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-01-17",
+    "mentions": 4,
+    "sample": "Hold a public hearing and discuss and consider an appeal of a Planning and Zoning Commission recommendation of denial for an Ordinance approving a conditional use permit for truck rental, auto leasing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47042447594,
+     32.749284551108
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "110 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-06-04",
+    "mentions": 3,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473755463155,
+     32.749639781108
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 BORDER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-05-03",
+    "mentions": 1,
+    "sample": "Consider approval of a request for alternative exterior materials to be used for the construction of a single-family home at 324 Border Street, City of Forney, Texas and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468636462452,
+     32.746612286234
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 CEDAR ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2020-05-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47109017882,
+     32.749938888831
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 W BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-08-06",
+    "mentions": 24,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.425497984022,
+     32.77623750536
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1102 QUEENSDOWN WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.436201221387,
+     32.755215681716
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1105 GATEWAY BLVD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-03-16",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for Goodyear, located at the southwest corner of S. Gateway Boulevard and U.S. Highway 80. Exhibits-Goodyear Site Plan.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.40099045924,
+     32.726800863422
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11056 PRAIRIE LAKES LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475214679266,
+     32.718528487706
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1108 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-07-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475302221986,
+     32.718440701402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1109 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-07-08",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.482994525689,
+     32.740223250019
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 DALVIEW DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-03-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473735225511,
+     32.745706793383
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-09-17",
+    "mentions": 1,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470449298491,
+     32.746545078285
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2014-05-06",
+    "mentions": 2,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469734792221,
+     32.773315856059
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 HILLSIDE DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.480083476205,
+     32.763280037892
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 KELLI DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.477150135858,
+     32.71930505345
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11102 WALNUT LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-07-08",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of a request to rezone property from AG, Agricultural District to GR, General Retail District. The property consists of approximately 3 acres lo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.451066347112,
+     32.728954046983
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1117 HONDO LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-11-04",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474591021411,
+     32.744722700702
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-06-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474591021411,
+     32.744722700702
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-10-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471581444585,
+     32.74832087747
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-12-21",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471581444585,
+     32.74832087747
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472581368653,
+     32.747722917551
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-04-04",
+    "mentions": 4,
+    "sample": "Discuss and consider approval of a contract with Pacheco Koch Consulting Engineers, Inc., for the Trinity Street construction design, in an amount not to exceed $118,000, and authorize the City Manage..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472581368653,
+     32.747722917551
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-03-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475069543739,
+     32.718248784079
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1121 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474996136192,
+     32.718183644622
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1125 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.396704250509,
+     32.716667825561
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11255 EMERALD RANCH LN S, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474914097926,
+     32.71811722747
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1129 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476563302897,
+     32.765513662985
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474485049783,
+     32.744794719735
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-09-24",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470448059082,
+     32.746543865246
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2023-03-14",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.401732747455,
+     32.712570849955
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11342 COUNTRY RIDGE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-02-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407806702842,
+     32.726513468394
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11353 PRAIRIE LAKES LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407806702842,
+     32.726513468394
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11353 PRAIRIE LAKES LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.395243597062,
+     32.717876894842
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11365 EMERALD RANCH LN S, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473783020791,
+     32.745586191239
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-11-28",
+    "mentions": 7,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472944980662,
+     32.749121881465
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-11-12",
+    "mentions": 4,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470839904474,
+     32.772701519988
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 HILLSIDE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471144773668,
+     32.748999092604
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 W PACIFIC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-06-06",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.477409574929,
+     32.742433377153
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "114 W SHANDS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-08-27",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.451685157854,
+     32.727838339638
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1140 SEGUN RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-11-04",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472500205429,
+     32.718451085461
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1145 WARBLER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474463597977,
+     32.744772389781
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474537562278,
+     32.763015740542
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 JASON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470446819673,
+     32.746542652208
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-06-18",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476785623014,
+     32.763574990021
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "115 PAIGE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476723314012,
+     32.765567313242
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476940743698,
+     32.76355146153
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "116 PAIGE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474442146172,
+     32.744750059828
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473664720819,
+     32.745649345106
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-02-20",
+    "mentions": 3,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470445580264,
+     32.746541439169
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 6,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474580056432,
+     32.763046270327
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 JASON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479808979701,
+     32.743650472687
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "117 W SHANDS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474526665994,
+     32.744655710841
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "118 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470201145293,
+     32.765296859823
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "722 BOWIE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 2,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance amending the City of Forney Comprehensive Plan, specifically to amend the future land use map designation from Commercial to Res..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473992321778,
+     32.794818267191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "740 STANLEY LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473992321778,
+     32.794818267191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "740 STANLEY LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473992321778,
+     32.794818267191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "740 STANLEY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-03-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462651243267,
+     32.764087052042
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "790 YORK ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-09-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465279852763,
+     32.771052416841
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "80 LOVERS LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-02-06",
+    "mentions": 8,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467763370334,
+     32.746619220606
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "406 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-08-19",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468220342933,
+     32.746895889479
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "405 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-10-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468220342933,
+     32.746895889479
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "405 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-07-16",
+    "mentions": 5,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47232565081,
+     32.744035607988
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "404 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-31",
+    "mentions": 1,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472305090932,
+     32.742406165771
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "404 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-02-18",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472183600764,
+     32.742461315913
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "407 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465608468698,
+     32.728600200739
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "410 EDGEWOOD CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-12",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467641844513,
+     32.753775279099
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "409 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-10-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472169962789,
+     32.742446452967
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "409 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473604141945,
+     32.740948121355
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "408 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-03-03",
+    "mentions": 13,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466529378405,
+     32.759310227226
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "419 BRAZOS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470856253663,
+     32.753426917783
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "417 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-06",
+    "mentions": 1,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466060230386,
+     32.759072392681
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "414 BRAZOS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470944641571,
+     32.753353862474
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "413 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-06",
+    "mentions": 1,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472255853798,
+     32.743920112626
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "411 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-04-28",
+    "mentions": 3,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472071933406,
+     32.747964051806
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-02-03",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.425615531296,
+     32.778773003666
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2102 STILTON COVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455564556638,
+     32.731609270817
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "421 TEMPLE TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.412448098961,
+     32.758433641837
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2107 NORTHRIDGE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475295018331,
+     32.736485263011
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 CHINABERRY TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471979607931,
+     32.747879781534
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-01-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472081356008,
+     32.74795674929
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "212 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471998453134,
+     32.747865176502
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "215 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470679477847,
+     32.753573028401
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "425 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 2,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467976915185,
+     32.740454275824
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "219 S CHESTNUT ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46309656097,
+     32.760753870504
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "423 SOUTHLAKE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468668287935,
+     32.767201077176
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "22 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-04-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455019134238,
+     32.752712045145
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "220 INDUSTRIAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-01-17",
+    "mentions": 3,
+    "sample": "Hold a public hearing and discuss and consider an appeal of a Planning and Zoning Commission recommendation of denial for an Ordinance approving a conditional use permit for truck rental, auto leasing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475520931021,
+     32.74283361612
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "226 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-04-19",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a site plan for Forney Community Ministries, located at 202 W. College Avenue. Exhibits-Forney Community Ministries Building.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.404206155165,
+     32.753068847098
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4455 ELDERBERRY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467569075625,
+     32.769371527291
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "23 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-03-03",
+    "mentions": 1,
+    "sample": "Cause No. 116449-422 in the 422 nd District Court, Kaufman County Cause No. 123566-86 in the 86 th District Court, Kaufman County Cause No. 122262-422 in the 422 nd District Court, Kaufman County Love..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467078569029,
+     32.769585860885
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "24 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-04-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469277939586,
+     32.745201842109
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "472 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-10-04",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.41298573624,
+     32.745783255054
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2401 CONCORD DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-03-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.438530940608,
+     32.792145323261
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2455 RIDGE RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-12-12",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.433055872326,
+     32.731131262326
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11898 NICOLE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47660977458,
+     32.765645179078
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "119 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-04-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.449195850012,
+     32.749519188558
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "250 KROGER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-06-03",
+    "mentions": 1,
+    "sample": "Consider approval of a preliminary plat for Kroger Drive North Addition, Lots 1 \u0026 2, Block A, generally located west of FM 548 and north of Kroger Drive within the Forney Marketplace Planned Developme..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.446352147632,
+     32.728657309436
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "250 MONITOR BLVD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-04-02",
+    "mentions": 7,
+    "sample": "Consider approval of a final plat of the Fox Hollow Commercial Plaza Addition, located north of F.M. 741 and west of Monitor Boulevard. (Staff/Planning and Zoning Commission recommend approval of the ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.403379666492,
+     32.72323720367
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11921 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476183821582,
+     32.761957218215
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 COLE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-05-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472944980662,
+     32.749121881465
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-01-21",
+    "mentions": 10,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472944980662,
+     32.749121881465
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-01-21",
+    "mentions": 2,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470480159623,
+     32.74933905004
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.434163743212,
+     32.753309882883
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1200 GATEWAY BLVD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-03-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.447615715193,
+     32.759855722168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 VELVET CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.454704411043,
+     32.758645027582
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 WANDERING DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-04-17",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.40174336015,
+     32.724613016061
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12113 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.42458992669,
+     32.694513558772
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12118 MUSTANG CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-03-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.45157838996,
+     32.710998572083
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12125 LEWIS CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-11-20",
+    "mentions": 1,
+    "sample": "Consider approval of a Resolution approving a Development Agreement between the City of Forney, Texas and Lewis Family Trust, the owners of a tract of land known as Kaufman CAD Property ID 9627, locat..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.401013173165,
+     32.725064850425
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12126 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-10-15",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.478184690873,
+     32.763980725522
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "122 KELLI DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.440481744769,
+     32.735714527246
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12201 CURRENCY CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-11-06",
+    "mentions": 7,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.395606106636,
+     32.720660825624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12275 EMERALD RANCH LN N, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.478707788307,
+     32.764528707698
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "123 STONE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-12-17",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.393456371994,
+     32.721748127653
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12319 EMERALD RANCH LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.395024803689,
+     32.721144430578
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12319 EMERALD RANCH LN N, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-07-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.393447433418,
+     32.721576579065
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12374 EMERALD RANCH LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.392428796419,
+     32.720864463008
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12377 EMERALD RANCH LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473826988304,
+     32.736996196426
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "124 HAZELNUT TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.445665406321,
+     32.718018467992
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12475 WINDY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-02-07",
+    "mentions": 2,
+    "sample": "Extension of wastewater utility service to 12475 and 12491 Windy Lane, in the ETJ of Forney, Texas; Railroad Commission of Texas Damage Prevention Docket No. 100140; and Ranch Road Extension Project."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.445942835891,
+     32.718263640668
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12491 WINDY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-01-06",
+    "mentions": 3,
+    "sample": "Extension of wastewater utility service to 12475 and 12491 Windy Lane, in the ETJ of Forney, Texas; Railroad Commission of Texas Damage Prevention Docket No. 100140; and Ranch Road Extension Project."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473062989553,
+     32.71532038224
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1252 GLENDON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-07-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.435246321408,
+     32.741997608699
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12549 REEDER RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-11-05",
+    "mentions": 4,
+    "sample": "Consider approval and acceptance of the public improvements for the Gateway Boulevard from the Reeder Road roundabout to FM 548 and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472709217668,
+     32.747833332628
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2015-09-15",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a contract with Pacheco Koch Consulting Engineers, Inc., for the Trinity Street construction design, in an amount not to exceed $118,000, and authorize the City Manage..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470513569832,
+     32.7493717494
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472426195212,
+     32.748408591455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "127 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2013-03-05",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472426195212,
+     32.748408591455
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "127 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2013-05-28",
+    "mentions": 2,
+    "sample": "Consider approval of a site plan for 127 West Main Street, located at the intersection of west Main Street and Austin Street and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.417234914387,
+     32.725480245951
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1284 LAWNVIEW DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-02-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470026860503,
+     32.714770277626
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1305 WARBLER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-07-08",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.427552986072,
+     32.76532686831
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1307 BUTTERMERE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-07-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47143893829,
+     32.714262509733
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1309 CANARY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-05-03",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46892566019,
+     32.715396739129
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1309 STORK WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471736049056,
+     32.713028186313
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1329 SANDPIPER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.458671217165,
+     32.76416967906
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1340 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-08-06",
+    "mentions": 2,
+    "sample": "Consider approval of a site plan for 320 West Buffalo, located at the intersection of West Buffalo and Pinson Rd/F.M. 740."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471337298464,
+     32.712684309599
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1345 SANDPIPER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469679394733,
+     32.767076707734
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476607315277,
+     32.765226566872
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468627423549,
+     32.774420418577
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 HILLSIDE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471697216166,
+     32.750814500377
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-06-12",
+    "mentions": 1,
+    "sample": "McGraw Street Project”."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471697216166,
+     32.750814500377
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-06-17",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469185561828,
+     32.715464083777
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "804 ORIOLE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47341537428,
+     32.719186673291
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "804 CRANE CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.403823298093,
+     32.757389054372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "8020 PRIVET ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-04-09",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.459024797773,
+     32.748009729245
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "802 PARK CREEK AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-05-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46500221238,
+     32.743947799686
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "802 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-04-21",
+    "mentions": 9,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.4739678353,
+     32.719809292672
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "801 WREN TRL, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-08-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.449858084458,
+     32.736724925968
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1001 PHEASANT LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.461368609032,
+     32.744700762901
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1002 KAUFMAN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-09-04",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462674421818,
+     32.745825427389
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "808 KAUFMAN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-05-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.400688494169,
+     32.743117400247
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1002 MANASSAS, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.409359439835,
+     32.747162483816
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1002 RICHMOND LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.426975140599,
+     32.702990836798
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10036 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407880402584,
+     32.743223006128
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1005 CHELSEA LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.426817202864,
+     32.703114336976
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10052 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.409842768137,
+     32.749276495552
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1008 WARREN DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.478417352378,
+     32.722101973642
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "812 LEMMON LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-09-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475564286567,
+     32.724589847047
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "841 CARMEN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-11-20",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462983027141,
+     32.744666844758
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "906 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-01-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462892772138,
+     32.744754190918
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "905 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-11-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464540569777,
+     32.743499487902
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "905 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-11-04",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46646947582,
+     32.759539862345
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "905 DOWNING ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464575668352,
+     32.743521305938
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "903 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-11-04",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469433789986,
+     32.76201005202
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "901 BERMUDA ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464974252873,
+     32.758110807385
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "900 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-02-18",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for 320 West Buffalo, located at the intersection of West Buffalo and Pinson Rd/F.M. 740."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464974252873,
+     32.758110807385
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "900 PINSON RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46856363062,
+     32.761572068056
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "913 ALPINE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464953738172,
+     32.75828442694
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "907 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2014-10-13",
+    "mentions": 1,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464505471202,
+     32.743477669865
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "907 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-08-06",
+    "mentions": 9,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.463039479118,
+     32.743491390035
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 MESQUITE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-12-02",
+    "mentions": 11,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476111190967,
+     32.756342137387
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "503 CRESTLINE DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-02-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467554481897,
+     32.760181871754
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "503 BRAZOS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472942187402,
+     32.743102479899
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 3,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470244055964,
+     32.746343509403
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-02-19",
+    "mentions": 5,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470790234014,
+     32.745667881365
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "255 S CENTER ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-12-03",
+    "mentions": 3,
+    "sample": "Consider approval of a site plan for 306 N. Center Street, Forney, Texas, and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.44142745774,
+     32.72435274867
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "256 COUNTRY VIEW LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-02-06",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to zone property to Planned Development District with single-family residential base zoning. The property consists of approximat..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470069436691,
+     32.765326717773
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "502 DOGWOOD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.44929853518,
+     32.749614081071
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "258 KROGER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-01-16",
+    "mentions": 1,
+    "sample": "Consider approval of a preliminary plat for Kroger Drive North Addition, Lots 1 \u0026 2, Block A, generally located west of FM 548 and north of Kroger Drive within the Forney Marketplace Planned Developme..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.456795533519,
+     32.760636356148
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "508 PINTO LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473758558992,
+     32.743627390825
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "508 LOWRANCE AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-04-23",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476095114865,
+     32.756191254113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "508 CRESTLINE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-08-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473015528996,
+     32.743014093879
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "507 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 9,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465738187452,
+     32.747463850184
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "506 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-05-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46959223639,
+     32.728095670681
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "505 MADRONE TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-07-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476138487438,
+     32.756318391678
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "505 CRESTLINE DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-02-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.461234481262,
+     32.757870300059
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "505 AZALEA DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470032963415,
+     32.765389564028
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "504 DOGWOOD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466779667596,
+     32.769829355236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "26 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-01-22",
+    "mentions": 1,
+    "sample": "Cause No. 116449-422 in the 422 nd District Court, Kaufman County Cause No. 123566-86 in the 86 th District Court, Kaufman County Cause No. 122262-422 in the 422 nd District Court, Kaufman County Love..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473200589154,
+     32.742991292044
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "512 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-03-19",
+    "mentions": 1,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470732787402,
+     32.753368297982
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "512 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-09-02",
+    "mentions": 5,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471952640247,
+     32.729988399944
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "512 ELMGROVE TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473064423391,
+     32.742955169866
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-10-18",
+    "mentions": 1,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468052975863,
+     32.760606229044
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 BRAZOS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462581037872,
+     32.765416981245
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "508 REDBUD DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-06-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.456536840772,
+     32.742236542705
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "268 REGAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-06-17",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473420645299,
+     32.749429815394
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "269 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-11-07",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469607955864,
+     32.765865847304
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "520 DOGWOOD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473273930748,
+     32.742902906025
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "518 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-07-13",
+    "mentions": 3,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470608322797,
+     32.753471171784
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "518 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 2,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46553969185,
+     32.749020426178
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "517 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470483858192,
+     32.753574045587
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "524 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-08-02",
+    "mentions": 1,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471831961694,
+     32.734702030386
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "523 CHESTNUT TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-03-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470525346393,
+     32.753539754319
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "522 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-04-20",
+    "mentions": 4,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473186659381,
+     32.742807859835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "521 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-01-04",
+    "mentions": 8,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469591029107,
+     32.765752143342
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "521 DOGWOOD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455984770713,
+     32.74295033031
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "275 REGAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-10-02",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468332923403,
+     32.746834387969
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "276 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-06-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466481522205,
+     32.770073292365
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "28 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-04-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470359393586,
+     32.753676919389
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "530 PINSON RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-02-23",
+    "mentions": 1,
+    "sample": "Hold a Public Hearing to discuss, consider and act upon a variance request for 907 Pinson Road (Pinson Addition Block D, Lot 3), Forney, Texas. The request is for a variance to the City of Forney Comp..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.459365194912,
+     32.75978395643
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "528 MEADOW LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-02-28",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.453891191615,
+     32.758887097273
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "526 TRAILBLAZER RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-06-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468037912587,
+     32.748518756086
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "288 E AIMEE ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-05-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467138970942,
+     32.745987831173
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "548 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-01-17",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473166858007,
+     32.740540199873
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "548 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-03-19",
+    "mentions": 4,
+    "sample": "Discuss and consider approval of a site plan for Forney Community Ministries, located at 202 W. College Avenue. Exhibits-Forney Community Ministries Building.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467138970942,
+     32.745987831173
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "548 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-12-05",
+    "mentions": 4,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46765410801,
+     32.76384445743
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "536 BOWIE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-02-01",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance amending the City of Forney Comprehensive Plan, specifically to amend the future land use map designation from Commercial to Res..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470232294034,
+     32.742108869846
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "297 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-08-16",
+    "mentions": 1,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.478015369931,
+     32.765833763052
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "135 PAIGE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-12-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.419433878551,
+     32.721683423822
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1351 S GATEWAY BLVD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-06-01",
+    "mentions": 4,
+    "sample": "Consider approval of a site plan for Goodyear, located at the southwest corner of S. Gateway Boulevard and U.S. Highway 80. Exhibits-Goodyear Site Plan.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469763572388,
+     32.723987497651
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13525 HOLLOW CREEK DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468366372348,
+     32.734345707906
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 HOLLY LEAF TRL, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-09-21",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for the First Baptist Church bus garage and pavilion, generally located at the southeast intersection of F.M. 741 and Hollyleaf Trail."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.443485215613,
+     32.732105487576
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "137 PARKSIDE RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-11-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468853460305,
+     32.747685544433
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-01-21",
+    "mentions": 6,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.419499708747,
+     32.75469401562
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13805 REEDER RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-11-07",
+    "mentions": 1,
+    "sample": "Consider approval and acceptance of the public improvements for the Gateway Boulevard from the Reeder Road roundabout to FM 548 and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47148377735,
+     32.743263527352
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 DOUGLAS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467520589079,
+     32.746377071085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 OAK ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2020-12-15",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470244055964,
+     32.746343509403
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2023-02-07",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for 127 West Main Street, located at the intersection of west Main Street and Austin Street and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.398514492651,
+     32.727324278975
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14000 PRAIRIE CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-12-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.398686932994,
+     32.727308740209
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14011 PRAIRIE CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.482606880021,
+     32.734978395332
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14036 SUNSET CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.483671998628,
+     32.735225517676
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14081 SUNSET CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.480550146426,
+     32.677627425179
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14087 SHERWOOD LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476423145044,
+     32.765151843921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "141 STONE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.481480617463,
+     32.730296948953
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14113 PECAN LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475745815728,
+     32.789846548663
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14173 RAINBOW DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479678301199,
+     32.732417183188
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14178 MELODY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of a request for a final plat for Forney Middle School Addition, Block A, Lots 1 and 2, being a replat of Block A, Lot 1 of the Forney Middle Sc..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475392301458,
+     32.725209917817
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14615 PECAN LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474818891976,
+     32.72473387716
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14661 PECAN LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479046374347,
+     32.732059627393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14685 MELODY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-11-01",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of a request for a final plat for Forney Middle School Addition, Block A, Lots 1 and 2, being a replat of Block A, Lot 1 of the Forney Middle Sc..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471728157032,
+     32.725920097249
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14955 MELODY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-05-03",
+    "mentions": 2,
+    "sample": "Hold a public hearing and discuss and consider approval of a request for a final plat for Forney Middle School Addition, Block A, Lots 1 and 2, being a replat of Block A, Lot 1 of the Forney Middle Sc..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469216431416,
+     32.767245327866
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.419135914849,
+     32.779354793988
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1502 TAVISTOCK RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-21",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.440494664078,
+     32.757105917251
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1513 FAIRFIELD DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.49970426571,
+     32.703050059135
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "15180 WISER RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-08-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455277875985,
+     32.759821591926
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "153 WANDERING DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-09-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455277875985,
+     32.759821591926
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "153 WANDERING DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-09-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407775769272,
+     32.745303505807
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1531 WARRINGTON WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468590389062,
+     32.769048285674
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-04-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465597769724,
+     32.759052861167
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "913 ROYAL ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.43250729187,
+     32.698351320373
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "9550 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-11-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.404869322401,
+     32.722365135835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "9724 HIGHLAND PRAIRIE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.402529342241,
+     32.732939713657
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "972 HIGH RIDGE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2013-04-04",
+    "mentions": 1,
+    "sample": "Consider approval of an alternate material variance from the city minimum exterior construction standards (Zoning Ordinance section 42.2) for an accessory structure located at 972 High Ridge Rd."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.430637047868,
+     32.700107074579
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "9675 HELMS TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-03-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.432672271763,
+     32.757942235318
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "980 REEDER LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-06-02",
+    "mentions": 16,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.439629297339,
+     32.792915568625
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "548 RIDGE RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-05-03",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.439629297339,
+     32.792915568625
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "548 RIDGE RD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-03-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466028146149,
+     32.767819645112
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "55 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 7,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.438233816751,
+     32.791892885536
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3021 RIDGE RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474407113636,
+     32.732899179235
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "303 RED OAK CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-07-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471216228898,
+     32.74512857407
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "303 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-31",
+    "mentions": 4,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472172807994,
+     32.751470508161
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "303 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-02-07",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474629004786,
+     32.749276266075
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "303 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47650943133,
+     32.735203341311
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "304 CHINABERRY TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-08-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.483738988461,
+     32.741549168437
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "304 DALVIEW CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2015-04-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469608900847,
+     32.75197060078
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "304 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-05-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467486407818,
+     32.746401930183
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "305 OAK ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-07-15",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474468280926,
+     32.732777593466
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "305 RED OAK CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-04-17",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47123666455,
+     32.745108138419
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "305 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-07-21",
+    "mentions": 14,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.461265090364,
+     32.758818321821
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "305 SOUTHLAKE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-03-12",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473876239014,
+     32.748006267232
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 AUSTIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-07-16",
+    "mentions": 8,
+    "sample": "Consider approval of a site plan for 127 West Main Street, located at the intersection of west Main Street and Austin Street and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468800730045,
+     32.747721625896
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-10-17",
+    "mentions": 2,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468800730045,
+     32.747721625896
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 CENTER ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-02-18",
+    "mentions": 8,
+    "sample": "Consider approval of a site plan for 306 N. Center Street, Forney, Texas, and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471361365719,
+     32.745161462897
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 10,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475152006846,
+     32.749866151291
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "306 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46780759087,
+     32.770799705035
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "308 BLUFFVIEW CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-08-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46780759087,
+     32.770799705035
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "308 BLUFFVIEW CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47138180137,
+     32.745141027247
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "308 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-09-01",
+    "mentions": 3,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470041467306,
+     32.746142052491
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "309 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-08-02",
+    "mentions": 5,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.462878887992,
+     32.745979671118
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "596 N CHESTNUT ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-10-02",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468054093198,
+     32.744146920085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "595 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-10-02",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466278415917,
+     32.770399357515
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "31 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-12-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474863630526,
+     32.748397623018
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 BORDER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-03-06",
+    "mentions": 3,
+    "sample": "Consider approval of a request for alternative exterior materials to be used for the construction of a single-family home at 324 Border Street, City of Forney, Texas and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.456838971906,
+     32.753625006438
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 INDUSTRIAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-07-07",
+    "mentions": 5,
+    "sample": "Hold a public hearing and discuss and consider an appeal of a Planning and Zoning Commission recommendation of denial for an Ordinance approving a conditional use permit for truck rental, auto leasing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475770221227,
+     32.750374067595
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-11-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465345723142,
+     32.7490174493
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "606 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-09-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466829059765,
+     32.745488956087
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "605 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-12-17",
+    "mentions": 7,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465415398591,
+     32.748961708943
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "604 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-09-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46684107322,
+     32.745501289902
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "603 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-08-13",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466853086674,
+     32.745513623717
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-02-05",
+    "mentions": 2,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.444153733308,
+     32.75253002725
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 RIDGECREST RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 3,
+    "sample": "b. Cause Number 109658-CC2, EQK Bridgeview Plaza, LLC v. City of Forney, Texas. c. Planned Development with Ridgecrest Road Extension."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.41407711226,
+     32.750444219114
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3101 CLEAR SPRINGS DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-09-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469990820141,
+     32.746091688263
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "311 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-09-06",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a request by [name withheld] of Enos to close Main Street on Saturday, December 8, 2018, for a special event."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475865433547,
+     32.750292098683
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "311 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46874788077,
+     32.747758989103
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "312 CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-09-17",
+    "mentions": 1,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.456852081168,
+     32.75357761142
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "312 INDUSTRIAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 3,
+    "sample": "Hold a public hearing and discuss and consider an appeal of a Planning and Zoning Commission recommendation of denial for an Ordinance approving a conditional use permit for truck rental, auto leasing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471422672672,
+     32.745100155946
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "312 S CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-08-11",
+    "mentions": 2,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475245326355,
+     32.742442484526
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "609 MAPLE AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-06-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473307403408,
+     32.74057962213
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "607 MULBERRY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-10-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467775393966,
+     32.743865954958
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "607 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-12-03",
+    "mentions": 7,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467348716056,
+     32.734692111556
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "313 PINEWOOD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-07-05",
+    "mentions": 10,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466817046311,
+     32.745476622271
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "607 E BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-05-23",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471271089152,
+     32.772421651421
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "314 HILLSIDE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476483647928,
+     32.750800014987
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "315 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-19",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.444120796411,
+     32.752357108472
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "613 RIDGECREST RD, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-03-07",
+    "mentions": 3,
+    "sample": "b. Cause Number 109658-CC2, EQK Bridgeview Plaza, LLC v. City of Forney, Texas. c. Planned Development with Ridgecrest Road Extension."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471001595682,
+     32.731947803165
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "612 CHESTNUT TRL, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-10-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.467674077612,
+     32.743765302063
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "611 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-11-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470237711498,
+     32.75246379587
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "318 W BUFFALO ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-05-21",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.477101862308,
+     32.751307931291
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "319 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466687628475,
+     32.745524574548
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "610 E BROAD ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-05-05",
+    "mentions": 1,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to approve a conditional use permit for ‘Auto Repair (Minor)’ and ‘Auto Tire Repair /Sales (Indoor)’ uses to operate at ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455999826119,
+     32.764295872318
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "610 TUMBLEWEED DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-03-26",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466085707898,
+     32.770396907837
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "32 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-04-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.456301175418,
+     32.750004158869
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "32 MUSTANG CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-09-07",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468399593513,
+     32.744316354862
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "614 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2015-07-21",
+    "mentions": 1,
+    "sample": "Consider approval of a site plan for 127 West Main Street, located at the intersection of west Main Street and Austin Street and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.460710819417,
+     32.759900174509
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "614 AZALEA CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47541407267,
+     32.747776567572
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "324 BORDER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2014-07-15",
+    "mentions": 2,
+    "sample": "Consider approval of a request for alternative exterior materials to be used for the construction of a single-family home at 324 Border Street, City of Forney, Texas and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468642182222,
+     32.747833715516
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "324 CENTER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-05-07",
+    "mentions": 1,
+    "sample": "Public Hearing Items Appropriateness, In Accordance With The Historic Overlay Zone District Regulations, For Exterior Changes To The Main Structure At 306 S. Center Street, Forney, Texas. EXHIBITS- 30..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475430685991,
+     32.747757698122
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "326 BORDER ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-03-21",
+    "mentions": 1,
+    "sample": "Consider approval of a request for alternative exterior materials to be used for the construction of a single-family home at 324 Border Street, City of Forney, Texas and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475133214657,
+     32.742444449108
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "326 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-08-17",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407547341036,
+     32.746849587504
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1606 WARRINGTON WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.407682338838,
+     32.746865055386
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1607 WARRINGTON WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-09-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.447904617719,
+     32.748642018704
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "162 KROGER DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-31",
+    "mentions": 1,
+    "sample": "Consider approval of a preliminary plat for Kroger Drive North Addition, Lots 1 \u0026 2, Block A, generally located west of FM 548 and north of Kroger Drive within the Forney Marketplace Planned Developme..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.406569925734,
+     32.728367694106
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16311 PRAIRIE MEADOW, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-03-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466180463474,
+     32.770479267847
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "33 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-12-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.479843879358,
+     32.744305856569
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "330 KINGS COURT DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2018-04-17",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473871945998,
+     32.732045680179
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "333 CYPRESS CT, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2023-10-17",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.415890952621,
+     32.725226539356
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1669 DEERPATH DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472725015341,
+     32.748715275322
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "167 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-09-01",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.433780859472,
+     32.798480220623
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "16983 VALLEY VW, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-08-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468837372399,
+     32.769064160931
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "17 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-12-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.449121562407,
+     32.751984329111
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "172 TRAILHOUSE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-03-03",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466918205486,
+     32.743261812962
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "177 N CHESTNUT ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2021-11-02",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469003773084,
+     32.767157181935
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18 ESTATE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474887370194,
+     32.742374838469
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "181 COLLEGE AVE, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-08-15",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a site plan for Forney Community Ministries, located at 202 W. College Avenue. Exhibits-Forney Community Ministries Building.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.449170584905,
+     32.75194091094
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "182 TRAILHOUSE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-12",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.419597652675,
+     32.720603242767
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1896 S GATEWAY BLVD, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-04-01",
+    "mentions": 3,
+    "sample": "Consider approval of a site plan for Goodyear, located at the southwest corner of S. Gateway Boulevard and U.S. Highway 80. Exhibits-Goodyear Site Plan.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468379566168,
+     32.76918079096
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "19 LOVERS LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-04-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.398514199315,
+     32.743192157407
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1009 YORK CT, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-10-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469513297036,
+     32.749806332823
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 W AIMEE ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2023-06-27",
+    "mentions": 25,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470455495536,
+     32.746551143479
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-07-21",
+    "mentions": 509,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.480846624912,
+     32.762856434806
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 KELLI DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472366431187,
+     32.748347254681
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-05-05",
+    "mentions": 96,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474183360221,
+     32.747091828086
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 HOUSTON ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-04-16",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455482928283,
+     32.771406542512
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 REPUBLIC LN, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2015-11-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.449417300795,
+     32.738489633027
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 TROPHY TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-01-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470472128178,
+     32.74915536744
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 W BROAD ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-07-10",
+    "mentions": 1,
+    "sample": "Public Hearing Items / Action on Public Hearing Items a. Public hearing on the proposed economic development project Forney Legacy Holdings, LLC “Phase II of the Village Gateway Project”. b. Publi..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47317219064,
+     32.74935540287
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "192 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-07-10",
+    "mentions": 1,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.458670969407,
+     32.702633269932
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10125 HIGH COUNTRY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-09-04",
+    "mentions": 2,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to zone property to Planned Development District with single-family residential base zoning. The property consists of approximat..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.450772137096,
+     32.734132899248
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1017 ELLIS WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-07-05",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476722761853,
+     32.761154462212
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 CASSANDRA DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-08-03",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.420680296895,
+     32.771698984063
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1022 BRIGHAM DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-01-16",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.409925143604,
+     32.727080361567
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10229 HIGHLAND PRAIRIE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-07-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47597668961,
+     32.800915165741
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1024 INGRAM DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.410080941675,
+     32.727219244442
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10251 HIGHLAND PRAIRIE LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-07-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.475563993506,
+     32.761665168559
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 COLE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470454256127,
+     32.74654993044
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-07-12",
+    "mentions": 1,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455789557803,
+     32.756571342398
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 LIGHTNING TRL, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-03-01",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455789557803,
+     32.756571342398
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 LIGHTNING TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-03-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472964071444,
+     32.748960622416
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2026-02-03",
+    "mentions": 18,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.452420087563,
+     32.730571046621
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1033 HONDO LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-08-13",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.454976186054,
+     32.729405307668
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1036 LUFKIN LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-09-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.447215354577,
+     32.750823504985
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 COWBOY DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.469295571498,
+     32.749764714981
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 E AIMEE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-09-17",
+    "mentions": 6,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471535197636,
+     32.747668104179
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2022-10-27",
+    "mentions": 1,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474413608268,
+     32.762775967349
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 JASON DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471672483569,
+     32.750835427958
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-03-06",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.453376018892,
+     32.744676883247
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 REGAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-10-08",
+    "mentions": 2,
+    "sample": "Consider approval of a site plan for the North Texas Municipal Water District maintenance facility, generally located north of East Broad Street and west of Regal Drive and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.450362959791,
+     32.733777115417
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1041 ELLIS WAY, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47650530353,
+     32.7653432898
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.47650530353,
+     32.7653432898
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 DARCIE DR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-05-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.470453016718,
+     32.746548717402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 E MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2023-05-09",
+    "mentions": 7,
+    "sample": "Discussion/Action Items a. Discussion and possible action regarding a Performance Agreement between the FEDC and Project Health. b. Discussion and possible action regarding the lease renewal agreement..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.4555216463,
+     32.74357252989
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 HUNTERS CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-02-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472496653189,
+     32.750304957995
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2020-02-06",
+    "mentions": 4,
+    "sample": "McGraw Street Project”."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468181674902,
+     32.771945108543
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 VIRGINIA ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2022-04-07",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.459322714748,
+     32.757385346165
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 BOWIE ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-05-08",
+    "mentions": 3,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance amending the City of Forney Comprehensive Plan, specifically to amend the future land use map designation from Commercial to Res..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471684057848,
+     32.74782780854
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-08-14",
+    "mentions": 18,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.46980169936,
+     32.773418821113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 HILLSIDE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2024-11-12",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471684057848,
+     32.74782780854
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 MAIN ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-07-05",
+    "mentions": 2,
+    "sample": "Consider approval of a replat of East Main Pine Addition, Block 45, Lots 1 and 2, located north of East Main Street and west of Chestnut Street. (Staff/Planning and Zoning Commission recommend approva..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.471557767207,
+     32.748337820914
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 S BOIS D'ARC ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-06-07",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.484235764277,
+     32.713589125062
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10601 WALNUT LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-02-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.451872537966,
+     32.708031368741
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10650 HIGH COUNTRY LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-08-07",
+    "mentions": 5,
+    "sample": "Hold a public hearing and discuss and consider approval of an Ordinance to zone property to Planned Development District with single-family residential base zoning. The property consists of approximat..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.431217584516,
+     32.714427378823
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10689 JENNIFER CIR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-19",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.4745494052,
+     32.744861709595
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.4745494052,
+     32.744861709595
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-01-28",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468446485813,
+     32.750378073308
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 E BUFFALO ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2019-12-09",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473782228639,
+     32.745745092234
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-11-20",
+    "mentions": 6,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473056640316,
+     32.734940863113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 GREENFIELD TRL, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-02-04",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472483743625,
+     32.750315795652
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2018-07-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472483743625,
+     32.750315795652
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 N MCGRAW ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2013-09-17",
+    "mentions": 2,
+    "sample": "Consider approval of a site plan for 107 South McGraw Street, located at the northwest intersection of South McGraw Street and Pacific Street, and take any action necessary."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468204342785,
+     32.771926548264
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "107 VIRGINIA ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.474633925023,
+     32.744767360609
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 E BROOKS ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2017-03-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.472544840363,
+     32.747691370387
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 W TRINITY ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-04-02",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of a contract with Pacheco Koch Consulting Engineers, Inc., for the Trinity Street construction design, in an amount not to exceed $118,000, and authorize the City Manage..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466990213501,
+     32.741727136993
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 WINDSOR, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2016-04-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.481677654092,
+     32.715705235492
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10835 WALNUT LN, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-09-16",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476685067337,
+     32.761392441193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 CASSANDRA DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2021-09-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.476534303214,
+     32.765428476393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 DARCIE DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2016-01-07",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.473758727075,
+     32.745725942808
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 E CHURCH ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-11-20",
+    "mentions": 9,
+    "sample": "Public hearing to discuss and consider a request for a certificate of appropriateness, in accordance with the Historic Overlay Zone district regulations, for an accessory structure to be constructed a..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.455044076323,
+     32.750844325268
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 INDUSTRIAL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2026-07-21",
+    "mentions": 4,
+    "sample": "Hold a public hearing and discuss and consider an appeal of a Planning and Zoning Commission recommendation of denial for an Ordinance approving a conditional use permit for truck rental, auto leasing..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.416107355599,
+     32.712377534905
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "10911 HELMS TRL, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2025-01-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.466308305419,
+     32.766043336381
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "628 HERITAGE HILL DR, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2025-03-18",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.465636139506,
+     32.746097844207
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "624 E AIMEE ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2017-11-21",
+    "mentions": 1,
+    "sample": "Consider approval of the authorization to allow staff to seek bids for the improvements on sanitary sewer services along Aimee Street, and all related issues. Meeting 12.04.2018.pdf"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.464509617753,
+     32.749686333587
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "630 CEDAR ST, FORNEY, TX, 75126",
+    "exact": true,
+    "last": "2020-11-03",
+    "mentions": 11,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -96.468263511727,
+     32.744179166697
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "636 E MAIN ST, FORNEY, TX, 75126",
+    "exact": false,
+    "last": "2019-02-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  }
+ ]
+}

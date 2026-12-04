@@ -1,0 +1,4646 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087667122653,
+     30.200720560582
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "730 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.0877996914,
+     30.200718703852
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "731 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.10147682536,
+     30.189645984301
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "740 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.02829713572,
+     30.17571074036
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "749 CATTLE TRAIL DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-07-26",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087671951149,
+     30.200978080992
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "750 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087637381983,
+     30.201170247526
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "766 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-02",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.129035827879,
+     30.197296600187
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "767 BUNKER RANCH BLVD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-03-22",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of recommendation regarding VAR2022-0001: an application for a variance to allow an encroachment into the side building setback for a property located at 767 Bunker Ra..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087724188159,
+     30.201301450295
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "775 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.077863136825,
+     30.207843451706
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "778 FOUNDERS RIDGE, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of the construction of a Founders Memorial Park monument sign by Cannon Ranch at the intersection of Ranch Road 12 and Founders Park Road."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.101012656738,
+     30.189548323352
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "791 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102284543981,
+     30.189616343268
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "810 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099407796642,
+     30.189717520654
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "502 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08817847213,
+     30.197867033661
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "505 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.070215797538,
+     30.167440111534
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "823 POST OAK DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-03-22",
+    "mentions": 13,
+    "sample": "Public hearing and recommendation regarding ZA2024-002: an application for a zoning map amendment from Agriculture (AG) to Government/Utility/Institutional (GUI) for the St. Martin de Porres Catholic ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092663765447,
+     30.192172315372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-06-04",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102558491204,
+     30.189606290168
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "826 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092663765447,
+     30.192172315372
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "509 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-05-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.078639324541,
+     30.207164990348
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "831 FOUNDERS RIDGE, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of the construction of a Founders Memorial Park monument sign by Cannon Ranch at the intersection of Ranch Road 12 and Founders Park Road."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092706804214,
+     30.192280721391
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "510 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-02-09",
+    "mentions": 6,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092706804214,
+     30.192280721391
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "510 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-02-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09268914548,
+     30.192165242248
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-07-28",
+    "mentions": 554,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088152465231,
+     30.197938891586
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09268914548,
+     30.192165242248
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "511 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.103379019704,
+     30.189583382308
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "874 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.071011468575,
+     30.274566874232
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "513 S LARIAT CIR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-02-06",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088136563774,
+     30.197988535154
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "515 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088120662317,
+     30.198038178722
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "519 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 47,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.103824506426,
+     30.189576158214
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "900 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099564270862,
+     30.189712793341
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "520 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093647127762,
+     30.211484025002
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "524 CORTARO DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-07-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.118598101411,
+     30.208751004385
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5285 BELL SPRINGS RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-05-26",
+    "mentions": 17,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.103995847473,
+     30.189573379717
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "910 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-07-26",
+    "mentions": 4,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.118519598789,
+     30.206469595057
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "5307 BELL SPRINGS RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 37,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099825061229,
+     30.189704914487
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "550 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102138864745,
+     30.158333173474
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "945 HOG HOLLOW RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09819014268,
+     30.189748102551
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "362 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.171611389153,
+     30.141295120292
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "365 POCO RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-07-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.171611389153,
+     30.141295120292
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "365 POCO RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-07-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.01957937344,
+     30.196033013674
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "950 SUNSET CANYON DR S, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-07-28",
+    "mentions": 19,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.047197996249,
+     30.203205916257
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "553 DAYRIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-01-21",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.104851985192,
+     30.189560729236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "960 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087827019892,
+     30.198530768767
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "560 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.104381398839,
+     30.176133653131
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "565 PEAKSIDE CIR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-12-02",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.079332417225,
+     30.20956087885
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "570 FOUNDERS RIDGE, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 4,
+    "sample": "Discuss and consider approval of the construction of a Founders Memorial Park monument sign by Cannon Ranch at the intersection of Ranch Road 12 and Founders Park Road."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090646655376,
+     30.192828018615
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-05-02",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087905729449,
+     30.19873327103
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "575 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-04-04",
+    "mentions": 1,
+    "sample": "Public hearing, discussion, and possible action on COA 2026-003: a Certificate of Appropriateness for a shed to office conversion located at 766 Old Fitzhugh Rd in the Old Fitzhugh Historic District. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090646655376,
+     30.192828018615
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "380 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087905729449,
+     30.19873327103
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "575 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-06-25",
+    "mentions": 5,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087898585353,
+     30.198758275364
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "577 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-10-18",
+    "mentions": 2,
+    "sample": "Public hearing, discussion, and possible action on COA 2026-003: a Certificate of Appropriateness for a shed to office conversion located at 766 Old Fitzhugh Rd in the Old Fitzhugh Historic District. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090720840424,
+     30.192704771657
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "381 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-11-07",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.032099847147,
+     30.192142795787
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "264 AMERICAN WAY, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-02-12",
+    "mentions": 7,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0021: an application to consider a Replat for lots 1B, 1C, and 1 D of the Caliche Hill Section 1 Subdivision for property located ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.125158259468,
+     30.236633840442
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "3850 BELL SPRINGS RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.057341736586,
+     30.214666827541
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "391 MOONLIT STREAM PASS, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.100260157225,
+     30.189690632631
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "600 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-09-28",
+    "mentions": 8,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097176807506,
+     30.195833124013
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "391 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-03-23",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2021-0065: an application for Heritage Phase 2 Final Plat for a 69.999 acre tract located on Sportsplex Drive out of the Philip A. Smith Survey. Applicant: [name withheld], ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.100260157225,
+     30.189690632631
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "600 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-05-26",
+    "mentions": 19,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099643445257,
+     30.290334165174
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "397 JULIEANNE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.10173438303,
+     30.121978867519
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 GATLIN CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087833158584,
+     30.199057854161
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "601 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.083701754239,
+     30.18533481135
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "271 SPORTS PARK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-03-24",
+    "mentions": 5,
+    "sample": "Public hearing, discussion, and consideration of approval of VAR2024-007: a variance request to allow two buildings within the front setback at 235 Sports Park Road. Applicant: [name withheld] a. Appl..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087697435114,
+     30.199063714741
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "602 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-03-05",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.098518748751,
+     30.189742108196
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088615106414,
+     30.196580491879
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "400 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.073812351017,
+     30.179986109211
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "611 BUTLER RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-09-28",
+    "mentions": 14,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0028: an application to consider a Replat for lots 1-A-1, Block A of Counts Tracts and Lot 3, Block A of Counts Estates Phase 1 fo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.041434378855,
+     30.201441583411
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "613 HAZY HILLS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 4,
+    "sample": "Public hearing, discussion, and decision for VAR2026-002: variance request to construct an accessory structure within the rear building setback at 613 Hazy Hills Loop in the Headwaters subdivision dev..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.126918334162,
+     30.218044263414
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "613 YELLOW BELL RUN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-08-27",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.071590978803,
+     30.172465527686
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "615 SPANISH OAK TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-10-08",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09121796661,
+     30.130135175947
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "403 K C MEMORY LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2025-01-28",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of VAR2024-011: a subdivision variance request to allow a flag lot within the Morganville Subdivision located at 403 KC Memory Lane. Applicant: [name withheld] a. Appl..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09134490554,
+     30.192693108466
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "404 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08918274398,
+     30.195126438736
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "280 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-04-12",
+    "mentions": 1,
+    "sample": "Public hearing, discussion, and possible action on COA 2026-003: a Certificate of Appropriateness for a shed to office conversion located at 766 Old Fitzhugh Rd in the Old Fitzhugh Historic District. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.070276378094,
+     30.198879200736
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "406 SUE PEAKS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 1,
+    "sample": "Conditional approval of SUB2021-0061: an application for Big Sky Ranch Phase 3 Final Plat for a 81.71 acre tract located at the intersection of Sue Peaks Loop and Diablo Rim Terrace out of the Philip ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.042692488169,
+     30.19966658102
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "410 HAZY HILLS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-06-14",
+    "mentions": 2,
+    "sample": "Public hearing, discussion, and decision for VAR2026-002: variance request to construct an accessory structure within the rear building setback at 613 Hazy Hills Loop in the Headwaters subdivision dev..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08868304667,
+     30.196742561521
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "411 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-09-22",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.186638270234,
+     30.336600948192
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "414 BLUFF TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-02-12",
+    "mentions": 1,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.18395346632,
+     30.333864588581
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 BLUFF TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-07-28",
+    "mentions": 4,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082298648858,
+     30.210957561895
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "419 FOUNDERS RIDGE, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-06-20",
+    "mentions": 13,
+    "sample": "Public hearing and consideration of approval of COA2024-0006: an Application for a Certificate of Appropriateness for the installation of shutters on the Pound House Farmstead home, an individual land..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.02987258448,
+     30.192872820789
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 S CANYONWOOD DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.02987258448,
+     30.192872820789
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "200 S CANYONWOOD DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-05-25",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0021: an application to consider a Replat for lots 1B, 1C, and 1 D of the Caliche Hill Section 1 Subdivision for property located ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.028164491503,
+     30.170500201045
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "420 HORSE TRAIL DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-10-25",
+    "mentions": 4,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0010: an application to consider a Replat for Lot 2 of the Rancho Bella Subdivision for property located at 340 Horse Trail Drive,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087647808673,
+     30.199690478942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "650 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097564103055,
+     30.189763079554
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097564103055,
+     30.189763079554
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.12383656785,
+     30.186968732058
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "2004 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 23,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097564103055,
+     30.189763079554
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.084226934885,
+     30.176574273753
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "201 BLUE RIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-03-24",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of a recommendation regarding CUP2020-0010: an application to consider a conditional use permit to allow for an accessory dwelling unit at the property located at 693 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097381219853,
+     30.195966680978
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "421 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2021-0065: an application for Heritage Phase 2 Final Plat for a 69.999 acre tract located on Sportsplex Drive out of the Philip A. Smith Survey. Applicant: [name withheld], ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093448857775,
+     30.190942337464
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "427 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-10-28",
+    "mentions": 3,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092420497113,
+     30.211114368446
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "429 CORTARO DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-07-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.083294707448,
+     30.207260617573
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "430 GOODNIGHT TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-11-09",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of recommendation regarding VAR2021-0021: an application for a variance to allow a structure to be built within the rear setback at 430 Goodnight Trail. Applicant: [na..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088450403179,
+     30.19694012395
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "430 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 6,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.10487865475,
+     30.191609180498
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 RAMIREZ LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.101007539079,
+     30.1896632058
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "686 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.091499107771,
+     30.190583310746
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "435 HAYS ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-10-06",
+    "mentions": 2,
+    "sample": "Consultation with Attorney regarding legal issues related to code violations within the Hays Street Historic District . . Consultation with Attorney, 551.071"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090972197918,
+     30.214236639004
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "290 RANCH RIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-04-15",
+    "mentions": 3,
+    "sample": "Public hearing, discussion, and consideration of approval of VAR2026-003: a variance request to reduce the lot size requirement for the property located at 11704 Crumley Ranch Road. Applicant: [name w..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.076879550302,
+     30.176539109996
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "693 BLUE RIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-12-16",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of a recommendation regarding CUP2020-0010: an application to consider a conditional use permit to allow for an accessory dwelling unit at the property located at 693 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.121554834232,
+     30.217279657973
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "135 CHERRY SAGE CT, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-06-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.056717395974,
+     30.213367879445
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "292 MOONLIT STREAM PASS, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.164805504527,
+     30.22254234746
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "449 TWIN OAKS TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-12-13",
+    "mentions": 6,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.085166425802,
+     30.198735514561
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 GRAND PRAIRIE CIR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-10-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.042910545256,
+     30.203040782113
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "203 TERRA TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087659879911,
+     30.200334279967
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "700 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089683585965,
+     30.19283934294
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "296 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2023-10-05",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093749134809,
+     30.213430535953
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1373 BEARKAT CANYON DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-07-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090298194713,
+     30.19272351592
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "299 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-11-07",
+    "mentions": 14,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.078238704214,
+     30.166763557917
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "451 OAK SPRINGS DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-06-22",
+    "mentions": 2,
+    "sample": "Public Hearing and consideration of a recommendation regarding CUP2021-0004: an application to consider a conditional use permit to allow for the use “Accessory Dwelling” located at 451 Oak Spring..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.055056013568,
+     30.236878380521
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13755 SILVER CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-07-28",
+    "mentions": 11,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089234219822,
+     30.192845855477
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "204 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090298194713,
+     30.19272351592
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "299 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 21,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.121894183047,
+     30.222701035728
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "7000 SETTLERS TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09172205306,
+     30.179688078726
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "701 NEEDHAM RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-06-27",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.029729769963,
+     30.192806961735
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "205 S CANYONWOOD DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-10-25",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089703123623,
+     30.192839059786
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-03-05",
+    "mentions": 7,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09656646017,
+     30.193197564867
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "300 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-02-09",
+    "mentions": 34,
+    "sample": "Conditional approval of SUB2021-0065: an application for Heritage Phase 2 Final Plat for a 69.999 acre tract located on Sportsplex Drive out of the Philip A. Smith Survey. Applicant: [name withheld], ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089243988652,
+     30.1928457139
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "206 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2023-11-02",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.200047932767,
+     30.184963746425
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "7199 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089068172367,
+     30.192732515874
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "207 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090308731411,
+     30.192723515921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099216550373,
+     30.18972329848
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "480 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.124506283502,
+     30.204464665687
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "140 ARROWHEAD RANCH BLVD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-08-23",
+    "mentions": 3,
+    "sample": "Disapproval of a plat for the reasons set forth in the item SUB2021-0030: a Final Plat for Bunker Ranch Phase 4 an approximately 38.94 acre tract out of the Benjamin F. Hanna Survey No. 28, Abstract N..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089239093549,
+     30.195404028475
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "301 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093788346006,
+     30.190740151461
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "489 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.086494477286,
+     30.192274874147
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "140 E MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-09-18",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08983457999,
+     30.192838107278
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "302 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-07-11",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089855214357,
+     30.192838107279
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "304 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2023-07-06",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096868503471,
+     30.189779720668
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "210 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-08-23",
+    "mentions": 11,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.118874842946,
+     30.218909416474
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4900 BELL SPRINGS RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-12-28",
+    "mentions": 8,
+    "sample": "Conditional approval of SUB2022-0029: an application for the Vitolich Plaza Lot 1 Replat for a 7.26 acre tract located on Bell Springs Road north of Daisy Lane. Applicant: [name withheld]."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.118608520427,
+     30.219945342006
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "4901 BELL SPRINGS RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-12-28",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2022-0029: an application for the Vitolich Plaza Lot 1 Replat for a 7.26 acre tract located on Bell Springs Road north of Daisy Lane. Applicant: [name withheld]."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090329804808,
+     30.192723515921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "305 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093376295832,
+     30.211428412683
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "498 CORTARO DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-08-22",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089834579996,
+     30.192723515904
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "211 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-11-07",
+    "mentions": 9,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092115914255,
+     30.190574845887
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "499 HAYS ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-10-07",
+    "mentions": 2,
+    "sample": "Consultation with Attorney regarding legal issues related to code violations within the Hays Street Historic District . . Consultation with Attorney, 551.071"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089288002015,
+     30.194299069436
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "214 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.126744446593,
+     30.196047697147
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1053 PINK GRANITE BLVD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-01-14",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.103995387356,
+     30.195583392387
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "106 BONNIE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-01-25",
+    "mentions": 2,
+    "sample": "Public hearing and recommendation regarding ZA2024-004: an application for a zoning map amendment from Single Family Residential - Low Density (SF-1) to Local Retail (LR) for the 0.77 acres located at..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.12999104423,
+     30.19446002633
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "147 STOCKMAN DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.058734410968,
+     30.249583219175
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "215 W FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-06-06",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089420581017,
+     30.194299069441
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "215 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 12,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.140805201793,
+     30.197464991349
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 BLUE CREEK DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.03269650163,
+     30.193140200593
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "149 AMERICAN WAY, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-04-25",
+    "mentions": 6,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0021: an application to consider a Replat for lots 1B, 1C, and 1 D of the Caliche Hill Section 1 Subdivision for property located ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090898065075,
+     30.190538392223
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "216 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-10-05",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of recommending an Ordinance approving a Zoning Map Amendment regarding ZA2026-001: Rezoning the 0.3 acre lot located at 200 Bluff St from “Single-family attached re..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089917117459,
+     30.192838107281
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.079554334308,
+     30.227123274244
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "149 SHELTON RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 5,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090898065075,
+     30.190538392223
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "216 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2023-10-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.075604018306,
+     30.179880497858
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 BUTLER RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-06-22",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0028: an application to consider a Replat for lots 1-A-1, Block A of Counts Tracts and Lot 3, Block A of Counts Estates Phase 1 fo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082375978564,
+     30.176164170162
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "108 BOBWHITE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 2,
+    "sample": "Approval of SUB2022-0026: an application for the Blue Ridge Section 1 Replat for a 2.00 acre tract located at 101 Bob White Cove. Applicant: [name withheld], Keepers Land Planning."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.031582817682,
+     30.241723895278
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "14909 FITZHUGH PL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Public hearing, discussion, and possible action on COA 2026-003: a Certificate of Appropriateness for a shed to office conversion located at 766 Old Fitzhugh Rd in the Old Fitzhugh Historic District. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089288002014,
+     30.194324824858
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "216 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089073552348,
+     30.195500168236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 26,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.048042283545,
+     30.205719030704
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1491 HAZY HILLS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Public hearing, discussion, and decision for VAR2026-002: variance request to construct an accessory structure within the rear building setback at 613 Hazy Hills Loop in the Headwaters subdivision dev..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090898065075,
+     30.190538392223
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "216 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-12-10",
+    "mentions": 9,
+    "sample": "Conditional approval of SUB2022-0002: an application for the Hays Street Subdivision final plat for a 1.855 acre tract out of the Phillip A. Smith Survey located at 102 South Bluff Street. Applicant: ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.132034455147,
+     30.191405312144
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1494 BUNKER RANCH BLVD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of recommendation regarding VAR2022-0001: an application for a variance to allow an encroachment into the side building setback for a property located at 767 Bunker Ra..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089073552348,
+     30.195500168236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-05-25",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.092577287552,
+     30.192316816195
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-10-28",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089073552348,
+     30.195500168236
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "310 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-05-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.083455274142,
+     30.227439032428
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 SHELTON RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-08-27",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.084518630467,
+     30.210812641776
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "219 FOUNDERS RIDGE, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-06-06",
+    "mentions": 1,
+    "sample": "Discuss and consider approval of the construction of a Founders Memorial Park monument sign by Cannon Ranch at the intersection of Ranch Road 12 and Founders Park Road."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089201945792,
+     30.195528738789
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "311 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-09-02",
+    "mentions": 15,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.068817045908,
+     30.199153308917
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "500 SUE PEAKS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2021-0061: an application for Big Sky Ranch Phase 3 Final Plat for a 81.71 acre tract located at the intersection of Sue Peaks Loop and Diablo Rim Terrace out of the Philip ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.104722438871,
+     30.194829845352
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "109 BONNIE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 3,
+    "sample": "Public hearing and recommendation regarding ZA2024-004: an application for a zoning map amendment from Single Family Residential - Low Density (SF-1) to Local Retail (LR) for the 0.77 acres located at..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.103404021994,
+     30.19390148255
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "220 RETHA DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-04-05",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102286941519,
+     30.191481693015
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "221 RAMIREZ LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-07-13",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of recommendation regarding CUP2021-0005: an application for Conditional Use Permit for an Accessory Dwelling Unit for property located at 221 Ramirez Lane, Dripping S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08997902056,
+     30.192838107283
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "316 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102964966328,
+     30.205381470759
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "221 RUNNING DEER LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-10-05",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088196417826,
+     30.197821486347
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-03-26",
+    "mentions": 11,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089322139285,
+     30.192844581285
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "222 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-01",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097964976997,
+     30.196481803964
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-09-27",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2021-0065: an application for Heritage Phase 2 Final Plat for a 69.999 acre tract located on Sportsplex Drive out of the Philip A. Smith Survey. Applicant: [name withheld], ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.094058927596,
+     30.208063383335
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "501 SPRINGLAKE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-12-28",
+    "mentions": 9,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0036: an application to consider a Replat for an approximately 18.58 acre tract located at 501 Springlake Drive, Dripping Springs,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089188390498,
+     30.193497622302
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "150 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.050508786467,
+     30.176403191207
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1510 E CREEK DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-07-11",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.186851654823,
+     30.331382735571
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1516 LIVE OAK CANYON RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-08-25",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090123461131,
+     30.192838107289
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "330 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-11-07",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.054767235971,
+     30.217641970241
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "228 CRESCENT MOON CT, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088990988746,
+     30.195740879155
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "330 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089288002006,
+     30.19447935739
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "228 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-02-12",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090144095498,
+     30.19283810729
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "332 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-11-07",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097042403367,
+     30.189775560389
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "230 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.165897803189,
+     30.192388200037
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "333 MADERA WAY, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-10-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.028033779014,
+     30.17152486895
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "155 HORSE TRAIL DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-01-26",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0010: an application to consider a Replat for Lot 2 of the Rancho Bella Subdivision for property located at 340 Horse Trail Drive,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.083313171008,
+     30.173409044226
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "230 POST OAK DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 21,
+    "sample": "Public hearing and recommendation regarding ZA2024-002: an application for a zoning map amendment from Agriculture (AG) to Government/Utility/Institutional (GUI) for the St. Martin de Porres Catholic ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.091856670565,
+     30.190303061813
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "231 HAYDON STR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-01-13",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of approval of COA2021-0008: Application for Certificate of Appropriateness to repaint an existing non-contributing residence for property located at 231 and 241 Haydo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090890412464,
+     30.19004641229
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "340 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-03-03",
+    "mentions": 2,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.043331800249,
+     30.193788487355
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "111 HAYS COUNTRY ACRES RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-02-28",
+    "mentions": 2,
+    "sample": "Conditional approval of SUB2022-0049: an application for the Serenity Hills Preliminary Plat for a 104.335 acre tract located at 1111 Hays Country Acres Road out of the Richard Vaughan Survey. Applica..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.027092872252,
+     30.172573764693
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "340 HORSE TRAIL DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-01-26",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0010: an application to consider a Replat for Lot 2 of the Rancho Bella Subdivision for property located at 340 Horse Trail Drive,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.044603874288,
+     30.1884977648
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1111 HAYS COUNTRY ACRES RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-12-10",
+    "mentions": 10,
+    "sample": "Conditional approval of SUB2022-0049: an application for the Serenity Hills Preliminary Plat for a 104.335 acre tract located at 1111 Hays Country Acres Road out of the Richard Vaughan Survey. Applica..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.027092872252,
+     30.172573764693
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "340 HORSE TRAIL DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 4,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0010: an application to consider a Replat for Lot 2 of the Rancho Bella Subdivision for property located at 340 Horse Trail Drive,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.08488287395,
+     30.185292700565
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "235 SPORTS PARK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-03-26",
+    "mentions": 18,
+    "sample": "Public hearing, discussion, and consideration of approval of VAR2024-007: a variance request to allow two buildings within the front setback at 235 Sports Park Road. Applicant: [name withheld] a. Appl..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090890412464,
+     30.19004641229
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "340 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-01-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090925603035,
+     30.191384229764
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of recommending an Ordinance approving a Zoning Map Amendment regarding ZA2026-001: Rezoning the 0.3 acre lot located at 200 Bluff St from “Single-family attached re..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093033038059,
+     30.191297446254
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "343 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093249325857,
+     30.191236894346
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "112 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09054053877,
+     30.192723515929
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "345 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-03-03",
+    "mentions": 2,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.086435501933,
+     30.215702123293
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1121 BUFFALO CANYON DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-03-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09054053877,
+     30.192723515929
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "345 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-01-13",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09674261719,
+     30.189668097014
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "241 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.126718343892,
+     30.197693990769
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "346 DALLY CT, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.094211723958,
+     30.190478212193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.03925348394,
+     30.192150725111
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "241 FROG POND LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 36,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090288536068,
+     30.192838107295
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "346 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2020-08-06",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.120796860078,
+     30.204653239131
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "113 TIGER LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-12-16",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.091855637253,
+     30.190210063336
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "241 HAYDON STR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2022-01-13",
+    "mentions": 2,
+    "sample": "Public hearing and consideration of approval of COA2021-0008: Application for Certificate of Appropriateness to repaint an existing non-contributing residence for property located at 231 and 241 Haydo..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.095254899247,
+     30.189830204572
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "161 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.048761481933,
+     30.20304321213
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "347 DAYRIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.115986096286,
+     30.187667959557
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1610 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2020-12-16",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of recommending an Ordinance approving a Zoning Map Amendment regarding ZA2025-002: Rezoning the 14-acre Fellers tract located at 1300 Creek Rd from Agriculture (AG) t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096373388405,
+     30.194167124263
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "249 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-12-10",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.026860935689,
+     30.251570223747
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "11704 CRUMLEY RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-04-28",
+    "mentions": 3,
+    "sample": "Public hearing, discussion, and consideration of approval of VAR2026-003: a variance request to reduce the lot size requirement for the property located at 11704 Crumley Ranch Road. Applicant: [name w..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096373388405,
+     30.194167124263
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "249 SPORTSPLEX TRL, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2023-10-24",
+    "mentions": 18,
+    "sample": "Conditional approval of SUB2021-0065: an application for Heritage Phase 2 Final Plat for a 69.999 acre tract located on Sportsplex Drive out of the Philip A. Smith Survey. Applicant: [name withheld], ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.548042445577,
+     30.211776421427
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12 BROOKSEDGE CT, SPRING, TX, 77382",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089458902893,
+     30.192842599209
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "250 W MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2025-06-09",
+    "mentions": 1,
+    "sample": "Update regarding TIRZ Priority Project - Mercer Street Paseo Project. Keenan Smith, TIRZ Project Manager and City Engineer Chad Gilpin"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089269073785,
+     30.194752440339
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "250 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 3,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.143188779762,
+     30.187188515423
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "251 MCKELLAR LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2025-09-02",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089400045948,
+     30.194770229984
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "251 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-06-05",
+    "mentions": 9,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.03914344744,
+     30.191945959829
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "252 FROG POND LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-01-14",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.099996835181,
+     30.195440226258
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "171 BENNEY LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-07-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.072876554004,
+     30.199190847966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "171 SUE PEAKS LOOP, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-04-23",
+    "mentions": 9,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093468017375,
+     30.19106842494
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.117826668679,
+     30.219726038193
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "120 HART LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-07-26",
+    "mentions": 22,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093808370947,
+     30.216780833024
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1714 BEARKAT CANYON DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-09-19",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.005224889577,
+     30.184967220402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "261 BECKY'S WAY, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-15",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -95.462768544178,
+     30.154488986792
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1776 WOODSTEAD CT, SPRING, TX, 77380",
+    "exact": false,
+    "last": "2024-05-15",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.038947225946,
+     30.191975310505
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "261 FROG POND LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-24",
+    "mentions": 4,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.094385816366,
+     30.190370440707
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096607653628,
+     30.189785961085
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "180 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-04-11",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.086917125447,
+     30.192529788393
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "121 E MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-10-08",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.098220040977,
+     30.192680450505
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 BAIRD LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082351149331,
+     30.176307627921
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 BOBWHITE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-11-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097952067441,
+     30.230689550037
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1807 SPRING VALLEY DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-01-06",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.066391622621,
+     30.270552867915
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "18210 W CAVE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090295464007,
+     30.258232316725
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1826 W FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-10-12",
+    "mentions": 1,
+    "sample": "Public hearing, discussion, and possible action on COA 2026-003: a Certificate of Appropriateness for a shed to office conversion located at 766 Old Fitzhugh Rd in the Old Fitzhugh Historic District. ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.109615974627,
+     30.188129280872
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1225 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 28,
+    "sample": "Public hearing and consideration of recommending an Ordinance approving a Zoning Map Amendment regarding ZA2025-002: Rezoning the 14-acre Fellers tract located at 1300 Creek Rd from Agriculture (AG) t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.109753072543,
+     30.188268027787
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1232 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-12-28",
+    "mentions": 7,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.118542485793,
+     30.20665551422
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 DAISY LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-03-28",
+    "mentions": 15,
+    "sample": "Conditional approval of SUB2022-0029: an application for the Vitolich Plaza Lot 1 Replat for a 7.26 acre tract located on Bell Springs Road north of Daisy Lane. Applicant: [name withheld]."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.042794283965,
+     30.249453230654
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 HUDSON LN, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.030163340426,
+     30.196091363807
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 N CANYONWOOD DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-06-27",
+    "mentions": 33,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.100928714845,
+     30.216547183204
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 OAKVIEW DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-10-24",
+    "mentions": 7,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089085213868,
+     30.192850528989
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-07-11",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089085213868,
+     30.192850528989
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "100 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-04-02",
+    "mentions": 6,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093598544234,
+     30.190994648892
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "124 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09447286257,
+     30.190316554963
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "125 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096694603576,
+     30.189783880946
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "190 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093663807664,
+     30.190957760868
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "126 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093729562109,
+     30.190917300249
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "128 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.097799788129,
+     30.231454776321
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1970 SPRING VALLEY DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.096764163534,
+     30.189782216835
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "198 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-03-23",
+    "mentions": 7,
+    "sample": "Public hearing and consideration of recommending an Ordinance approving a Zoning Map Amendment regarding ZA2025-002: Rezoning the 14-acre Fellers tract located at 1300 Creek Rd from Agriculture (AG) t..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.047818495227,
+     30.246512732207
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12800 SILVER CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-04-23",
+    "mentions": 5,
+    "sample": "Denial of SUB2023-0034: an application for the Lunaroya Subdivision Final Plat for an approximately 70.00-acre tract of land located on Silver Creek Road out of the M.D. Raper Survey. Applicant: [name..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082220053707,
+     30.176290671286
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 BOBWHITE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-12-13",
+    "mentions": 7,
+    "sample": "Approval of SUB2022-0026: an application for the Blue Ridge Section 1 Replat for a 2.00 acre tract located at 101 Bob White Cove. Applicant: [name withheld], Keepers Land Planning."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082220053707,
+     30.176290671286
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 BOBWHITE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-11-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089699990107,
+     30.191996311174
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 COLLEGE ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 9,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093950585346,
+     30.190639869423
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-09-01",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087577422617,
+     30.190637155151
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 HAYS ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-01-08",
+    "mentions": 7,
+    "sample": "Consultation with Attorney regarding legal issues related to code violations within the Hays Street Historic District . . Consultation with Attorney, 551.071"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089217538948,
+     30.192843467747
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 28,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.102651359396,
+     30.194810627611
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 RETHA DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-04-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.088696079799,
+     30.192732515861
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "101 SAN MARCOS ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-07-11",
+    "mentions": 2,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.053322385639,
+     30.238557312491
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "12970 SILVER CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-09-27",
+    "mentions": 1,
+    "sample": "Denial of SUB2023-0034: an application for the Lunaroya Subdivision Final Plat for an approximately 70.00-acre tract of land located on Silver Creek Road out of the M.D. Raper Survey. Applicant: [name..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093793007002,
+     30.190878113699
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "130 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.086728474014,
+     30.192348491108
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "130 E MERCER ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-10-15",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090929204593,
+     30.19146346413
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 23,
+    "sample": "Discussion and possible action on a recommendation to City Council for the temporary closure of portions of Mercer Street, Wallace Street, Bluff Street, College Street, San Marcos Street, and Old Fitz..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.082357356639,
+     30.176271763482
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 BOBWHITE COVE, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-11-22",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089087050043,
+     30.192876235467
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-07-11",
+    "mentions": 4,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089610442138,
+     30.216401320436
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 RANCH RIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": "Public hearing, discussion, and consideration of approval of VAR2026-003: a variance request to reduce the lot size requirement for the property located at 11704 Crumley Ranch Road. Applicant: [name w..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.111328515293,
+     30.199475482402
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 ROSE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 46,
+    "sample": "Public hearing and consideration of a recommendation regarding ZA2022-0004: an application for a zoning map amendment from Two-Family Residential - Duplex (SF-4) to Multiple-family Residential (MF) an..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.090929204593,
+     30.19146346413
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "102 BLUFF ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2024-06-25",
+    "mentions": 23,
+    "sample": "Conditional approval of SUB2022-0002: an application for the Hays Street Subdivision final plat for a 1.855 acre tract out of the Phillip A. Smith Survey located at 102 South Bluff Street. Applicant: ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.100096818377,
+     30.213563057954
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1023 SPRINGLAKE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": false,
+    "last": "2025-09-02",
+    "mentions": 3,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.093994108448,
+     30.190612926552
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2024-05-02",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.126661811155,
+     30.200830870543
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 DALLY CT, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-05-27",
+    "mentions": 2,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.110037128612,
+     30.187197733752
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1300 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 6,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.094603431876,
+     30.190235726348
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "131 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-02-09",
+    "mentions": 1,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.052945073708,
+     30.238706903281
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "13111 SILVER CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2022-01-20",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089219375123,
+     30.192869174224
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "103 OLD FITZHUGH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2025-09-02",
+    "mentions": 8,
+    "sample": "Update regarding TIRZ Priority Project - Old Fitzhugh Road Improvement Project. Keenan Smith, TIRZ Project Manager and Chad Gilpin, City Engineer a. Bid Package Update b. Construction Administration S..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.071998681248,
+     30.175257231606
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "1032 BLUE RIDGE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-05-13",
+    "mentions": 5,
+    "sample": "Public hearing and consideration of a recommendation regarding CUP2020-0010: an application to consider a conditional use permit to allow for an accessory dwelling unit at the property located at 693 ..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.079011581748,
+     30.2270708966
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 SHELTON RANCH RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-08-24",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.089120116478,
+     30.208485847622
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "104 SPRINGLAKE DR, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2021-04-27",
+    "mentions": 1,
+    "sample": "Public hearing and consideration of possible action regarding SUB2021-0036: an application to consider a Replat for an approximately 18.58 acre tract located at 501 Springlake Drive, Dripping Springs,..."
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.087456115662,
+     30.202351105334
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 BROOKSIDE ST, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2023-11-28",
+    "mentions": 1,
+    "sample": ""
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "coordinates": [
+     -98.09403763155,
+     30.19058598368
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "address": "105 CREEK RD, DRIPPING SPRINGS, TX, 78620",
+    "exact": true,
+    "last": "2026-07-28",
+    "mentions": 2,
+    "sample": "Report on CAMPO Surface Transportation Block Grant Funding Application for Creek Road Planning Study for Fiscal Year 2028 - 2031. Deputy City Administrator: Shawn Cox"
+   }
+  }
+ ]
+}
