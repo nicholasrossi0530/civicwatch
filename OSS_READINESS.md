@@ -67,16 +67,52 @@ The 10-query smoke battery (run per city, spot-check against the live portal):
 
 ## 6. Data hygiene (pre-publish scrub)
 
+Check these against `git ls-files` and `git grep`, not against intent. Round 5 checked the home-location box against intent and it was false twice.
+
 - [x] `.gitignore` excludes `data/*.db` and `civicwatch.json` (and any config carrying local paths or tokens).
-- [x] No personal address, home coordinates, or private config in tracked files. The "near me" home location is per-user config and gitignored.
+- [x] No personal address, home coordinates, home subdivision, or private config in tracked files. The home anchor and any personal watch entry live in the gitignored `cities/<slug>.local.json`, whose watch lists merge with the public ones; `reports/*/watch-digest.md` is gitignored. Verified 2026-12-04: `git grep -i` for the subdivision returns only an unrelated Forney street address.
 - [x] No API keys (geocoder, etc.) committed.
-- [x] Scrub git history if any secret was ever committed.
+- [x] Private individuals' names withheld from committed reports. Applicants, owners, and agents who look like people become `[name withheld]` in `recurring-threads.md`, `archive-digest.md`, and `map.geojson` (`extract.RedactPrivateNames`); companies and staff stay. Heuristic, so free-text minutes snippets can still carry a name in a shape it does not recognize.
+- [ ] History scrub. No secret was ever committed, but the home subdivision (in `cities/manor.json` and the old watch digest) and applicant names (in older reports) are still in history. A `git filter-repo` plan and dry-run exist; rewriting and force-pushing waits on the maintainer's explicit go-ahead.
 
 ## 7. Release mechanics (the publish step)
 
-- [ ] Tag v0.1 and write release notes. The decisions layer, money context-tags, and the new geospatial layer make a strong first story.
-- [ ] Repo description and topics: civic-tech, local-government, texas, municode, swagit.
+- [x] CI: `.github/workflows/ci.yml` runs `go vet ./...` and `go test ./...` on pushes to main and on pull requests. Tests are offline (fixtures under `testdata/`), so CI needs no databases or network.
+- [ ] Tag v0.1 and publish the release notes drafted below.
+- [ ] Repo description and topics (suggested below; set them in the GitHub UI when flipping visibility).
+- [ ] Commit author email: switch to the GitHub noreply address before publishing, or accept that the existing commits show the personal one.
 - [ ] Optional: a redacted demo database or a short screen recording so people see it work without running it first.
+
+### Suggested repo description and topics
+
+Description: "Search and alerts over small-city council agendas, packets, and minutes, so residents hear about the vote before it happens."
+
+Topics: `civic-tech`, `local-government`, `open-data`, `city-council`, `public-records`, `texas`, `municode`, `civicplus`, `legistar`, `go`, `sqlite`.
+
+### Draft v0.1 release notes (not published)
+
+Every number below comes from STATS.md; regenerate it and re-check before tagging.
+
+> **CivicWatch v0.1**
+>
+> CivicWatch watches a city's meeting portal for you. It ingests every agenda, packet, and minutes document a city publishes, makes the archive full-text searchable, and alerts you when something you care about lands on an upcoming agenda, with enough lead time to show up.
+>
+> What ships:
+>
+> - Three portal adapters: Municode Meetings, CivicPlus AgendaCenter, and Legistar (API and HTML modes). Onboarding a new city on one of them is `add-city` plus a config file, no code.
+> - Eight Texas cities as the reference fleet (Manor, Bay City, Dripping Springs, Elgin, Forney, Pflugerville, Prosper, Round Rock): 6,395 meetings and 5,883 parsed council decisions as of this release.
+> - A decisions layer: dispositions and vote counts parsed from minutes, including failed motions, so denials, tablings, and split votes are queryable.
+> - Money with context: every dollar figure tagged by what it is (spending, bonds and certificates of obligation, appraisals, other jurisdictions' figures) so a $17B presentation slide is not mistaken for city spending.
+> - Recurring-item threads that show what keeps coming back, and for how long.
+> - A geospatial layer: extracted addresses geocoded through the Census geocoder, a `near` query, and GeoJSON export for any map tool.
+> - Alerts by ntfy, on keywords, watched developments, money thresholds, and rezonings near a home location you keep in a gitignored local config.
+> - Honest coverage: a per-city coverage report and `stats -fleet`, the single source for every published number, including where recall is weak.
+>
+> It runs locally. No accounts, no hosting, no tracking. Scraping is throttled and identifies itself.
+>
+> Committed reports withhold private individuals' names (applicants, property owners); the underlying public record is unchanged in your local database.
+>
+> Known limits: Legistar decisions come from minutes text rather than structured vote records (Round Rock's decision count is low because of it), and Pflugerville's recall is 39%. Both are disclosed in STATS.md and each city's coverage report.
 
 ## Go / no-go
 
@@ -158,3 +194,15 @@ and three report paths predated the per-city `reports/<city>/` layout.
 
 Sections 1 through 6 are green on re-inspection. Section 7 remains the open
 human call.
+
+## Round 6 (2026-12-04): pre-publish prep
+
+Round 5's "sections 1 through 6 are green" was wrong a second time:
+`cities/manor.json` listed the home subdivision first in its watch
+developments, and b741138 re-committed the watch digest before 424e258
+untracked it again. The subdivision now lives in the gitignored local
+overlay (watch lists merge across it), and the Round 5 September work,
+which had sat on an unmerged branch, is on main's line with the reports
+regenerated from the DB. Committed reports now withhold private
+individuals' names. CI added. Section 6 is green except the history
+scrub, which needs the maintainer's go-ahead; section 7 is drafted.
