@@ -113,6 +113,12 @@ Every number below comes from STATS.md, regenerated and re-checked unchanged bef
 > Committed reports withhold private individuals' names (applicants, property owners); the underlying public record is unchanged in your local database.
 >
 > Known limits: Legistar decisions come from minutes text rather than structured vote records (Round Rock's decision count is low because of it), and Pflugerville's recall is 39%. Both are disclosed in STATS.md and each city's coverage report.
+>
+> **Downloads**
+>
+> Prebuilt binaries for Linux and macOS (amd64 and arm64) are attached below, each with the LICENSE and README; `checksums.txt` has their SHA-256 sums. They are static builds with no system dependencies.
+>
+> The macOS binaries are not signed or notarized. If you download one through a browser, Gatekeeper may refuse to open it. After checking the checksum, clear the download flag with `xattr -d com.apple.quarantine ./civicwatch`. Downloads made with `curl` or `gh release download` are not flagged.
 
 ## Go / no-go
 
