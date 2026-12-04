@@ -362,6 +362,14 @@ func packetSnippet(text, kw string, width int) string {
 	return strings.Join(strings.Fields(text[start:end]), " ")
 }
 
+// publicText is truncate for text that lands in a committed report: private
+// individuals' names (applicants, owners) are withheld first, so the role
+// survives and the name does not. Console output and the local search UI
+// show the source text as is; it is public record and the reader is local.
+func publicText(s string, n int) string {
+	return truncate(extract.RedactPrivateNames(s), n)
+}
+
 func truncate(s string, n int) string {
 	if len(s) <= n {
 		return s

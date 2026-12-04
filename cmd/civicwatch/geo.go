@@ -368,7 +368,7 @@ func (a *app) buildGeoJSON() (*geoJSON, error) {
 				"address":  g.Matched,
 				"mentions": mentions,
 				"last":     last,
-				"sample":   truncate(sample, 200),
+				"sample":   publicText(sample, 200),
 				"exact":    g.Exact,
 			},
 		})
