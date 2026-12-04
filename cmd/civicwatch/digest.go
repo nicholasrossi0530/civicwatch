@@ -151,7 +151,7 @@ func cmdDigest(args []string) error {
 		recurs = recurs[:15]
 	}
 	for _, r := range recurs {
-		w("- **%dx** %s\n", r.count, truncate(r.text, 200))
+		w("- **%dx** %s\n", r.count, publicText(r.text, 200))
 	}
 	w("\n")
 
@@ -233,7 +233,7 @@ func cmdDigest(args []string) error {
 		monies = monies[:12]
 	}
 	for _, mi := range monies {
-		w("- **$%s** (%s, %s) %s\n", humanAmount(mi.amount), mi.date, mi.title, truncate(mi.text, 220))
+		w("- **$%s** (%s, %s) %s\n", humanAmount(mi.amount), mi.date, mi.title, publicText(mi.text, 220))
 	}
 	w("\n")
 

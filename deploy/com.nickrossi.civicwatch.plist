@@ -8,8 +8,8 @@
 	<array>
 		<string>/Users/rossi/civicwatch/civicwatch</string>
 		<string>watch</string>
-		<string>-config</string>
-		<string>/Users/rossi/civicwatch/civicwatch.json</string>
+		<string>-city</string>
+		<string>manor</string>
 	</array>
 	<key>WorkingDirectory</key>
 	<string>/Users/rossi/civicwatch</string>

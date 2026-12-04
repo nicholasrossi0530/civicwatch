@@ -144,7 +144,7 @@ func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta ma
 		w("- **%dx over %d days** (%s to %s): %s%s\n",
 			len(t.MeetingIDs), int(t.LastStart.Sub(t.FirstStart).Hours()/24),
 			t.FirstStart.Format("2006-01-02"), t.LastStart.Format("2006-01-02"),
-			truncate(t.Sample, 200), outcomeSuffix(t.Key))
+			publicText(t.Sample, 200), outcomeSuffix(t.Key))
 	}
 
 	w("\n## Longest-running threads of all time\n\n")
@@ -159,7 +159,7 @@ func (a *app) writeThreadsReport(outPath string, rows []store.ThreadRow, meta ma
 		w("- **%d days, %d meetings** (%s to %s): %s%s\n",
 			int(t.LastStart.Sub(t.FirstStart).Hours()/24), len(t.MeetingIDs),
 			t.FirstStart.Format("2006-01-02"), t.LastStart.Format("2006-01-02"),
-			truncate(t.Sample, 200), outcomeSuffix(t.Key))
+			publicText(t.Sample, 200), outcomeSuffix(t.Key))
 	}
 	w("\n")
 

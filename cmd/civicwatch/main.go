@@ -78,10 +78,10 @@ commands:
                decisions on watched places, near-home rezonings, money
                thresholds); -lookback N evaluates past days into the digest
   backfill     load every listed meeting: rows, agenda text, minutes text, packet text
-  digest       write the archive digest report (reports/manor-archive-digest.md)
-  leadtime     measure agenda-posting lead time (reports/agenda-leadtime.md)
-  extract      rebuild the entities table (reports/entities.md)
-  threads      rebuild recurring-item threads (reports/recurring-threads.md)
+  digest       write the archive digest report (reports/<city>/archive-digest.md)
+  leadtime     measure agenda-posting lead time (reports/<city>/agenda-leadtime.md)
+  extract      rebuild the entities table (reports/<city>/entities.md)
+  threads      rebuild recurring-item threads (reports/<city>/recurring-threads.md)
   search       full-text search stored agendas and minutes
   serve        run the local search UI (http://127.0.0.1:8787)
   geocode      resolve extracted addresses to coordinates (Census geocoder, cached)
@@ -89,7 +89,7 @@ commands:
   geojson      export geocoded activity as GeoJSON for any map tool
   add-city     scaffold and validate a new city config from its portal URL
   coverage     write the per-city coverage report
-  stats        headline metrics derived from the committed DBs (-fleet writes STATS.md)
+  stats        headline metrics derived from the local DBs (-fleet writes STATS.md)
   notify-test  send a test notification to the configured channel
 
 Every command takes -city <slug> (default manor). Configs live in
@@ -360,6 +360,14 @@ func packetSnippet(text, kw string, width int) string {
 		end = len(text)
 	}
 	return strings.Join(strings.Fields(text[start:end]), " ")
+}
+
+// publicText is truncate for text that lands in a committed report: private
+// individuals' names (applicants, owners) are withheld first, so the role
+// survives and the name does not. Console output and the local search UI
+// show the source text as is; it is public record and the reader is local.
+func publicText(s string, n int) string {
+	return truncate(extract.RedactPrivateNames(s), n)
 }
 
 func truncate(s string, n int) string {

@@ -98,7 +98,7 @@ func (n *Ntfy) Send(ctx context.Context, a Alert) error {
 
 // SMTP is a stub. It is wired into the config but refuses to send until a
 // host and credentials are configured. TODO(v0.2): implement with net/smtp
-// once Nick supplies a Gmail app password (env CIVICWATCH_SMTP_PASSWORD).
+// with credentials from the environment (CIVICWATCH_SMTP_PASSWORD).
 type SMTP struct {
 	Host string
 	Port int

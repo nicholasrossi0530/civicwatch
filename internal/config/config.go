@@ -3,6 +3,8 @@
 // Public city config lives in cities/<slug>.json (committed, no secrets).
 // Personal values (ntfy topic, home address, alternate db path) go in
 // cities/<slug>.local.json, which is gitignored and overlays the base.
+// Scalars in the overlay replace the base; the watch lists (developments,
+// addresses) are merged, so personal watch entries stay out of the repo.
 package config
 
 import (
@@ -122,14 +124,38 @@ func LoadCity(slug string) (*Config, error) {
 		return nil, err
 	}
 	if _, err := os.Stat("cities/" + slug + ".local.json"); err == nil {
+		// List fields in the watch set are additive across the overlay, so
+		// a personal development (a home subdivision) can live in the
+		// gitignored local file without restating the public list.
+		devs := append([]string(nil), c.Watch.Developments...)
+		addrs := append([]string(nil), c.Watch.Addresses...)
+		c.Watch.Developments, c.Watch.Addresses = nil, nil
 		if err := loadInto(&c, "cities/"+slug+".local.json"); err != nil {
 			return nil, err
 		}
+		c.Watch.Developments = union(devs, c.Watch.Developments)
+		c.Watch.Addresses = union(addrs, c.Watch.Addresses)
 	}
 	if c.Slug == "" {
 		c.Slug = slug
 	}
 	return &c, c.applyDefaults()
+}
+
+// union returns a followed by the entries of b not already in a,
+// compared case-insensitively.
+func union(a, b []string) []string {
+	seen := map[string]bool{}
+	var out []string
+	for _, v := range append(append([]string(nil), a...), b...) {
+		k := strings.ToLower(strings.TrimSpace(v))
+		if k == "" || seen[k] {
+			continue
+		}
+		seen[k] = true
+		out = append(out, v)
+	}
+	return out
 }
 
 // Load reads one explicit config file (no overlay). Kept for -config and

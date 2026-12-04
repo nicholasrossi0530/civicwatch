@@ -16,7 +16,7 @@ import (
 // firedAlert is one alert produced by a trigger, with the structured key
 // the alerts table dedupes on.
 type firedAlert struct {
-	key     string // e.g. "kw:impact fee", "decision:[home subdivision]", "near:rezoning", "money:20300000"
+	key     string // e.g. "kw:impact fee", "decision:kimbro crossing", "near:rezoning", "money:20300000"
 	meeting store.Meeting
 	al      alert.Alert
 	trigger string
