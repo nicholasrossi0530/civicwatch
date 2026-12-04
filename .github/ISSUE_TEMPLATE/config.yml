@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Private report (security, secrets, or a private name in a report)
+    url: https://github.com/nicholasrossi0530/civicwatch/security/advisories/new
+    about: Reported privately to the maintainer. Please use this instead of a public issue for anything that names a person.

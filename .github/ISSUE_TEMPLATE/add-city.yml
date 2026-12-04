@@ -1,0 +1,41 @@
+name: Add my city
+description: Ask for a city to be onboarded, or report one you onboarded yourself.
+title: "Add city: "
+labels: ["city"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Most cities on a supported portal can be onboarded with no code: run `civicwatch add-city -url "<agenda page>" -name "Your City"` and see the README. If that works, this issue is for sharing the config; if it fails, paste what happened.
+  - type: input
+    id: city
+    attributes:
+      label: City and state
+      placeholder: Manor, TX
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Agenda portal link
+      description: The page where the city posts agendas and minutes (often linked as "Agendas & Minutes" on the city website).
+    validations:
+      required: true
+  - type: dropdown
+    id: vendor
+    attributes:
+      label: Portal vendor, if you know it
+      options:
+        - Municode Meetings (meetings.municode.com)
+        - CivicPlus AgendaCenter (<citysite>/AgendaCenter)
+        - Legistar (<city>.legistar.com)
+        - Something else (CivicClerk, PrimeGov, Granicus, other)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried
+      description: The add-city command and its output, or the coverage report if you got that far. Leave blank if you have not tried yet.
+      render: text

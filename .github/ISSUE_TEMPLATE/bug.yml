@@ -1,0 +1,32 @@
+name: Bug or wrong result
+description: A command failed, or the record says something CivicWatch got wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If the problem involves a private person's name in a committed report, please use the private report link instead of this form.
+  - type: input
+    id: command
+    attributes:
+      label: Command and city
+      placeholder: civicwatch extract -city manor
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      description: For a wrong decision, money tag, or thread, include the meeting date and the agenda item so it can be checked against the source document.
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Output
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag (such as v0.1.0) or commit, and your OS.
