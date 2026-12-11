@@ -176,7 +176,7 @@ ORDER BY m.start DESC;
 
 - **The packet says what the agenda hides.** The 7/15/2026 agenda line
   "notice of intention to issue certificates of obligation" carried no
-  number; the packet said $20.3M and named the 9/16/2026 vote date. When an
+  number; the packet said up to $20.3M and named the 9/16/2026 vote date. When an
   agenda item sounds procedural, read its packet section before dismissing
   it.
 - **Executive session listings are the only public trace of litigation.**

@@ -21,7 +21,7 @@ file, no code. It runs locally, no accounts, no hosting.
 
 What a resident gets that the portal does not: on 2026-07-15 Manor's agenda
 listed a "notice of intention to issue certificates of obligation" with no
-dollar figure. The packet behind it said $20.3 million and named the
+dollar figure. The packet behind it said up to $20.3 million and named the
 2026-09-16 vote. CivicWatch searches the packets, so a watch on "certificates
 of obligation" or a money threshold flags it two months ahead, not the week
 of the vote.
